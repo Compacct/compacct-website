@@ -9,9 +9,12 @@ interface Props {
   art?: string;
 }
 import Art from './art/Art.astro';
+import { breadcrumbLd } from '../lib/seo';
 const { title, crumbs, lead, media, art = 'erp' } = Astro.props;
+const ld = JSON.stringify(breadcrumbLd(crumbs, Astro.url.pathname));
 ---
 
+<script type="application/ld+json" set:html={ld} />
 <section class="page-hero hero" aria-labelledby="page-title" style="overflow:hidden">
   <div class="page-hero__shapes" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
   <div class="wrap page-hero__grid">

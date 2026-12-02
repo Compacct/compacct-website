@@ -1,7 +1,8 @@
 ---
+import { site } from '../data/site';
 interface Props { title?: string; button?: string; href?: string }
 const {
-  title = 'Want to know more about Cloud-Based Compacct ERP/CRM? Feel Free to Get In Touch With Our Talented Team!',
+  title = site.cta,
   button = 'Contact Us',
   href = '/contact-us/',
 } = Astro.props;
@@ -10,6 +11,9 @@ const {
 <section class="wrap" style="padding-block: 20px 100px">
   <div class="cta">
     <h2>{title}</h2>
-    <a class="btn btn--yellow btn--lg" href={href}>{button} <i>→</i></a>
+    <div class="cta__actions">
+      <a class="btn btn--yellow btn--lg" href={site.demoUrl}>Book a Demo <i>→</i></a>
+      <a class="btn btn--ghost btn--lg" href={href}>{button}</a>
+    </div>
   </div>
 </section>

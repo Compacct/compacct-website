@@ -1,221 +1,228 @@
 {
- "career": {
-  "slug": "career",
-  "title": "Career",
-  "blocks": [
-   {
-    "t": "html",
-    "html": "<h3>ICONWIZARD TECHNOLOGIES - A SECOND HOME FOR OUR TEAM MEMBERS</h3><p>Our office is also the second humble abode for all our employees. We are all co-workers here and there is no hierarchy as such. The team members happily work together like an extended family and a friendly work environment prevails on all working days of the week. Each and every team member is given proper guidance by the directors and all members are treated equally, irrespective of any division or barrier. The employees are encouraged by the directors to give their best shot. You cannot really ask for a better and more comfortable place to work in.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Why should you choose to join us?",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>We always try our best to strike a fine balance between working hard and having fun at work. We believe in making the experience of working at Iconwizard Technologies as comfortable and enjoyable as possible. Also, we are glad to have some extremely talented souls in our team. This is a young organization that is committed to achieving excellence in the field of software development.</p><p>Our process of selecting a candidate for any position has been very transparent and unbiased from the very beginning. We solely believe in merit and we are never carried away by superficial factors. So, if you have the potential and if you are willing to give your best, then we shall be more than pleased to welcome you to our team.</p><p>Some of the benefits of working with Iconwizard Technologies are listed below:</p><ul><li>Get an opportunity to work on interesting projects</li><li>Gain insights about the latest technologies</li><li>Pursue a rewarding career in the Information Technology Sector</li><li>Get a chance to work with trained professionals in the IT sector</li><li>Receive ample rewards and compensations for your work</li><li>Expect a generous number of yearly holidays</li><li>Expect to be able to keep a proper work-life balance</li><li>Be a part of one of the fastest-growing software development companies in Kolkata</li></ul>"
-   },
-   {
-    "t": "h",
-    "text": "Apply",
-    "sub": ""
-   }
-  ]
- },
- "methodology": {
-  "slug": "methodology",
-  "title": "Our Methodology",
-  "blocks": [
-   {
-    "t": "html",
-    "html": "<p>Developing high-quality and reliable software is a challenging task that demands a comprehensive and structured approach. Here comes the concept of the software development life cycle (SDLC).</p><p>It can be defined as a framework that software engineers' team follows that enables them to develop applications that are meeting requirements and timelines and providing value to their users.</p><p>The rationale behind the software development life cycle concept and its variety of methodologies is to make it easier for developers to create quality software products successfully. Depending on the scope of a particular project, it may make more sense to use a specific SDLC methodology.</p><p>The COMPACCT ERP / CRM follows the Waterfall software development approach, which is one of the earliest ones, having appeared in the 1950s and defined in the 1970s by Winston W. Royce. Waterfall software development is characterized by a very straightforward approach that follows a rigid series of steps. Each phase must be completed one by one, and there is no going back to a previous step.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Our Methodology",
-    "sub": ""
-   },
-   {
-    "t": "img",
-    "file": "2025/09/Methodology.png"
-   }
-  ]
- },
- "our-partner": {
-  "slug": "our-partner",
-  "title": "Our Partner",
-  "blocks": [
-   {
-    "t": "img",
-    "file": "2025/09/aws-partner-public-sector_hu5437793767426263780.png"
-   },
-   {
-    "t": "html",
-    "html": "<p>As an <strong>AWS Public Sector Partner</strong>, we are engaged in giving different solution including but not limited to infrastructure support and application development to different public sector industry. Our flagship product COMPACCT ERP is a ready-to-implement product for different public sector industries.</p><p>With its capabilities to cope with different industry verticals with minimized customization, our solution is ready to take the industry specific customization which helps the public sector industry to digitalize itself in a short time period. Our application modernization service helps public sector industries to convert their legacy application to cloud-native applications in a short time and minimized cost.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/11/microsoft_cloud_solution_provider_logo_freelogovectors.net_-400x96-1.png"
-   },
-   {
-    "t": "html",
-    "html": "<p>As a <strong>Microsoft Azure Partner</strong>, Icon Wizard Pvt. Ltd. delivers enterprise-grade cloud solutions that enable organizations to modernize their IT infrastructure, optimize resources, and accelerate digital transformation. Leveraging Azure’s secure and scalable environment, we provide end-to-end cloud migration, application modernization, and infrastructure management services.</p><p>Our strong expertise across Azure’s ecosystem — including virtual machines, databases, AI, and analytics — allows us to design solutions tailored to each client’s operational goals. With minimized downtime and maximum scalability, our Azure-based offerings ensure cost efficiency, reliability, and future-ready digital operations for both private and public sector industries.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/11/Route_Mobile_Limited_Logo.jpg"
-   },
-   {
-    "t": "html",
-    "html": "<p>As a <strong>Route Mobile Partner</strong>, Icon Wizard Pvt. Ltd. empowers organizations to communicate smarter and more efficiently through advanced CPaaS (Communication Platform as a Service) solutions. We integrate Route Mobile’s messaging, voice, WhatsApp Business API, and email services into ERP, CRM, and customer engagement platforms. </p><p>This partnership enables businesses to automate notifications, improve customer engagement, and ensure high message deliverability with secure and scalable communication infrastructure. By leveraging Route Mobile’s global communication network, Icon Wizard helps clients build stronger customer relationships while reducing operational costs.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/11/jtyujx1ellbvudra2exw.png"
-   },
-   {
-    "t": "html",
-    "html": "<p>As a <strong>Masters India Partner</strong>, Icon Wizard Pvt. Ltd. provides seamless automation in GST filing, e-invoicing, and e-way bill generation for businesses of all sizes. Our integration with Masters India’s API-driven platform ensures compliance with India’s latest tax regulations while minimizing manual errors and paperwork. </p><p>Through this partnership, organizations can achieve real-time tax data validation, instant invoice reporting, and simplified financial management. The result is a fully compliant, transparent, and efficient taxation process that aligns with the evolving digital governance framework of India’s economy.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/11/razorpay.png"
-   },
-   {
-    "t": "html",
-    "html": "<p>As a <strong>Razorpay Partner</strong>, Icon Wizard Pvt. Ltd. delivers secure and frictionless digital payment solutions integrated directly into ERP, CRM, and e-commerce applications. By leveraging Razorpay’s robust payment infrastructure, we enable businesses to accept payments through credit/debit cards, UPI, net banking, and digital wallets — all from a single unified interface. </p><p>This partnership enhances customer experience, streamlines financial workflows, and ensures instant settlement and reconciliation. Whether for recurring billing, vendor payments, or online transactions, our Razorpay integration guarantees reliability, scalability, and compliance with the highest financial security standards.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/11/digitalterminal_import_uploads_news_1546063520s_Matrix-Comsec-Confirms-Participation-in-the-Intersec-2019-to-be-held-in-Dubai.png"
-   },
-   {
-    "t": "html",
-    "html": "<p>As a <strong>Matrix Telecom Partner</strong>, Icon Wizard Pvt. Ltd. provides unified communication, security, and connectivity solutions that empower modern businesses to stay connected and protected. Our partnership covers a wide range of offerings including IP-PBX systems, video conferencing solutions, access control, and surveillance systems. </p><p>With Matrix’s innovative technology and Icon Wizard’s integration expertise, organizations benefit from efficient communication networks, centralized control, and enhanced workplace security. This collaboration ensures improved operational efficiency, reduced communication costs, and a more connected enterprise ecosystem.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/11/Pine_Labs_Logo.jpg"
-   },
-   {
-    "t": "html",
-    "html": "<p>As a <strong>Pine Labs Partner</strong>, Icon Wizard Pvt. Ltd. enables businesses in retail, hospitality, and service industries to streamline their payment and billing operations through smart POS and payment solutions. Our integration with Pine Labs’ platform helps businesses manage sales, loyalty programs, and customer insights — all in one place. </p><p>This collaboration allows organizations to accept multiple payment modes securely, generate real-time analytics on sales performance, and deliver a superior customer checkout experience. With quick deployment and easy scalability, our Pine </p>"
-   },
-   {
-    "t": "h",
-    "text": "Discover the advantage of our solution",
-    "sub": ""
-   },
-   {
-    "t": "h",
-    "text": "Cloud ERP",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>Compacct ERP is our flagship product for Public sector industries. It is a fully cloud based system which can be customized as per industry requirement. As a fully cloud based system this can fit and run in AWS environment seamlessly.</p><p>For details on Compacct ERP please visit this link.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Cloud Native Development",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>Our experienced team is ready to take any challenge and deliver a cloud-native application as per the custom needs of the client. We have an expertise with a ready-to-use industry-specific framework that will help the clients to achieve their goals in a lesser time and cost both. For a free consultancy please book an online meeting with us through this link.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Application Modernization",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>Modernization of legacy applications is a challenge for today's organizations. Our ready to move solution template for application modernization give a great solution to public sector customer to modernization of their legacy application and make it cloud-ready. With the help of our flagship product Compacct ERP, it gives a ready-to-move solution for public sector organizations a readymade service and solution.</p><p>To have a detailed discussion you can have a chat with our team through this link.</p>"
-   }
-  ]
- },
- "privacy-policy": {
-  "slug": "privacy-policy",
-  "title": "Privacy Policy",
-  "blocks": [
-   {
-    "t": "html",
-    "html": "<p>This privacy notice discloses the privacy practices for <a href=\"http://www.iconwizard.in/\"><strong>Iconwizard Technologies Pvt. Ltd.</strong></a><strong></strong>and our website; <a href=\"/\">https://compacct.cloud</a> This privacy notice applies solely to information collected by this website, except where stated otherwise. It will notify you of the following:</p><ul><li>What information we collect;</li><li>With whom it is shared;</li><li>How it can be corrected;</li><li>How it is secured;</li><li>How policy changes will be communicated; and</li><li>How to address concerns over misuse of personal data.</li></ul><p><strong>INFORMATION COLLECTION, USE, AND SHARING</strong></p><p>We are the sole owners of the information collected on this site. We only have access to/collect information that you voluntarily give us via email or other direct contact from you. We will not sell or rent this information to anyone.</p><p>We will use your information to respond to you, regarding the reason you contacted us. We will not share your information with any third party outside of our organization, other than as necessary to fulfill your request.</p><p>Unless you ask us not to, we may contact you via email in the future to tell you about specials, new products or services, or changes to this privacy policy.</p><p><strong>YOUR ACCESS TO AND CONTROL OVER INFORMATION</strong></p><p>You may opt out of any future contacts from us at any time. You can do the following at any time by contacting us via the email address or phone number provided on our website:</p><ul><li>See what data we have about you, if any.</li><li>Change/correct any data we have about you.</li><li>Have us delete any data we have about you.</li><li>Express any concern you have about our use of your data</li></ul><p><strong>ORDERS</strong></p><p>We request information from you on our Request for Demo Form. To get the demo, you must provide contact information (like name, phone number and email address). This information is used to contact you for demo purposes.</p><p><strong>SHARING</strong></p><p>We do not share your information to any third party until you except for the purpose of providing these services.</p><p><strong>SECURITY</strong></p><p>We prioritize the security of your data through advanced encryption, secure servers, and access controls. All information is transmitted via SSL and stored using industry-standard protection. Regular audits and backups ensure data integrity and availability. Your business information remains confidential and protected at all times.</p><p><strong>COOKIES</strong></p><p>We use “cookies” on this site. A cookie is a piece of data stored on a site visitor’s hard drive to help us improve your access to our site and identify repeat visitors to our site. For instance, when we use a cookie to identify you, you would not have to log in a password more than once, thereby saving time while on our site. Cookies can also enable us to track and target the interests of our users to enhance their experience on our site. Usage of a cookie is in no way linked to any personally identifiable information on our site.</p><p><strong>LINKS</strong></p><p>This web site contains links to other sites. Please be aware that we are not responsible for the content or privacy practices of such other sites. We encourage our users to be aware when they leave our site and to read the privacy statements of any other site that collects personally identifiable information.</p>"
-   }
-  ]
- },
- "tech-we-use": {
-  "slug": "tech-we-use",
-  "title": "Tech We Use",
-  "blocks": [
-   {
-    "t": "html",
-    "html": "<p>Software development technologies change quickly, and businesses need to utilize the latest ones. COMPACCT Cloud Software provides all the latest software development technologies and features as per industries need.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/10/angular.png"
-   },
-   {
-    "t": "h",
-    "text": "Angular",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>Angular is a platform for building mobile and desktop web applications.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/10/Microsoft_Azure.png"
-   },
-   {
-    "t": "h",
-    "text": "Microsoft Azure",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>Azure Cloud Computing Services realise cost savings and enhance the availability, scalability, and security of your business data.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/10/dotnet.svg"
-   },
-   {
-    "t": "h",
-    "text": ".net",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>Cross-platform most reliable development platform for building cloud applications.</p>"
-   },
-   {
-    "t": "img",
-    "file": "2025/10/sql.png"
-   },
-   {
-    "t": "h",
-    "text": "Microsoft SQL Server",
-    "sub": ""
-   },
-   {
-    "t": "html",
-    "html": "<p>SQL Server helps business intelligence and analytics applications in corporate IT environments.</p>"
-   }
-  ]
- },
- "terms-and-conditions": {
-  "slug": "terms-and-conditions",
-  "title": "Terms and Conditions",
-  "blocks": [
-   {
-    "t": "html",
-    "html": "<p>Terms and Conditions for doing business with Iconwizard Technologies Pvt Ltd hereafter referred as IWPL, a company incorporated under the Companies Act, 1956, having its corporate office at Dongfang (DEC) Building, 5th Floor, Plot No AH-5, Action Area 1A, Newtown Kolkata – 700156</p><p><strong>The Agreement</strong></p><p>This agreement shall constitute the whole contract between IWPL and the Client to the exclusion of all conditions and warranties statutory or otherwise which are permitted by law to be excluded. Any variation to this agreement is only binding on IWPL if it is in writing and signed by a director of IWPL.</p><p><strong>Software Systems</strong></p><p>IWPL has developed Compacct ERP software system(s) (“the System”) consisting of a pre-written program application package, complete with description and documentation as appropriate. IWPL believes that the System(s) being furnished are accurate and reliable, and accomplish the results set out in the current application software description. IWPL shall have no obligation to make alterations to the design of the System(s) as described except under the terms of this agreement.</p><ol><li>IWPL offers a variety of payment options. Electronic Bank transfer, cheque or card payment.</li><li>Non-Specific Equipment Users</li></ol><p>IWPL reserves the right to make charges for any support or service activity resulting from</p><p>(i) The use of software, hardware, peripherals, consumables, media, or any other item, addition, or technique which is not installed approved, or supplied by IWPL.</p><p>(ii) Client personnel not being trained by IWPL or its appointed agents to use the System</p><p><strong>Title to Software</strong></p><p>The title to the ownership of the System(s) shall remain with IWPL. The System must not be copied (save for one backup), reproduced, or in any way distributed without permission in writing from IWPL signed by a director of IWPL.</p><p><strong>Equipment</strong></p><p>(i) The use of the System is specifically restricted to the computer equipment approved by IWPL. Any change in the equipment on which the System(s) is to operate must be notified to IWPL in writing.</p><p>(ii) A separate license is required for each separate computer on which the System(s) is installed, or for each simultaneously operable user who may access the System upon a separate network terminal.</p><p><strong>Transfer</strong></p><p>The Client agrees that granting of a license to use the system conveys to the Client only a non-exclusive license for use of the System(s), at a specific location and that this license may not be assigned, sublicensed, or otherwise transferred except that if the Client is temporarily unable to use the System because of conditions beyond the Client’s control the license may be temporarily transferred to permit the Client to use the System on another computer system.</p><p><strong>Confidentiality</strong></p><p>All information or data passed by the Client to IWPL and any results arising therefrom, which are of a confidential nature will be treated as such and IWPL will use all reasonable endeavors to procure that such information or data is not divulged to any third party without the Client’s authority.</p><p><strong>Modifications to System</strong></p><p>No modifications shall be made to the System except with the consent in writing of IWPL and using the software tools made available by IWPL intended to allow the Client to customize the reporting, analysis, and printing functions of the System.</p><p><strong>Warranty on System</strong></p><p>IWPL warrants that the Compacct ERP System(s) will be capable of operating in conformity with the current application software description. IWPL undertakes to use all reasonable endeavors to rectify any errors caused by the fault of IWPL, if such defect is notified in writing to IWPL within three days of the date of installation. Any modification or attempted modification of the System(s) by the Client or any other third party shall void this warranty.</p><p><strong>Database Amendments</strong></p><p>(i) The System is not a simple database maintenance application and relies upon the database reflecting its internal logic, so database amendments can have far-reaching and extremely serious consequences.</p><p>(ii) IWPL can only provide support for the System if its database integrity remains inviolate. It is imperative that users do not execute any SQL commands on the System database or use any external tools to edit the database without first obtaining specific clearance through IWPL Support. IWPL reserves the right to withdraw support if the client executes any SQL commands without the prior approval of IWPL</p><p>(iii) IWPL reserves the right to charge for any work done to correct its database where such corruption has been caused by external influence including (but not limited to) hardware failure, software failure, or virus (or any other malicious attack). Under such circumstances, IWPL cannot guarantee the database in question will remain free from defects.</p><p><strong>License Fee</strong></p><p>IWPL will levy an annual or quarterly license fee (per operating site). The Client shall sign a specific contract to this effect at the date of placing the initial order for the System. It is a specific condition of acquiring the System that the Client shall agree to continue to pay the license fee for so long as the Client continues using the System.</p><p><strong>Technical Support</strong></p><p>(i) IWPL will use all reasonable endeavors to provide a software support service at no additional cost to the Client. During the period when support is in effect, IWPL will make available an e-mail and voice message-based support service available between the hours of 10 am IST to 5 pm IST Monday to Friday with the exception of Public and Company holidays.</p><p>(ii) The helpline shall be available to any duly instructed employee of the Client who holds a user certificate issued by IWPL (or an agent thereof) so long as the Client has paid the appropriate license fee and any other non-disputed invoices from IWPL or its appointed agents.</p><p>(iii) Under certain situations technical support requires direct control over a computer that has access to the software’s database. This access is normally provided by a remote desktop connection. It is a specific condition of technical support that a remote link be set up to allow this type of access. Due to international time zones, this access may have to be available at unattended times.</p><p><strong>Periodic Software Updates</strong></p><p>IWPL will at its discretion provide software updates. Such updates will contain a range of amendments to the package based on either customer requests during the previous year or upon IWPL design work.</p><p><strong>Obligations</strong></p><p>(i) Except for the express warranties set out under this agreement or where liability may not be legally excluded IWPL will not be under any liability whether in contract loss or otherwise in respect of any consequential damage loss or injury arising out of or in connection with the use of the System or its performance or the failure to supply any equipment or services or any defects in the same whether arising from any suit between IWPL and the Client, the Client and any other part of IWPL and any other party.</p><p>(ii) Neither party shall be liable for any failure to perform or delay in performance of its obligations hereunder, caused by circumstances beyond its reasonable control including but not limited to fire, storm, flood, earthquake, accident, the act of a public enemy, war, rebellion, insurrections, labour disputes, labour shortages, transportation embargoes, inability to secure raw materials or machinery for the manufacture of equipment or the development of the System, Act of God, Act of Government or any agency thereof, judicial action and any other such external circumstances, provided that the party seeking to rely on this clause shall have given due notice of the circumstances and probable duration to the other party.</p><p><strong>Payment Terms</strong></p><p>Annual (or quarterly) license fees are payable immediately upon loading of the software upon the Client’s computer hardware and on each anniversary of this date as long as the Client continues to use the software. All fees are quoted exclusive of VAT, Sales, Purchase, or any other statutory taxes in force at the date of delivery or acceptance. VAT and any other statutory tax will be added to each invoice issued at the then-current rate. All fees are due for payment within 30 days unless otherwise agreed in writing between IWPL and the Client.</p><p>All Other Charges incurred for consulting work, system design, programming, report writing, data conversion, and installation, and were agreed beforehand, expenses incurred in travelling and local accommodation, will be invoiced monthly for settlement within 30 days, unless otherwise agreed in writing between IWPL and the Client. Invoices or Pro-forma invoices may be issued in advance no line of credit can be established.</p><p>It is a requirement that any creation or modification of system reports and/or any programming work be inspected within 10 working days of delivery (quoted terms may vary). If the fault is found outside this period, we reserve the right to charge for correction and /or modification.</p><p>Failure to pay any non-disputed invoices from IWPL or its appointed agents within the above-stated periods will entitle IWPL to withhold all services until said invoice is paid. IWPL also reserves the right to charge a late payment fee for non-disputed invoices.</p><p><strong>Termination</strong></p><p>If any sum payable to IWPL under the terms of this agreement or for any other services supplied is unpaid for fourteen days after it has become due or if there are any other breaches of the contract on the part of the Client or if the Client be adjudged bankrupt, make an assignment or composition with its creditors, or being a company, goes into liquidation, or have a receiver or manager of its business or undertaking appointed, then IWPL may, without prejudice to any of its other rights, forthwith terminate the contract in writing to the Client.</p><p><strong>Quotations</strong></p><p>Prices quoted for commercial application software and services submitted to the Client are valid for a period of 30 days from the date of the quotation, unless otherwise stated in the quotation under the signature of a Director of IWPL.</p><p><strong>Cancellation</strong></p><p>An order once accepted by IWPL is binding on the Client, and in the event of cancellation, IWPL reserves the right to charge for any work done and for any equipment or services provided (including any costs incurred for the purpose of the order) prior to the date of receipt by IWPL of written notice of cancellation.</p><p><strong>Order Cancellation</strong></p><p>The customer will be expected to refund all costs incurred on their behalf (including, but not limited to, flight, hotel, & car hire); in addition, cancellation of on-site time will incur a penalty of the total quoted amount as follows: 100% for less than 15 days notice, 75% for 15 to 28 days notice, 50% for 29 to 42 days notice, 25% for 43 to 56 days’ notice.</p><p><strong>General</strong></p><p>The Client hereby undertakes not to make an offer of employment or any financial inducement to any employee of IWPL or its appointed agents during the course of the contract with IWPL or during a period of six months after its termination.</p><p>Unless otherwise specified in writing by the Client, IWPL will have the right to use the Client’s name and company logo on publicity material together with the name of the type of application involved.</p><p>A contract with IWPL shall be considered as a contract made in India and subject to Indian Law. All terms and Condition is subject to Kolkata, India jurisdiction only.</p><p>Differences between IWPL and the Client arising out of this contract shall (except where by its terms IWPL’s decision is to be final and binding) be referred to the arbitration of two persons or their umpire in accordance with the provisions of the arbitration act in force at the start of this contract.</p>"
-   }
-  ]
- }
+  "career": {
+    "slug": "career",
+    "title": "Career",
+    "blocks": [
+      {
+        "t": "html",
+        "html": "<p>At Iconwizard Technologies, we believe that good software is built by people who work together, share knowledge and take responsibility for delivering meaningful solutions. Our team collaborates across development, implementation and customer support to solve practical business challenges.</p><p>We encourage curiosity, learning and respectful communication, creating an environment where individuals can build their skills while contributing to customer success. We value initiative, teamwork and a willingness to understand the business behind the technology.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why join us?",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>We aim to create a supportive professional environment where team members can develop their expertise through real-world projects. Our work involves cloud business software, industry workflows and customer-focused implementation, providing opportunities to learn from colleagues and contribute to solutions used by businesses.</p><p>Our selection process focuses on relevant skills, potential and alignment with the role. We welcome candidates who are interested in technology, committed to learning and motivated to work as part of a collaborative team.</p><ul><li>Get an opportunity to work on interesting projects</li><li>Gain insights about the latest technologies</li><li>Pursue a rewarding career in the Information Technology Sector</li><li>Get a chance to work with trained professionals in the IT sector</li><li>Receive ample rewards and compensations for your work</li><li>Expect a generous number of yearly holidays</li><li>Expect to be able to keep a proper work-life balance</li><li>Be a part of one of the fastest-growing software development companies in Kolkata</li></ul>"
+      },
+      {
+        "t": "h",
+        "text": "Apply",
+        "sub": ""
+      }
+    ]
+  },
+  "methodology": {
+    "slug": "methodology",
+    "title": "Our Methodology",
+    "blocks": [
+      {
+        "t": "html",
+        "html": "<p>Delivering reliable business software requires a structured approach that aligns technical development with customer requirements. Our Software Development Life Cycle (SDLC) provides a framework for planning, building and maintaining applications.</p><p>We begin by understanding business processes, identifying requirements, defining scope and agreeing on expected outcomes. This helps create a common understanding between the implementation team and customer stakeholders.</p><p>The development approach is selected according to project requirements. Defined stages, review points and testing help teams manage scope, identify issues and prepare for implementation. Customer feedback informs configuration and refinement throughout the agreed project lifecycle.</p><p>COMPACCT implementations follow a structured, stage-based approach, including requirements analysis, design, configuration or development, testing, deployment and user training. Our team coordinates with customer stakeholders to review deliverables and prepare users for operational adoption. Ongoing support helps address software questions and evolving business requirements.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Our Development & Implementation Methodology",
+        "sub": ""
+      },
+      {
+        "t": "img",
+        "file": "2025/09/Methodology.png"
+      }
+    ]
+  },
+  "our-partner": {
+    "slug": "our-partner",
+    "title": "Our Partner",
+    "blocks": [
+      {
+        "t": "img",
+        "file": "2025/09/aws-partner-public-sector_hu5437793767426263780.png"
+      },
+      {
+        "t": "html",
+        "name": "AWS Public Sector",
+        "html": "<p>Iconwizard Technologies works with AWS technologies to support cloud infrastructure and application development for relevant public sector requirements. COMPACCT ERP provides a configurable business management platform that can be adapted to industry-specific workflows.</p><p>Our approach combines existing industry frameworks with cloud deployment capabilities to help organisations plan modernisation projects around their operational requirements.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/11/microsoft_cloud_solution_provider_logo_freelogovectors.net_-400x96-1.png"
+      },
+      {
+        "t": "html",
+        "name": "Microsoft Azure",
+        "html": "<p>We use Microsoft Azure to build and operate cloud applications designed around business needs. Our experience spans cloud infrastructure, application services, databases and related technologies.</p><p>By combining Azure capabilities with practical application development, we help organisations select suitable cloud architectures and support ongoing performance, scalability and operational requirements.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/11/Route_Mobile_Limited_Logo.jpg"
+      },
+      {
+        "t": "html",
+        "name": "Route Mobile",
+        "html": "<p>Communication capabilities can be integrated with business workflows using Route Mobile services, including supported messaging and communication channels.</p><p>These integrations can help organisations automate relevant customer notifications, coordinate communication and connect business processes with customer-facing channels.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/11/jtyujx1ellbvudra2exw.png"
+      },
+      {
+        "t": "html",
+        "name": "Masters India",
+        "html": "<p>COMPACCT can integrate with supported Masters India services for GST-related workflows, e-invoicing and e-way bill generation.</p><p>Configured integrations help reduce manual entry and support transaction reporting. Applicable tax obligations and validation requirements remain subject to the organisation’s processes and current rules.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/11/razorpay.png"
+      },
+      {
+        "t": "html",
+        "name": "Razorpay",
+        "html": "<p>Razorpay payment integration can support eligible digital payment workflows within configured business applications.</p><p>Businesses can use supported payment options to simplify customer transactions and connect payment information with relevant financial workflows, subject to provider availability and agreed integration scope.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/11/digitalterminal_import_uploads_news_1546063520s_Matrix-Comsec-Confirms-Participation-in-the-Intersec-2019-to-be-held-in-Dubai.png"
+      },
+      {
+        "t": "html",
+        "name": "Matrix Telecom",
+        "html": "<p>Matrix Telecom technologies offer communication and connectivity capabilities that can complement business operations.</p><p>Our integration expertise helps organisations assess relevant communication and workplace technology requirements and identify suitable solutions.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/11/Pine_Labs_Logo.jpg"
+      },
+      {
+        "t": "html",
+        "name": "Pine Labs",
+        "html": "<p>Pine Labs provides payment and POS technology for retail, hospitality and service businesses. Supported integrations can help connect billing and payment workflows.</p><p>Configured integrations may support multiple payment options and a more consistent checkout experience, subject to provider and device compatibility.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Discover our cloud solutions",
+        "sub": ""
+      },
+      {
+        "t": "h",
+        "text": "Cloud ERP",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT ERP is a configurable cloud business management platform for organisations across industry sectors. <a href=\"/compacct-erp/\">Explore ERP modules</a> to understand how it can support your operational requirements.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Cloud-Native Development",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>Our development team designs applications around customer requirements using appropriate cloud technologies and industry frameworks. We assess business workflows, architecture and implementation needs to develop solutions that can evolve with organisational priorities.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Application Modernisation",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>Modernising legacy software can help organisations improve accessibility and maintainability. We assess existing applications, data and processes to plan an appropriate transition towards modern architectures and connected business workflows.</p>"
+      }
+    ]
+  },
+  "privacy-policy": {
+    "slug": "privacy-policy",
+    "title": "Privacy Policy",
+    "blocks": [
+      {
+        "t": "html",
+        "html": "<p>This privacy notice discloses the privacy practices for <a href=\"http://www.iconwizard.in/\"><strong>Iconwizard Technologies Pvt. Ltd.</strong></a><strong></strong>and our website; <a href=\"/\">https://compacct.cloud</a> This privacy notice applies solely to information collected by this website, except where stated otherwise. It will notify you of the following:</p><ul><li>What information we collect;</li><li>With whom it is shared;</li><li>How it can be corrected;</li><li>How it is secured;</li><li>How policy changes will be communicated; and</li><li>How to address concerns over misuse of personal data.</li></ul><p><strong>INFORMATION COLLECTION, USE, AND SHARING</strong></p><p>We are the sole owners of the information collected on this site. We only have access to/collect information that you voluntarily give us via email or other direct contact from you. We will not sell or rent this information to anyone.</p><p>We will use your information to respond to you, regarding the reason you contacted us. We will not share your information with any third party outside of our organization, other than as necessary to fulfill your request.</p><p>Unless you ask us not to, we may contact you via email in the future to tell you about specials, new products or services, or changes to this privacy policy.</p><p><strong>YOUR ACCESS TO AND CONTROL OVER INFORMATION</strong></p><p>You may opt out of any future contacts from us at any time. You can do the following at any time by contacting us via the email address or phone number provided on our website:</p><ul><li>See what data we have about you, if any.</li><li>Change/correct any data we have about you.</li><li>Have us delete any data we have about you.</li><li>Express any concern you have about our use of your data</li></ul><p><strong>ORDERS</strong></p><p>We request information from you on our Request for Demo Form. To get the demo, you must provide contact information (like name, phone number and email address). This information is used to contact you for demo purposes.</p><p><strong>SHARING</strong></p><p>We do not share your information to any third party until you except for the purpose of providing these services.</p><p><strong>SECURITY</strong></p><p>We prioritize the security of your data through advanced encryption, secure servers, and access controls. All information is transmitted via SSL and stored using industry-standard protection. Regular audits and backups ensure data integrity and availability. Your business information remains confidential and protected at all times.</p><p><strong>COOKIES</strong></p><p>We use “cookies” on this site. A cookie is a piece of data stored on a site visitor’s hard drive to help us improve your access to our site and identify repeat visitors to our site. For instance, when we use a cookie to identify you, you would not have to log in a password more than once, thereby saving time while on our site. Cookies can also enable us to track and target the interests of our users to enhance their experience on our site. Usage of a cookie is in no way linked to any personally identifiable information on our site.</p><p><strong>LINKS</strong></p><p>This web site contains links to other sites. Please be aware that we are not responsible for the content or privacy practices of such other sites. We encourage our users to be aware when they leave our site and to read the privacy statements of any other site that collects personally identifiable information.</p>"
+      }
+    ]
+  },
+  "tech-we-use": {
+    "slug": "tech-we-use",
+    "title": "Tech We Use",
+    "blocks": [
+      {
+        "t": "html",
+        "html": "<p>COMPACCT combines modern application frameworks, cloud infrastructure and database technologies to support accessible business software. We select technologies according to application requirements, maintainability and operational needs.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/10/angular.png"
+      },
+      {
+        "t": "h",
+        "text": "Angular",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>A modern web application framework for building responsive, interactive user interfaces.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/10/Microsoft_Azure.png"
+      },
+      {
+        "t": "h",
+        "text": "Microsoft Azure",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>Cloud services supporting application hosting, databases, scalability and operational management.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/10/dotnet.svg"
+      },
+      {
+        "t": "h",
+        "text": ".net",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>A development platform for building business applications, APIs and cloud services.</p>"
+      },
+      {
+        "t": "img",
+        "file": "2025/10/sql.png"
+      },
+      {
+        "t": "h",
+        "text": "Microsoft SQL Server",
+        "sub": ""
+      },
+      {
+        "t": "html",
+        "html": "<p>A relational database platform supporting business transactions, reporting and data management.</p>"
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "slug": "terms-and-conditions",
+    "title": "Terms and Conditions",
+    "blocks": [
+      {
+        "t": "html",
+        "html": "<p>Terms and Conditions for doing business with Iconwizard Technologies Pvt Ltd hereafter referred as IWPL, a company incorporated under the Companies Act, 1956, having its corporate office at Dongfang (DEC) Building, 5th Floor, Plot No AH-5, Action Area 1A, Newtown Kolkata – 700156</p><p><strong>The Agreement</strong></p><p>This agreement shall constitute the whole contract between IWPL and the Client to the exclusion of all conditions and warranties statutory or otherwise which are permitted by law to be excluded. Any variation to this agreement is only binding on IWPL if it is in writing and signed by a director of IWPL.</p><p><strong>Software Systems</strong></p><p>IWPL has developed Compacct ERP software system(s) (“the System”) consisting of a pre-written program application package, complete with description and documentation as appropriate. IWPL believes that the System(s) being furnished are accurate and reliable, and accomplish the results set out in the current application software description. IWPL shall have no obligation to make alterations to the design of the System(s) as described except under the terms of this agreement.</p><ol><li>IWPL offers a variety of payment options. Electronic Bank transfer, cheque or card payment.</li><li>Non-Specific Equipment Users</li></ol><p>IWPL reserves the right to make charges for any support or service activity resulting from</p><p>(i) The use of software, hardware, peripherals, consumables, media, or any other item, addition, or technique which is not installed approved, or supplied by IWPL.</p><p>(ii) Client personnel not being trained by IWPL or its appointed agents to use the System</p><p><strong>Title to Software</strong></p><p>The title to the ownership of the System(s) shall remain with IWPL. The System must not be copied (save for one backup), reproduced, or in any way distributed without permission in writing from IWPL signed by a director of IWPL.</p><p><strong>Equipment</strong></p><p>(i) The use of the System is specifically restricted to the computer equipment approved by IWPL. Any change in the equipment on which the System(s) is to operate must be notified to IWPL in writing.</p><p>(ii) A separate license is required for each separate computer on which the System(s) is installed, or for each simultaneously operable user who may access the System upon a separate network terminal.</p><p><strong>Transfer</strong></p><p>The Client agrees that granting of a license to use the system conveys to the Client only a non-exclusive license for use of the System(s), at a specific location and that this license may not be assigned, sublicensed, or otherwise transferred except that if the Client is temporarily unable to use the System because of conditions beyond the Client’s control the license may be temporarily transferred to permit the Client to use the System on another computer system.</p><p><strong>Confidentiality</strong></p><p>All information or data passed by the Client to IWPL and any results arising therefrom, which are of a confidential nature will be treated as such and IWPL will use all reasonable endeavors to procure that such information or data is not divulged to any third party without the Client’s authority.</p><p><strong>Modifications to System</strong></p><p>No modifications shall be made to the System except with the consent in writing of IWPL and using the software tools made available by IWPL intended to allow the Client to customize the reporting, analysis, and printing functions of the System.</p><p><strong>Warranty on System</strong></p><p>IWPL warrants that the Compacct ERP System(s) will be capable of operating in conformity with the current application software description. IWPL undertakes to use all reasonable endeavors to rectify any errors caused by the fault of IWPL, if such defect is notified in writing to IWPL within three days of the date of installation. Any modification or attempted modification of the System(s) by the Client or any other third party shall void this warranty.</p><p><strong>Database Amendments</strong></p><p>(i) The System is not a simple database maintenance application and relies upon the database reflecting its internal logic, so database amendments can have far-reaching and extremely serious consequences.</p><p>(ii) IWPL can only provide support for the System if its database integrity remains inviolate. It is imperative that users do not execute any SQL commands on the System database or use any external tools to edit the database without first obtaining specific clearance through IWPL Support. IWPL reserves the right to withdraw support if the client executes any SQL commands without the prior approval of IWPL</p><p>(iii) IWPL reserves the right to charge for any work done to correct its database where such corruption has been caused by external influence including (but not limited to) hardware failure, software failure, or virus (or any other malicious attack). Under such circumstances, IWPL cannot guarantee the database in question will remain free from defects.</p><p><strong>License Fee</strong></p><p>IWPL will levy an annual or quarterly license fee (per operating site). The Client shall sign a specific contract to this effect at the date of placing the initial order for the System. It is a specific condition of acquiring the System that the Client shall agree to continue to pay the license fee for so long as the Client continues using the System.</p><p><strong>Technical Support</strong></p><p>(i) IWPL will use all reasonable endeavors to provide a software support service at no additional cost to the Client. During the period when support is in effect, IWPL will make available an e-mail and voice message-based support service available between the hours of 10 am IST to 5 pm IST Monday to Friday with the exception of Public and Company holidays.</p><p>(ii) The helpline shall be available to any duly instructed employee of the Client who holds a user certificate issued by IWPL (or an agent thereof) so long as the Client has paid the appropriate license fee and any other non-disputed invoices from IWPL or its appointed agents.</p><p>(iii) Under certain situations technical support requires direct control over a computer that has access to the software’s database. This access is normally provided by a remote desktop connection. It is a specific condition of technical support that a remote link be set up to allow this type of access. Due to international time zones, this access may have to be available at unattended times.</p><p><strong>Periodic Software Updates</strong></p><p>IWPL will at its discretion provide software updates. Such updates will contain a range of amendments to the package based on either customer requests during the previous year or upon IWPL design work.</p><p><strong>Obligations</strong></p><p>(i) Except for the express warranties set out under this agreement or where liability may not be legally excluded IWPL will not be under any liability whether in contract loss or otherwise in respect of any consequential damage loss or injury arising out of or in connection with the use of the System or its performance or the failure to supply any equipment or services or any defects in the same whether arising from any suit between IWPL and the Client, the Client and any other part of IWPL and any other party.</p><p>(ii) Neither party shall be liable for any failure to perform or delay in performance of its obligations hereunder, caused by circumstances beyond its reasonable control including but not limited to fire, storm, flood, earthquake, accident, the act of a public enemy, war, rebellion, insurrections, labour disputes, labour shortages, transportation embargoes, inability to secure raw materials or machinery for the manufacture of equipment or the development of the System, Act of God, Act of Government or any agency thereof, judicial action and any other such external circumstances, provided that the party seeking to rely on this clause shall have given due notice of the circumstances and probable duration to the other party.</p><p><strong>Payment Terms</strong></p><p>Annual (or quarterly) license fees are payable immediately upon loading of the software upon the Client’s computer hardware and on each anniversary of this date as long as the Client continues to use the software. All fees are quoted exclusive of VAT, Sales, Purchase, or any other statutory taxes in force at the date of delivery or acceptance. VAT and any other statutory tax will be added to each invoice issued at the then-current rate. All fees are due for payment within 30 days unless otherwise agreed in writing between IWPL and the Client.</p><p>All Other Charges incurred for consulting work, system design, programming, report writing, data conversion, and installation, and were agreed beforehand, expenses incurred in travelling and local accommodation, will be invoiced monthly for settlement within 30 days, unless otherwise agreed in writing between IWPL and the Client. Invoices or Pro-forma invoices may be issued in advance no line of credit can be established.</p><p>It is a requirement that any creation or modification of system reports and/or any programming work be inspected within 10 working days of delivery (quoted terms may vary). If the fault is found outside this period, we reserve the right to charge for correction and /or modification.</p><p>Failure to pay any non-disputed invoices from IWPL or its appointed agents within the above-stated periods will entitle IWPL to withhold all services until said invoice is paid. IWPL also reserves the right to charge a late payment fee for non-disputed invoices.</p><p><strong>Termination</strong></p><p>If any sum payable to IWPL under the terms of this agreement or for any other services supplied is unpaid for fourteen days after it has become due or if there are any other breaches of the contract on the part of the Client or if the Client be adjudged bankrupt, make an assignment or composition with its creditors, or being a company, goes into liquidation, or have a receiver or manager of its business or undertaking appointed, then IWPL may, without prejudice to any of its other rights, forthwith terminate the contract in writing to the Client.</p><p><strong>Quotations</strong></p><p>Prices quoted for commercial application software and services submitted to the Client are valid for a period of 30 days from the date of the quotation, unless otherwise stated in the quotation under the signature of a Director of IWPL.</p><p><strong>Cancellation</strong></p><p>An order once accepted by IWPL is binding on the Client, and in the event of cancellation, IWPL reserves the right to charge for any work done and for any equipment or services provided (including any costs incurred for the purpose of the order) prior to the date of receipt by IWPL of written notice of cancellation.</p><p><strong>Order Cancellation</strong></p><p>The customer will be expected to refund all costs incurred on their behalf (including, but not limited to, flight, hotel, & car hire); in addition, cancellation of on-site time will incur a penalty of the total quoted amount as follows: 100% for less than 15 days notice, 75% for 15 to 28 days notice, 50% for 29 to 42 days notice, 25% for 43 to 56 days’ notice.</p><p><strong>General</strong></p><p>The Client hereby undertakes not to make an offer of employment or any financial inducement to any employee of IWPL or its appointed agents during the course of the contract with IWPL or during a period of six months after its termination.</p><p>Unless otherwise specified in writing by the Client, IWPL will have the right to use the Client’s name and company logo on publicity material together with the name of the type of application involved.</p><p>A contract with IWPL shall be considered as a contract made in India and subject to Indian Law. All terms and Condition is subject to Kolkata, India jurisdiction only.</p><p>Differences between IWPL and the Client arising out of this contract shall (except where by its terms IWPL’s decision is to be final and binding) be referred to the arbitration of two persons or their umpire in accordance with the provisions of the arbitration act in force at the start of this contract.</p>"
+      }
+    ]
+  }
 }

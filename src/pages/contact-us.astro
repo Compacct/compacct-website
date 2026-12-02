@@ -14,15 +14,15 @@ const offices = [
 ];
 ---
 
-<Base title="Contact Us" description="Contact Iconwizard Technologies, the team behind Compacct cloud ERP, CRM and POS. Offices in Kolkata and North East.">
-  <PageHero title="Contact Us" crumbs={[{ label: 'Contact Us' }]} lead="Feel Free to Get In Touch With Our Talented Team!" />
+<Base title="Contact Us" seoTitle="Contact COMPACCT | Iconwizard Technologies Kolkata" description="Contact the COMPACCT team in Kolkata for cloud ERP, CRM, POS and HRMS enquiries, product demonstrations and business software discussions.">
+  <PageHero title="Contact Us" crumbs={[{ label: 'Contact Us' }]} lead="Let’s discuss the right cloud business solution for your organisation." />
 
   <section class="section wrap stack-lg" style="gap:30px;padding-top:60px">
     <div class="pills" role="tablist" aria-label="Office">
       {offices.map((o, i) => <button type="button" class="pill" role="tab" id={`tab-${o.id}`} aria-controls={`office-${o.id}`} aria-selected={i === 0} data-office={o.id}>{o.name}</button>)}
     </div>
     <div class="two" style="gap:34px">
-      <div style="flex:1 1 520px"><Form kind="contact" title="Send us a message" submit="Submit" /></div>
+      <div style="flex:1 1 520px"><Form kind="contact" title="Send Us Your Enquiry" submit="Send Enquiry" /></div>
       <div class="stack-lg" style="flex:1 1 440px">
         {offices.map((o, i) => (
           <div class="office stack-lg" id={`office-${o.id}`} role="tabpanel" aria-labelledby={`tab-${o.id}`} hidden={i !== 0}>

@@ -2,8 +2,8 @@ import { useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import type { Product } from '../../data/site';
 
-export default function ProductShowcase({ products, erp, crm, pos }: { products: Product[]; erp?: ComponentChildren; crm?: ComponentChildren; pos?: ComponentChildren }) {
-  const art: Record<string, ComponentChildren> = { 'compacct-erp': erp, 'compacct-crm': crm, 'compacct-pos': pos };
+export default function ProductShowcase({ products, erp, crm, pos, hrms }: { products: Product[]; erp?: ComponentChildren; crm?: ComponentChildren; pos?: ComponentChildren; hrms?: ComponentChildren }) {
+  const art: Record<string, ComponentChildren> = { 'compacct-erp': erp, 'compacct-crm': crm, 'compacct-pos': pos, 'compacct-hrms': hrms };
   const [i, setI] = useState(0);
   const n = products.length;
   return (

@@ -3,14 +3,15 @@
 
 export const site = {
   name: 'Compacct Cloud',
-  tagline: 'The Cloud ERP & CRM',
+  tagline: 'The Cloud ERP & CRM Solution',
   url: 'https://compacct.cloud',
   company: 'Iconwizard Technologies Pvt. Ltd.',
   phones: ['9830083322', '9007716803'],
   email: 'info@compacct.cloud',
   address: 'Dongfang (DEC) Building, 5th Floor, Plot# AH-5, Action Area 1A, New Town, West Bengal 700156',
+  // Footer introduction and default meta description.
   description:
-    '“COMPACCT” is cloud based software developed for decreasing the humongous efforts required to manage multi-location businesses. COMPACCT is developed by Iconwizard Technologies, a reputed software development company in Kolkata.',
+    'COMPACCT is an integrated Cloud ERP & CRM solution designed to simplify multi-location business operations. Developed by Iconwizard Technologies Pvt. Ltd., it helps organisations manage their business from one connected platform.',
   social: [
     { name: 'Facebook', href: 'https://www.facebook.com/compacct/' },
     { name: 'X', href: 'https://x.com/compaccterp' },
@@ -18,6 +19,9 @@ export const site = {
     { name: 'YouTube', href: 'https://www.youtube.com/channel/UCQQ5uCwiwe6S1Arb_NrJoxA' },
   ],
   demoUrl: '/book-a-demo/',
+  brochureUrl: '/downloads/Compacct-E-Brochure.pdf',
+  // Shared closing call to action (used by <Cta />).
+  cta: 'Ready to simplify your business with COMPACCT? Speak with our team to discover the right cloud ERP, CRM, POS or HRMS solution.',
 };
 
 export type Product = {
@@ -31,24 +35,31 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: 'compacct-erp',
-    name: 'Compacct ERP',
+    name: 'COMPACCT ERP',
     short: 'ERP',
-    text: 'We have developed a modern-age and technologically advanced ERP system that is entirely based on the cloud. It can be accessed through any of your preferred devices, from any of your preferred locations. This amazing software is ideal for all kinds of businesses looking for customizable software solutions and thinking about introducing a splash of technology in their operational environment.',
+    text: 'Connect finance, purchasing, inventory, production, sales and distribution through a configurable cloud ERP platform. Give authorised teams a unified view of business information across branches, warehouses and offices. COMPACCT ERP helps reduce manual work, strengthen operational control and support informed decisions as your business grows.',
     modules: ['Customer Relationship Management', 'Financial Management', 'Material Management', 'Production Management', 'Sales & Distribution Management', 'Human Resource Management', 'After Sales Support Management', 'Assets Management'],
   },
   {
     slug: 'compacct-crm',
-    name: 'Compacct CRM',
+    name: 'COMPACCT CRM',
     short: 'CRM',
-    text: 'The power of communication can never be denied in case of businesses that are customer driven. Therefore, the Customer Relationship Management system is one of the main forces of great business in the modern age. Our cloud based Compacct CRM software makes client communication easier, faster and more convenient. Compacct CRM is a significant part of the main ERP system as well.',
+    text: 'Build stronger customer relationships with an integrated cloud CRM solution. Capture enquiries, manage leads, schedule appointments, track follow-ups and monitor sales activities from one platform. Give your teams the information they need to communicate effectively, respond promptly and deliver consistent customer service across locations.',
     modules: ['Pre-Sale Management', 'Appointment Management', 'Customer Registration', 'Sales Management', 'Package Management', 'Payment Management', 'Follow-Up Management', 'Discount Management', 'Coupon-Code Management', 'Post-Sale Management', 'Consents Form Management', 'Special Pricing Management'],
   },
   {
     slug: 'compacct-pos',
-    name: 'Compacct POS',
+    name: 'COMPACCT POS',
     short: 'POS',
-    text: 'Technology and ease comes together to give shape to this one of its kind software, known as the Compacct POS. This Point-Of-Sale software is different in approach than most traditional on-site software because it is based out of the cloud. It can change its shape, size and design according to the requirements of the organization. Also, you can use any device to access it.',
+    text: 'Simplify billing, stock control and sales monitoring across retail outlets, bakeries and restaurant chains. COMPACCT POS connects counter operations with centralised reporting, helping managers track transactions, coordinate inventory and maintain consistent processes. Configure the software around your business requirements and access information across authorised devices.',
     modules: ['Billing & Order Management', 'Requisition Management', 'Inventory & Stock Management', 'Dispatch Management', 'Hand-Held Device for Billing', 'Mobile App for Area Managers', 'Franchise Management', 'Sales Monitoring & Management'],
+  },
+  {
+    slug: 'compacct-hrms',
+    name: 'COMPACCT HRMS',
+    short: 'HRMS',
+    text: 'Manage employee information, recruitment, attendance, leave, payroll and performance through a connected cloud HR platform. COMPACCT HRMS brings HR teams, managers and employees together with structured workflows, approvals and reporting. Reduce administrative effort and maintain greater visibility across departments, locations and the employee lifecycle.',
+    modules: ['Employee Management', 'Recruitment & Onboarding', 'Attendance & Leave', 'Payroll', 'Performance Management', 'Training', 'Employee Self-Service', 'HR Reporting'],
   },
 ];
 
@@ -60,35 +71,35 @@ export const industryGroups: IndustryGroup[] = [
     title: 'Retail',
     bg: '#e6f0ff',
     items: [
-      { slug: 'retail-industry', name: 'Retail Industry', navName: 'Retail Industry', text: 'Cloud based Compacct ERP solutions can become your ultimate guiding light in the matters of multi-location or multi-store ERP system access, stock valuation, sale and distribution management, and the likes.' },
-      { slug: 'medicine-retail-and-wholesale', name: 'Medicine Retail & Wholesale', navName: 'Medicine Retail And Wholesale', text: 'Necessary regular activities like financial management, vendor management, chain supply management, and other similar tasks can be thoroughly maintained with the help of cloud ERP systems.' },
-      { slug: 'bakery-retail', name: 'Bakery & Restaurant Chain', navName: 'Bakery Retail', text: 'Compacct ERP Software, being based out of the cloud, helps you to keep an eye over your multiple restaurants, food outlets or bakery chain business even when you are not physically present on the spot.' },
+      { slug: 'retail-industry', name: 'Retail', navName: 'Retail', text: 'Connect stores, POS billing, inventory, purchasing and sales reporting with cloud ERP software designed for multi-location retail operations.' },
+      { slug: 'medicine-retail-and-wholesale', name: 'Medicine Retail & Wholesale', navName: 'Medicine Retail & Wholesale', text: 'Manage medicine stock, batches, expiry dates, suppliers, billing and distribution through one connected cloud ERP platform for pharmacy businesses.' },
+      { slug: 'bakery-retail', name: 'Bakery & Restaurant Chains', navName: 'Bakery & Restaurant Chains', text: 'Coordinate bakery production, outlet requisitions, dispatch, stock, POS billing and sales reporting across multiple food outlets.' },
     ],
   },
   {
     title: 'Production & Logistics',
     bg: '#e1f4f8',
     items: [
-      { slug: 'manufacturing-industry', name: 'Manufacturing Industry', navName: 'Manufacturing Industry', text: 'Manage and regulate every necessary task related to your manufacturing business, like inventory management, raw material management, production management, and so forth, through our advanced cloud ERP solutions.' },
-      { slug: 'project-management', name: 'Project Management', navName: 'Project Management', text: 'COMPACCT is one of those hybrid project management software, based in Kolkata that function as a team collaboration platform as well as a task management system.' },
-      { slug: 'warehousing-logistics', name: 'Warehousing & Logistics', navName: 'Warehousing & Logistics', text: 'Ensure a faster communication and make finance, accounting, sales and distribution related activities easier than they used to be with the help of highly modern cloud based ERP software known as Compacct ERP.' },
+      { slug: 'manufacturing-industry', name: 'Manufacturing', navName: 'Manufacturing', text: 'Manage raw materials, procurement, production, job work, inventory and sales with cloud ERP software designed for manufacturing operations.' },
+      { slug: 'project-management', name: 'Project Management', navName: 'Project Management', text: 'Plan tasks, monitor milestones, coordinate resources and track project costs across teams with connected project management software.' },
+      { slug: 'warehousing-logistics', name: 'Warehousing & Logistics', navName: 'Warehousing & Logistics', text: 'Connect inventory, warehouse dispatch, freight, purchasing, finance and reporting to improve visibility across your supply chain.' },
     ],
   },
   {
     title: 'Service & Education',
     bg: '#eef0ff',
     items: [
-      { slug: 'support-and-service', name: 'Support & Service Sector', navName: 'Support & Service', text: 'Modernize your working environment with the latest features of our Compacct ERP system that can easily help you in information handling, tracking of data from any location, customer relationship management, etc.' },
-      { slug: 'financial-service', name: 'Financial Service', navName: 'Financial Service', text: 'Prioritize your work and ensure proper maintenance of data driven procedure related to portfolio management as well as sales management for your financial service with the help of the cloud driven Compacct ERP software.' },
-      { slug: 'education', name: 'Education Sector', navName: 'Education', text: 'Compacct software can take care of entire examination sessions, online counselling, online/offline exams, admission or examination form fill-up, issue of admission cards, and other similar education sector related activities.' },
+      { slug: 'support-and-service', name: 'Support & Services', navName: 'Support & Services', text: 'Manage support tickets, customer records, appointments, service follow-ups and billing through an integrated cloud platform.' },
+      { slug: 'financial-service', name: 'Financial Services', navName: 'Financial Services', text: 'Connect client records, sales activities, follow-ups, accounting and management reporting for distributed financial services teams.' },
+      { slug: 'education', name: 'Education', navName: 'Education', text: 'Streamline online applications, admissions, examinations, counselling, payments and student records with cloud ERP for institutions.' },
     ],
   },
   {
     title: 'Clinic & Medical',
     bg: '#e4f6ee',
     items: [
-      { slug: 'clinic-management', name: 'Clinic Management', navName: 'Clinic Management', text: 'Clinic management activities like appointment management, rescheduling, accounting, renewal management, following-up tracking, etc. have ultimately become simpler with cloud based Compacct ERP solutions.' },
-      { slug: 'medical-equipment-industry', name: 'Medical Equipment Industry', navName: 'Medical Equipment Industry', text: 'Compacct ERP system can help the medical tools or equipment related small, medium and big businesses immensely with its important features like inventory management, equipment batch and serial number tracking, etc.' },
+      { slug: 'clinic-management', name: 'Clinic Management', navName: 'Clinic Management', text: 'Manage patient registration, appointments, follow-ups, packages, payments and clinic administration across branches.' },
+      { slug: 'medical-equipment-industry', name: 'Medical Equipment', navName: 'Medical Equipment', text: 'Connect material management, production, serial and batch tracking, stock, distribution and warranty management for medical equipment businesses.' },
     ],
   },
 ];
@@ -112,19 +123,21 @@ export const storyLinks = [
 ];
 
 export const reasons = [
-  { title: 'Implementation of Latest Technology', text: 'We make sure that your business gets the best possible treatment and we use the latest technology to meet this end. Our all three software are highly advanced yet very easy to use.' },
-  { title: 'Highly Skilled Team of Software Developers', text: 'We have a small yet dedicated team of highly skilled software developers who work hard day-in and day-out to cater to the needs and requirements of all our valuable clients.' },
-  { title: 'Cost-Effective Software Solutions', text: 'We know that all businesses have a lot of other areas to invest in. Our Compacct ERP, CRM and POS software are highly cost-effective and never become a burden on your bank balance.' },
-  { title: '24X7 Customer Service & Support', text: 'We are well-known among most of our clients for the proficient 24X7 customer support that we provide during and after the implementation of our software in their organizations.' },
-  { title: 'Delivering Quality Services Since 2002', text: "Iconwizard Technologies, formerly known as 'Icon Wizard', has been successfully delivering high-quality software solutions and services to many names and brands since the year 2002." },
-  { title: 'Trustworthy & Reliable', text: 'Our honesty and reliability have fetched us a host of loyal clients in a short span of time. We believe in fair business policies and building a strong relationship with our esteemed clients.' },
+  { title: 'Modern Cloud Technology', text: 'Our cloud-based solutions bring advanced business tools into an accessible, connected platform. Configure modules to match your operations and give authorised teams access to the information they need.' },
+  { title: 'Experienced Development Team', text: 'Our dedicated software professionals work closely with customers to understand their workflows, configure practical solutions and support successful implementation across different business sectors.' },
+  { title: 'Cost-Effective Business Solutions', text: 'Choose modules that suit your organisation, minimise unnecessary infrastructure requirements and invest in scalable software designed around your operational needs and business priorities.' },
+  { title: 'Customer Service & Support', text: 'Our team supports customers throughout implementation and ongoing use, helping users resolve issues, understand features and get greater value from their COMPACCT solution.' },
+  { title: 'Delivering Solutions Since 2002', text: 'Iconwizard Technologies has been developing business software since 2002, combining industry knowledge, implementation experience and evolving technology to support organisations across India.' },
+  { title: 'Trusted Business Relationships', text: 'We value transparent communication, reliable service and lasting partnerships. Our approach focuses on understanding client requirements and delivering practical solutions that support long-term business objectives.' },
 ];
 
+// "4" counts the HRMS solution; keep it only while the HRMS page is published.
+// "Ongoing" replaces the old 24X7 claim until round-the-clock support is confirmed.
 export const facts = [
   { v: '2002', l: 'Founded as Icon Wizard' },
-  { v: '3', l: 'Cloud software systems' },
+  { v: '4', l: 'Cloud business solutions' },
   { v: '11', l: 'Industry solutions' },
-  { v: '24X7', l: 'Customer service & support' },
+  { v: 'Ongoing', l: 'Customer support' },
 ];
 
 // To add a customer story: add one object here and put the client's logo at public/clients/<slug>.webp.
@@ -163,8 +176,8 @@ export const stories: Story[] = [
 export const partners = ['AWS Public Sector', 'Microsoft Azure', 'Route Mobile', 'Masters India', 'Razorpay', 'Matrix Telecom', 'Pine Labs'];
 
 export const blogs = [
-  { slug: 'what-is-small-business-erp-software-2', title: 'What is Small Business ERP Software?', date: '2025-09-20', label: 'September 20, 2025' },
-  { slug: 'global-cloud-based-enterprise-resource-planning-erp', title: 'Global Cloud-based Enterprise Resource Planning (ERP)', date: '2025-09-19', label: 'September 19, 2025' },
-  { slug: 'erp-software-in-kolkata', title: 'ERP software in Kolkata', date: '2025-09-19', label: 'September 19, 2025' },
-  { slug: 'a-step-by-step-guide-for-selecting-the-right-erp-crm', title: 'A step by step guide for selecting the right ERP / CRM', date: '2025-09-19', label: 'September 19, 2025' },
+  { slug: 'what-is-small-business-erp-software-2', title: 'What Is ERP Software for Small Businesses?', date: '2025-09-20', label: 'September 20, 2025' },
+  { slug: 'global-cloud-based-enterprise-resource-planning-erp', title: 'The Evolution of Cloud ERP for Businesses', date: '2025-09-19', label: 'September 19, 2025' },
+  { slug: 'erp-software-in-kolkata', title: 'Choosing ERP Software in Kolkata', date: '2025-09-19', label: 'September 19, 2025' },
+  { slug: 'a-step-by-step-guide-for-selecting-the-right-erp-crm', title: 'How to Choose the Right ERP & CRM Software', date: '2025-09-19', label: 'September 19, 2025' },
 ];

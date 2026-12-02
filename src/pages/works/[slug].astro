@@ -14,8 +14,8 @@ const { slug, prev, next } = Astro.props;
 const c = caseStudies[slug];
 ---
 
-<Base title={c.name} description={excerpt(c.article)}>
-  <PageHero title={c.title} crumbs={[{ label: 'Case Studies', href: '/case-studies/' }, { label: c.name }]} />
+<Base title={c.name} seoTitle={c.seoTitle} description={c.metaDescription ?? excerpt(c.article)}>
+  <PageHero title={c.title} crumbs={[{ label: 'Customer Stories', href: '/case-studies/' }, { label: c.name }]} />
 
   <section class="section wrap">
     <div class="split">
@@ -31,7 +31,7 @@ const c = caseStudies[slug];
       </article>
       <aside class="split__aside">
         <div class="card aside-card"><h3>At a glance</h3><div class="kv"><span>Client</span><b>{c.name}</b></div>{c.modules && <div class="kv"><span>Modules used</span><b>{c.modules.length}</b></div>}</div>
-        <div class="aside-dark"><h3>Want results like this?</h3><a class="btn btn--yellow" href={site.demoUrl}>Book A Demo</a></div>
+        <div class="aside-dark"><h3>See COMPACCT in action</h3><p>Book a demo with our team.</p><a class="btn btn--yellow" href={site.demoUrl}>Book a Demo</a></div>
       </aside>
     </div>
   </section>
@@ -39,7 +39,7 @@ const c = caseStudies[slug];
   <section class="section section--tint" style="padding-block:56px">
     <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-weight:600">
       <a href={`/works/${prev.slug}/`}>← {prev.name}</a>
-      <a href="/case-studies/">All case studies</a>
+      <a href="/case-studies/">All customer stories</a>
       <a href={`/works/${next.slug}/`}>{next.name} →</a>
     </div>
   </section>

@@ -8,6 +8,7 @@ import ModuleExplorer from '../components/react/ModuleExplorer.tsx';
 import { industryGroups, site } from '../data/site';
 import { industryPages, productPages, posts, formatDate, excerpt, stripTags, withHeadings } from '../lib/content';
 import type { Block } from '../lib/content';
+import { breadcrumbLd } from '../lib/seo';
 
 export function getStaticPaths() {
   return [
@@ -39,29 +40,44 @@ if (post) {
 const related = post ? posts.filter((p) => p.slug !== post.slug).slice(0, 3) : [];
 
 const title = product?.name ?? industryMeta?.name ?? industry?.pageTitle ?? post?.title ?? '';
-const description = product ? stripTags(product.blocks[0].text).slice(0, 155).replace(/\s+\S*$/, '') + '…'
-  : industry ? excerpt(industry.article)
-  : post ? excerpt(post.blocks) : undefined;
-const jsonLd = post ? [{
-  '@context': 'https://schema.org', '@type': 'Article', headline: post.title, datePublished: post.date,
-  author: { '@type': 'Organization', name: site.company }, publisher: { '@type': 'Organization', name: site.name },
-}] : [];
+const seoTitle = product?.seoTitle ?? industry?.seoTitle;
+const description = product ? (product.metaDescription ?? stripTags(product.blocks[0].text).slice(0, 155).replace(/\s+\S*$/, '') + '…')
+  : industry ? (industry.metaDescription ?? excerpt(industry.article))
+  : post ? (post.metaDescription ?? excerpt(post.blocks)) : undefined;
+const pageUrl = new URL(Astro.url.pathname, site.url).toString();
+const jsonLd: Record<string, unknown>[] = [];
+if (post) {
+  jsonLd.push({
+    '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description, datePublished: post.date,
+    mainEntityOfPage: pageUrl,
+    author: { '@type': 'Organization', name: site.company }, publisher: { '@type': 'Organization', name: site.company },
+  });
+  jsonLd.push(breadcrumbLd([{ label: 'Blogs', href: '/blogs/' }, { label: post.title }], Astro.url.pathname));
+}
+if (product) {
+  jsonLd.push({
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: product.name,
+    applicationCategory: 'BusinessApplication', operatingSystem: 'Web', description, url: pageUrl,
+    publisher: { '@type': 'Organization', name: site.company },
+  });
+}
 const blockKinds: Record<string, string[]> = {
   'compacct-erp': ['article', 'finance', 'warehouse', 'manufacturing'],
   'compacct-crm': ['article', 'service', 'project', 'article'],
   'compacct-pos': ['article', 'retail', 'bakery', 'article'],
+  'compacct-hrms': ['hrms', 'finance', 'hrms', 'article'],
 };
 ---
 
-<Base title={title} description={description} jsonLd={jsonLd}>
+<Base title={title} seoTitle={seoTitle} description={description} jsonLd={jsonLd}>
   {product && (
     <>
-      <PageHero title={product.h1} crumbs={[{ label: 'Solutions', href: '/#solutions' }, { label: product.name }]} media={product.hero} art={product.slug.replace('compacct-', '')}>
+      <PageHero title={product.h1} crumbs={[{ label: 'Solutions', href: '/#solutions' }, { label: product.name }]} media={product.hero} lead={product.lead} art={product.slug.replace('compacct-', '')}>
         <div slot="before" class="seg" role="navigation" aria-label="Choose a solution">
           {productPages.map((p) => <a href={`/${p.slug}/`} aria-current={p.slug === product.slug ? 'page' : undefined}>{p.short}</a>)}
         </div>
-        <a class="btn btn--navy btn--lg" href={site.demoUrl}>Book A Demo</a>
-        <a class="btn btn--ghost btn--lg" href="#modules">Popular Modules</a>
+        <a class="btn btn--navy btn--lg" href={site.demoUrl}>Book a Demo</a>
+        <a class="btn btn--ghost btn--lg" href="#modules">Explore {product.short} Modules</a>
       </PageHero>
 
       <section class="section wrap stack-lg" style="gap:90px">
@@ -90,14 +106,14 @@ const blockKinds: Record<string, string[]> = {
           <div class="wrap"><h2 class="h2" style="max-width:920px;margin:0 auto 28px">Frequently Asked Questions</h2><Faq client:visible items={product.faqs} /></div>
         </section>
       )}
-      <Cta />
+      <Cta title={product.closingCta} />
     </>
   )}
 
   {industry && (
     <>
       <PageHero title={industry.title} lead={industry.subtitle || undefined} crumbs={[{ label: 'Industries', href: '/#industries' }, { label: industryMeta?.name ?? industry.pageTitle }]} media={`Image for ${industryMeta?.name ?? industry.pageTitle}`} art={slug}>
-        <a class="btn btn--navy btn--lg" href={site.demoUrl}>Book A Demo</a>
+        <a class="btn btn--navy btn--lg" href={site.demoUrl}>Book a Demo</a>
         <a class="btn btn--ghost btn--lg" href="/contact-us/">Contact Us</a>
       </PageHero>
 
@@ -114,9 +130,9 @@ const blockKinds: Record<string, string[]> = {
           </article>
           <aside class="split__aside">
             {industry.brochure && (
-              <div class="card aside-card"><h3>Get the E-Brochure</h3><p>Download the Compacct company presentation (PDF).</p><a class="btn btn--primary" href="/downloads/Compacct-E-Brochure.pdf" download>E-Brochure ↓</a></div>
+              <div class="card aside-card"><h3>Get the E-Brochure</h3><p>Download the COMPACCT company presentation (PDF).</p><a class="btn btn--primary" href={site.brochureUrl} download>Download Brochure ↓</a></div>
             )}
-            <div class="aside-dark"><h3>Want to see it working?</h3><p>Talk to our team: {site.phones.join(' / ')}</p><a class="btn btn--yellow" href={site.demoUrl}>Book A Demo</a></div>
+            <div class="aside-dark"><h3>See COMPACCT in action</h3><p>Book a demo with our team.</p><a class="btn btn--yellow" href={site.demoUrl}>Book a Demo</a></div>
           </aside>
         </div>
       </section>

@@ -8,14 +8,17 @@ import { site } from '../data/site';
 
 interface Props {
   title: string;
+  /** Complete <title> text. When set it is used as written (no site-name suffix). */
+  seoTitle?: string;
   description?: string;
   /** Extra JSON-LD objects for this page */
   jsonLd?: Record<string, unknown>[];
   noindex?: boolean;
 }
-const { title, description = site.description, jsonLd = [], noindex = false } = Astro.props;
+const { title, seoTitle, description = site.description, jsonLd = [], noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.url).toString();
-const fullTitle = title === site.name ? `${site.name} – ${site.tagline}` : `${title} – ${site.name}`;
+const fullTitle = seoTitle ?? (title === site.name ? `${site.name} – ${site.tagline}` : `${title} – ${site.name}`);
+const ogImage = new URL('/og-image.png', site.url).toString();
 ---
 
 <!doctype html>
@@ -34,7 +37,13 @@ const fullTitle = title === site.name ? `${site.name} – ${site.tagline}` : `${
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content="COMPACCT, the Cloud ERP & CRM Solution" />
+    <meta property="og:locale" content="en_IN" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
     {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
   </head>
   <body>

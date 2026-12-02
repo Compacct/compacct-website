@@ -14,8 +14,8 @@ const tags = ['Compacct CRM', 'Compacct ERP', 'Cloud ERP system', 'Cloud-based E
 const href = (n: number) => (n === 1 ? '/blogs/' : `/blogs/page/${n}/`);
 ---
 
-<Base title={page === 1 ? 'Blogs' : `Blogs – Page ${page}`} description="Articles about cloud ERP, CRM and POS software for growing businesses, from the Compacct team.">
-  <PageHero title="Blogs" crumbs={[{ label: 'Blogs' }]} />
+<Base title={page === 1 ? 'Blogs' : `Blogs – Page ${page}`} seoTitle={page === 1 ? 'ERP, CRM, POS & HRMS Insights | COMPACCT Blog' : `ERP, CRM, POS & HRMS Insights | COMPACCT Blog – Page ${page}`} description="Explore practical articles on cloud ERP, CRM, retail software, digital transformation and business management from the COMPACCT team.">
+  <PageHero title="Insights & Resources" crumbs={[{ label: 'Blogs' }]} lead="Practical perspectives on cloud business software, process improvement and digital transformation." />
   <section class="section wrap">
     <div class="split" style="gap:54px">
       <div class="split__main">
@@ -40,7 +40,7 @@ const href = (n: number) => (n === 1 ? '/blogs/' : `/blogs/page/${n}/`);
       <aside class="split__aside" style="flex-basis:320px">
         <div class="card aside-card side-list"><h3>Categories</h3>{cats.map((c) => <a href="/blogs/"><span>{c.name}</span><span>{c.count}</span></a>)}</div>
         <div class="card aside-card"><h3>Tags</h3><div class="tagcloud">{tags.map((t) => <a href="/blogs/">{t}</a>)}</div></div>
-        <div class="aside-dark"><h3>Book A Demo</h3><a class="btn btn--yellow" href="/book-a-demo/">Book A Demo</a></div>
+        <div class="aside-dark"><h3>See COMPACCT in action</h3><p>Book a demo with our team.</p><a class="btn btn--yellow" href="/book-a-demo/">Book a Demo</a></div>
       </aside>
     </div>
   </section>

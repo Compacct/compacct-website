@@ -17,18 +17,21 @@ export type IndustryPage = {
   features: { title: string; intro: string; items: string[] } | null;
   benefits: { title: string; items: string[] } | null;
   faq: { q: string; a: string }[]; brochure: boolean; image: string | null;
+  seoTitle?: string; metaDescription?: string;
 };
 export type CaseStudy = {
   slug: string; name: string; title: string; article: Block[]; logo: string;
   modules?: string[]; modulesTitle?: string;
+  seoTitle?: string; metaDescription?: string; card?: string;
 };
-export type Post = { slug: string; title: string; date: string; cover: string; blocks: Block[]; categories: string[] };
+export type Post = { slug: string; title: string; date: string; cover: string; blocks: Block[]; categories: string[]; metaDescription?: string };
 export type InfoPage = { slug: string; title: string; blocks: Block[] };
 export type ProductPage = {
   slug: string; short: string; name: string; h1: string; hero: string;
   blocks: { title: string; text: string; img: string; tint: string }[];
   advTitle: string; advText: string; adv: string[]; modTitle: string;
   mods: { name: string; text: string }[]; faqs: { q: string; a: string }[];
+  seoTitle?: string; metaDescription?: string; lead?: string; closingCta?: string;
 };
 
 export const industryPages = industriesJson as unknown as Record<string, IndustryPage>;

@@ -13,11 +13,13 @@ const productTags: Record<string, string> = {
   'compacct-erp': 'Modern cloud ERP for every kind of business',
   'compacct-crm': 'Faster, easier communication with your clients',
   'compacct-pos': 'Cloud POS you can use on any device',
+  'compacct-hrms': 'Connected HR, attendance and payroll workflows',
 };
 const productIcons: Record<string, string> = {
   'compacct-erp': 'M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v5H4zM13 14h7v5h-7z',
   'compacct-crm': 'M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20a6 6 0 0 1 12 0M14 15a6 6 0 0 1 8 5',
   'compacct-pos': 'M4 4h16v6H4zM6 10v10h12V10M9 14h6',
+  'compacct-hrms': 'M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM5 20a7 7 0 0 1 14 0M18 5l1.5 1.5L22 4',
 };
 const chevron ='<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
 ---
@@ -33,6 +35,7 @@ const chevron ='<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="tru
   <div class="wrap">
     <a class="brand" href="/" aria-label="Compacct Cloud, home">
       <img src="/brand/compacct-logo.png" alt="Compacct Cloud" width="170" height="51" />
+      <span class="brand__cap">{site.tagline}</span>
     </a>
 
     <nav class="nav" aria-label="Main">
@@ -44,11 +47,11 @@ const chevron ='<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="tru
           </a>
 
           {item.menu === 'solutions' && (
-            <div class="mega mega--3">
+            <div class="mega mega--4s">
               <div class="wrap">
                 <div class="mega__intro">
                   <h3>Solutions</h3>
-                  <p>Three cloud systems that work on their own or together, from any device.</p>
+                  <p>Four cloud solutions that work on their own or together: ERP, CRM, POS and HRMS.</p>
                   <a class="btn btn--primary" href={site.demoUrl}>Book A Demo</a>
                 </div>
                 <div class="mega__cards">

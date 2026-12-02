@@ -1,938 +1,960 @@
 {
- "bakery-retail": {
-  "title": "Don't you think it is extremely difficult to manage a restaurant or bakery chain business single-handedly?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Have you tried to introduce Cloud ERP Software in your business?</p><p>The food-lovers take pleasure to indulge in the ecstatic ambiance of a lovely restaurant. The cakes and confectionery shops are always filled up with people who want to grab a bite of their favourite cake or pastry. But have you ever wondered what lies behind the apparent smooth management techniques of these popular chains of restaurants or most renowned bakery chains?</p><p>If you are a part of this industry, then you must be aware of all the technicalities that go on every day ceaselessly to make sure that no customer goes out of the outlet with a disappointed look on their face. Nobody can ever deny the fact that all these activities cannot be handled manually. The apparently easy-looking procedures often need the most modern ERP software solutions to help them keep track of the ongoing activities and manage them is the most professional way. And when we say 'modern ERP systems', it becomes very evident that we are talking about the latest cloud based ERP software for bakery and restaurant chains. Why are they important? Keep reading to find out!</p>"
-   },
-   {
-    "t": "h",
-    "text": "What is the significance of cloud ERP systems for bakery & restaurant chains?"
-   },
-   {
-    "t": "html",
-    "html": "<p>There is a vast range of activities that go inside a restaurant or a bakery. These activities together add various dimensions to the already existing complexity of the work of any owner, owning a restaurant chain, cake and confectionary chain, or other similar food businesses. Also, the owners of such businesses or the food manufacturers are supposed to be more cautious now about food safety and regulatory norms than ever before. Under such circumstances, investing in a smart cloud ERP system for restaurants is probably the best investment that you are ever going to make for your enterprise. Why cloud ERP? Because it can be accessed from anywhere! You need not visit each outlet every day to look after them. You can literally sit at your home, go on a business tour or a family vacation, and even then you will receive the entire information of your business at your fingertips. Therefore, the fact is very evident that advanced cloud based ERP software has the ability to change the whole dimension of your food business in just a matter of a few clicks.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Get in touch with the most reliable cloud ERP software development company in Kolkata"
-   },
-   {
-    "t": "html",
-    "html": "<p>We are happy and proud to tell you about our brain-child, Compacct ERP, that we have developed over the years so that no other small, medium or big business ever faces any hassle to manage their work procedures. Compacct ERP is a cloud based ERP software, embedded with the most modern features and enabled to give you a first-class experience in business management. Iconwizard Technologies, a software development company in Kolkata, has already become a trust-worthy name in the field of cloud based ERP, CRM and POS software development in Kolkata as well as some other parts of India. Our Compacct ERP allows for bakery chain expansion in India and we have provided cost-effective yet highly advanced solutions to many well-known names of the same field, including Kathleen Confectioners, Kookie Jar, and the likes.</p>"
-   }
-  ],
-  "features": {
-   "title": "Key features of Compacct ERP software for bakery & restaurant chains",
-   "intro": "<p>Compacct ERP is one such system that has the capability to handle all the operational, functional and managerial aspects of your food production business, restaurant chains, bakery chains, and so on. Although Compacct ERP software solutions can serve a lot of sectors equally, it can be customized according to industry specific needs and requirements. In the case of Bakery and Restaurant Chain business, there are certain features of the Compacct ERP system that adds value to your work to a great extent. Some of these key features are pointed out below:</p>",
-   "items": [
-    "Multiple Location Access & Management",
-    "Requisition Management",
-    "Inventory & Stock Management",
-    "Factory & Production Management",
-    "Dispatch Management",
-    "Special Order Tracking & Management",
-    "Return-To-Factory (RTF) Order Tracking",
-    "Damage Control & Management",
-    "Specific Area Management (for Managers)",
-    "Outlet or Franchise Management",
-    "Billing System Management",
-    "Hand-Held Device for Billing",
-    "Menu/Price Modification, Deletion & Management",
-    "Precise Reporting System",
-    "Sales & Customer Trends Analysis"
-   ]
+  "bakery-retail": {
+    "title": "Connect Bakery Production, Outlets and Sales",
+    "subtitle": "Manage food production, stock, dispatch, outlet billing and reporting across your bakery or restaurant chain.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Managing a bakery chain, confectionery business or restaurant network involves much more than serving customers. Behind every outlet are production schedules, ingredient requirements, stock transfers, dispatch activities and daily sales records. As the number of stores grows, coordinating these activities through separate systems can make operational oversight more difficult.</p><p>COMPACCT brings factory and outlet operations together with cloud ERP and POS capabilities. Production teams can review outlet requirements, while managers can monitor stock, sales and dispatch information. A connected approach helps the head office coordinate replenishment, review product movement and identify differences between demand and availability. By maintaining shared records, teams can spend less time assembling information from individual outlets and focus more on day-to-day business management.</p><p>For food businesses, flexibility is essential. Product ranges, prices, seasonal demand and outlet requirements can change frequently. A configurable solution helps teams maintain relevant product information, coordinate special orders and manage routine billing. Cloud access supports authorised managers who need to review business activity from stores, factories or other locations.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for bakery & restaurant chains?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT ERP and POS are designed to support multi-location food businesses by connecting requisition, inventory, factory production, dispatch, stock returns, damage tracking and billing. Management reports help owners and area managers review outlet performance and compare operational activity. The solution can be configured around your organisation’s production and distribution structure, helping teams maintain consistent workflows across locations.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Our team at Iconwizard Technologies works with bakery and food-service businesses to identify practical requirements across production, dispatch and retail counters. From product catalogues and outlet requisitions to billing and reporting, COMPACCT can be configured around the processes that matter to your business. We support structured implementation and training so staff can adopt the relevant workflows with confidence.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for bakery & restaurant chains",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Multi-location management",
+        "Outlet requisitions",
+        "Inventory and stock management",
+        "Factory and production management",
+        "Dispatch management",
+        "Special order tracking",
+        "Return-to-factory tracking",
+        "Damage and wastage tracking",
+        "Area manager reporting",
+        "Outlet and franchise management",
+        "POS billing",
+        "Handheld billing",
+        "Menu and price management",
+        "Operational reporting",
+        "Sales and customer analytics"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Cloud-hosted software",
+        "Multi-location access",
+        "Multi-device access",
+        "Mobile-friendly access",
+        "Mobile access for managers",
+        "Improved coordination",
+        "Industry-specific modules",
+        "Configurable workflows",
+        "Simplified employee tasks",
+        "Scalable outlet structure",
+        "Structured implementation"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Why use cloud ERP for bakery chains?",
+        "a": "<p>Connect production, stock, dispatch and outlet sales, giving managers a common view of daily operations.</p>"
+      },
+      {
+        "q": "Can multiple restaurants or stores use ERP?",
+        "a": "<p>Yes. Authorised staff can use the same cloud platform across outlets and branches.</p>"
+      },
+      {
+        "q": "Can remote factories access ERP?",
+        "a": "<p>Yes, with supported devices, internet connectivity and access permissions.</p>"
+      },
+      {
+        "q": "What is required to access ERP?",
+        "a": "<p>A compatible device, supported browser, reliable internet access and authorised credentials.</p>"
+      },
+      {
+        "q": "What operating systems are supported?",
+        "a": "<p>Confirm current compatible browsers, operating systems and billing devices with our team.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "bakery-retail",
+    "pageTitle": "Bakery Retail",
+    "seoTitle": "Bakery ERP & POS Software for Restaurant Chains | COMPACCT",
+    "metaDescription": "Manage food production, stock, dispatch, outlet billing and reporting across your bakery or restaurant chain. Explore COMPACCT cloud business software and book a demo."
   },
-  "benefits": {
-   "title": "Benefits of Compacct ERP system in bakery & restaurant chain business",
-   "items": [
-    "Cloud based server (i.e. no physical server is required)",
-    "Accessible from any preferred location",
-    "Accessible through any preferred device",
-    "Mobile device enabled cloud software",
-    "Separate mobile application available for outlet owners and area managers",
-    "Unhindered flow of efficient internal communication",
-    "Numerous valuable modules and sub-modules",
-    "Customization and incorporation of changes as per company's demands",
-    "Makes every task simpler for employees and managers",
-    "Fits into any and every size and structure of the enterprises",
-    "Pre-developed structure and quick implementation"
-   ]
+  "medicine-retail-and-wholesale": {
+    "title": "Cloud ERP for Medicine Retailers and Distributors",
+    "subtitle": "Manage medicine inventory, batch and expiry information, suppliers, billing and distribution.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Medicine retailers and distributors operate in an environment where accurate product, stock and transaction records are particularly important. Managing a large catalogue, multiple suppliers and frequent stock movements can be difficult when information is spread across separate systems. Pharmacy and wholesale teams need clear visibility into batches, expiry dates, reorder levels and outstanding payments.</p><p>A cloud-based ERP platform supports a connected approach to these activities. By maintaining product information, procurement records, stock movements and sales transactions within one system, teams can reduce manual duplication and coordinate daily operations more effectively. Management can monitor information across stores, warehouses and distribution points without relying on separate local records.</p><p>COMPACCT ERP for medicine retail and wholesale helps organisations manage their business processes around a centralised platform. Configurable workflows support product catalogues, inventory control, vendor management, billing and distribution. Batch and expiry tracking help staff identify stock that requires attention, while reporting supports purchasing and replenishment decisions.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for medicine retail & wholesale?"
+      },
+      {
+        "t": "html",
+        "html": "<p>Authorised users can work across stores, outlets, franchises and warehouses using supported devices and internet connectivity. This helps maintain consistent product and transaction records, compare sales activity across locations and coordinate stock availability. The solution can be configured around relevant medicine retail and distribution processes, including credit transactions and GST-related billing workflows.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies has experience developing business software for diverse industry requirements. Our team works with medicine retailers and wholesalers to understand product records, purchasing patterns, credit management, stock rules and reporting needs before configuring the relevant COMPACCT modules. We focus on practical workflows and structured implementation rather than unnecessary complexity.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for medicine retail & wholesale",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Centralised information management",
+        "Batch and expiry tracking",
+        "Product catalogue management",
+        "Vendor management",
+        "Inventory management",
+        "Finance and accounting",
+        "Multi-store and warehouse management",
+        "Product composition reference",
+        "Sales and distribution",
+        "Reorder level tracking",
+        "Fast-moving stock identification",
+        "GST billing and reporting",
+        "Billing and credit management",
+        "Customer follow-up management"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Multi-location access",
+        "Multi-device access",
+        "Accessible modules",
+        "Role-based access",
+        "Internal and external coordination",
+        "Centralised records",
+        "Financial workflows",
+        "Online reporting",
+        "Customer and supplier management",
+        "Sales and service support",
+        "Configurable organisation structure",
+        "Customisation options"
+      ]
+    },
+    "faq": [
+      {
+        "q": "What are the benefits for pharmacy businesses?",
+        "a": "<p>Manage stock, batches, expiry information, vendors, billing and branch-level reporting in one platform.</p>"
+      },
+      {
+        "q": "Can stores and warehouses use the same system?",
+        "a": "<p>Yes. Authorised users across stores and storage facilities can access relevant records using configured permissions.</p>"
+      },
+      {
+        "q": "Which operating systems are supported?",
+        "a": "<p>Use a current supported browser on a compatible device; confirm compatibility with our team.</p>"
+      },
+      {
+        "q": "Can staff access ERP from a remote warehouse?",
+        "a": "<p>Yes, with a supported device, internet connection and appropriate access rights.</p>"
+      },
+      {
+        "q": "What is required to access the system?",
+        "a": "<p>A compatible device, supported modern browser, reliable internet connection and authorised login.</p>"
+      },
+      {
+        "q": "Can the ERP help track medicine expiry?",
+        "a": "<p>Yes. Batch and expiry information can be recorded and reviewed to support stock rotation and identify products requiring attention. Confirm the configured issue policy during implementation.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "medicine-retail-and-wholesale",
+    "pageTitle": "Medicine Retail And Wholesale",
+    "seoTitle": "Pharmacy ERP Software for Medicine Retail & Wholesale | COMPACCT",
+    "metaDescription": "Manage medicine inventory, batch and expiry information, suppliers, billing and distribution. Explore COMPACCT cloud business software and book a demo."
   },
-  "faq": [
-   {
-    "q": "What is the importance of cloud-based Compacct ERP software in Bakery & Restaurant Chains?",
-    "a": "<p>The major benefits of Compacct ERP software for Bakery & Restaurant Chains are mentioned in one of the sections above. Have a read and you will know the benefits. Otherwise, you can always visit the 'Solutions' section and click on 'Compacct ERP' to gain further knowledge about the software that we have developed.</p>"
-   },
-   {
-    "q": "In case there are multiple restaurants or stores, can I access the Compacct ERP software from all of them?",
-    "a": "<p>Yes, sure! Compacct ERP software is accessible from multiple locations. Being a cloud based software, Compacct ERP software needs no physical server to be operated. Therefore, you can use this software from all the locations where your outlets or stores are situated, or you can access it from any other place as well.</p>"
-   },
-   {
-    "q": "In case my food production factory is located at a distant place, can the employees access the Compacct ERP software from that place?",
-    "a": "<p>Yes, definitely! Compacct ERP is accessible from remote locations, if there a stable internet connection is available in that location.</p>"
-   },
-   {
-    "q": "What are the things that are required to access the Compacct ERP software for a restaurant chain or bakery chain business?",
-    "a": "<p>You basically need only three things to access the cloud based Compacct ERP software:</p><ol><li>Your mobile phone (or any other responsive device like laptop or tablet)</li><li>Stable internet connection</li><li>Any web browser (Google Chrome, Mozilla Firefox, etc)</li></ol>"
-   },
-   {
-    "q": "What are the operating systems that support Compacct ERP system?",
-    "a": "<p>The Compacct ERP software is supported by all renowned operating systems, including Windows OS & Windows Phone, Android, iOS, macOS, Linux, and others.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "bakery-retail",
-  "pageTitle": "Bakery Retail"
- },
- "medicine-retail-and-wholesale": {
-  "title": "Hey, do you want to enhance the work-process of your medicine retail or wholesale business? do you want to make it faster and easier with cloud based medical ERP systems?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Do you still follow the traditional way of keeping records for your medicine wholesale or retail business? Do you have enough time to do so in this fast-moving age of modern technology and scientific advancements? In case your answer is no, then we have something very unique and significant for you! Here, we are going to talk about cloud ERP software which can help you immensely in the maintenance and management of your business related to medicine, whether it is a multi-location medical shop franchise or a wholesale medicine stock and supply business. As a fruit of the most modern experiments, today the ERP system doesn't need a physical server to be implemented or operated. Such advanced ERP systems are better known as cloud based ERP systems and they have altogether created a unique place for themselves in the ever-expanding market of business administration and development.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Are you aware of cloud based ERP for medical store and medicine wholesale businesses?"
-   },
-   {
-    "t": "html",
-    "html": "<p>Traditional ERP software have specific advantages of their own but cloud based ERP solutions certainly go deeper than any of the server-based systems. One such cloud based ERP software can be accessed from any location and not just only from the four walls of your business establishment. Another very interesting fact here is that cloud based ERP software has a multi-device access, which means that it can be accessed from any specific responsive device like mobile phones, tablets, laptops or any other similar device that has stable internet connection and an accessible web-browser.</p><p>If we talk about the medicine retail and wholesale market particularly, there are numerous advantages that you can gain if you are willing to invest in a smart cloud ERP for wholesale and retail. We have developed one such unique system, named Compacct ERP, which has comprehensive ERP solutions for pharmacy-based retail shops, medicine stores, and wholesale stores. This extraordinary cloud based ERP system can help you in accounting, inventory management, daily sales management, stock management, and all other important aspects of your business. Compacct ERP is a power-packed medical business management system that is specially crafted to make your daily work faster, easier and hassle-free. This one single software can take any shape and size, according to the structure and requirements of your business. Therefore, it is suitable for all kinds of medicine stores (traditional or online), pharmacies, wholesale or retail businesses of any shape and size. Want to know more about the Compacct ERP Software? Keep reading!</p>"
-   },
-   {
-    "t": "h",
-    "text": "Consult with one of the best cloud ERP software development company in Kolkata"
-   },
-   {
-    "t": "html",
-    "html": "<p>Here's your ultimate chance to work with one of the pioneers of cloud ERP software in India. Iconwizard Technologies is a well-known name when it comes to cloud based ERP software development in India. We have been working tirelessly since 2002 to provide you cloud based ERP, CRM, POS and other similar software solutions that can make your work effortless so that you don't feel tired at the end of the day. Our brain-child, Compacct ERP, a cloud-based ERP system, is developed in a unique way that effectively uses the most advanced cloud based technologies and emphasizes on providing you a first-class experience while using it for your medical wholesale or retail business.</p>"
-   }
-  ],
-  "features": {
-   "title": "Key features of Compacct CRM in medicine retail & wholesale industry",
-   "intro": "<p>After years of hard work, we have developed one such cloud based ERP software for medical distributors that can do the work of ten other systems together. Although our software has a host of interesting features, here we are giving you a list of the significant features of the Compacct ERP system that are specifically valid in the case of medicine retail and wholesale businesses.</p>",
-   "items": [
-    "Basic & Broad-Level Information Management",
-    "Minute Expiry Date Management",
-    "Vivid Catalogue Management",
-    "Effective Vendor Management",
-    "Complete Inventory Management",
-    "Finance & Accounts Management",
-    "Multi-Location Store/Shop/Franchise Management",
-    "Related-Product Identification (according to the composition of the medicine)",
-    "Sales & Distribution Management",
-    "Regular Reorder Level Tracking",
-    "Fast-Moving Product Identification & Restoring",
-    "GST Management System - Billing & Filling",
-    "Regular Billing & Credit Management System",
-    "Regular Follow-Up Management"
-   ]
+  "retail-industry": {
+    "title": "Connect Your Retail Stores with Cloud ERP",
+    "subtitle": "Manage sales, stock, customers and finance across your retail outlets from one connected platform.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Retail businesses need timely information about stock, sales, customer demand and profitability to make informed decisions. As an organisation expands into multiple stores, manually consolidating transactions and reports becomes increasingly challenging. Store teams need consistent product information and billing processes, while management needs a consolidated view of performance across branches.</p><p>COMPACCT cloud ERP for retail brings these activities together. Authorised users can review information from different outlets, coordinate purchases and stock replenishment, and monitor sales without having to visit every location. A centralised approach helps reduce duplicate records and improves coordination between store teams, warehouses and the head office.</p><p>Unlike a system tied to a single desktop, a cloud-hosted ERP can be accessed through supported browsers and devices with internet connectivity. Managers can review sales reports, check stock availability and follow operational activities while working remotely. This helps teams respond to changing business requirements and maintain more consistent processes across stores.</p><p>The solution also connects point-of-sale operations with inventory and financial workflows. This makes it easier to understand the relationship between product movement, sales and accounting, while supporting better planning for purchasing and distribution.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for retail industry?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT ERP is designed for retail businesses operating across stores, showrooms, warehouses and franchise locations. It supports configurable modules for inventory, sales, customer management, purchasing, distribution and accounts. With relevant access permissions, store teams can manage daily transactions and managers can review consolidated business information. The platform is intended to help growing retailers establish consistent operations without maintaining a separate application server at each store.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies Pvt. Ltd., based in Kolkata, has been developing business software since 2002. Our team works with retail organisations to understand their store structure, billing requirements, stock processes and reporting needs. We configure COMPACCT around practical workflows and support implementation and training. Whether your business operates a single store or a network of outlets, our approach focuses on helping you connect your operations and maintain clearer control.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for retail industry",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Centralised reporting and monitoring",
+        "Customer relationship management",
+        "Employee management",
+        "Multi-store and showroom management",
+        "Inventory tracking and stock valuation",
+        "Integrated POS billing",
+        "E-commerce integration",
+        "Sales and customer analytics",
+        "Sales and distribution",
+        "Finance and accounting"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Multi-location access",
+        "Multi-device access",
+        "Internal coordination",
+        "Customer communication",
+        "Easy-to-use modules",
+        "Centralised information",
+        "Management reporting",
+        "Financial visibility",
+        "Customer and supplier management",
+        "Configurable workflows",
+        "Scalable store structure",
+        "Structured implementation"
+      ]
+    },
+    "faq": [
+      {
+        "q": "What are the benefits of cloud ERP for retailers?",
+        "a": "<p>Cloud ERP connects billing, stock, purchasing and reports, helping retailers improve inventory visibility and coordinate operations across stores.</p>"
+      },
+      {
+        "q": "Can multiple outlets access the same ERP?",
+        "a": "<p>Yes. Authorised users at multiple stores can work in a common cloud environment, subject to configured access permissions.</p>"
+      },
+      {
+        "q": "Can managers access ERP remotely?",
+        "a": "<p>Yes. Use a supported device, modern browser and reliable internet connection to access authorised information.</p>"
+      },
+      {
+        "q": "Which operating systems are supported?",
+        "a": "<p>COMPACCT is browser based. Confirm current supported browsers and operating systems during implementation.</p>"
+      },
+      {
+        "q": "Does ERP support stock valuation?",
+        "a": "<p>Yes. Inventory management can track stock movement, relevant batch or serial details, and valuation according to configured business processes.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "retail-industry",
+    "pageTitle": "Retail Industry",
+    "seoTitle": "Cloud ERP Software for Retail & Multi-Store Businesses | COMPACCT",
+    "metaDescription": "Manage sales, stock, customers and finance across your retail outlets from one connected platform. Explore COMPACCT cloud business software and book a demo."
   },
-  "benefits": {
-   "title": "Benefits of Compacct ERP system in medicine retail & wholesale industry",
-   "items": [
-    "Multi-Location Access & Management",
-    "Multi-Device Access & Management",
-    "Easily Accessible Modules & Sub-Modules",
-    "Easy User & Admin Management",
-    "Smooth Flow of Internal & External Communication",
-    "Complete Information Management System",
-    "Efficient Financial Management Procedures",
-    "Report Formation & Online Reporting Management",
-    "Consumer & Supplier Management",
-    "Pre-Sales & Post-Sales Support",
-    "Structure & Size Changeable According to Organization",
-    "Scope of Customization"
-   ]
+  "manufacturing-industry": {
+    "title": "Cloud ERP for Manufacturing and Production Management",
+    "subtitle": "Connect procurement, material planning, production, job work, inventory and sales.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Manufacturing businesses depend on the coordination of materials, production resources, people and customer demand. From purchasing raw materials to delivering finished goods, every stage generates information that needs to be recorded and shared. When departments work with separate records, management may struggle to identify shortages, production delays or mismatches between planned and actual activity. A manufacturing ERP platform helps connect these processes so teams can work with clearer information.</p><p>COMPACCT cloud manufacturing ERP supports purchasing, material management, production, job work and order tracking through a connected system. Procurement teams can review material requirements, production teams can coordinate activities and managers can monitor relevant reports across locations. Maintaining common records helps reduce duplicate data entry and enables better communication between stores, factories, sales and accounts.</p><p>A configurable ERP is especially useful when manufacturing processes differ by product, factory or job-work arrangement. It helps establish repeatable workflows while accommodating relevant organisational requirements. A cloud-based delivery model also enables authorised users at different factories and offices to access information without maintaining an application server at every site.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for manufacturing industry?"
+      },
+      {
+        "t": "html",
+        "html": "<p>The manufacturing solution brings together material tracking, manufacturing process management, machine and workforce information, job-work control, production orders and supply management. With consistent transaction records and management reporting, teams can review activities across the production cycle and make more informed decisions on purchasing, inventory and sales. Workflows can be configured according to your business structure and operational priorities.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies Pvt. Ltd. has been developing business software since 2002. We work with manufacturing organisations to understand their procurement, production, job-work and inventory processes. Our implementation approach focuses on mapping existing workflows, configuring the relevant modules, preparing data and training users to support a practical transition to connected business management.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for manufacturing industry",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Material management (local and imported)",
+        "Manufacturing process management",
+        "Production line control",
+        "Machine management",
+        "Skilled workforce management",
+        "Job-work process management",
+        "Order number tracking",
+        "Bulk and stock orders",
+        "Demand and supply management",
+        "Operations and sales management"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Cloud-hosted application",
+        "Multi-location access",
+        "Responsive device access",
+        "Structured implementation",
+        "Modern browser access",
+        "Cross-platform compatibility",
+        "Connected modules",
+        "Configurable workflows",
+        "Operational visibility"
+      ]
+    },
+    "faq": [
+      {
+        "q": "What are the benefits for manufacturers?",
+        "a": "<p>Connect materials, procurement, production, job work and inventory while improving visibility into orders and operational reports.</p>"
+      },
+      {
+        "q": "Can ERP be used across factories?",
+        "a": "<p>Yes. Authorised users can access relevant information across factories, warehouses and offices from a shared cloud platform.</p>"
+      },
+      {
+        "q": "What is required to access ERP?",
+        "a": "<p>A compatible device, supported browser, reliable internet and an authorised login.</p>"
+      },
+      {
+        "q": "Does ERP support material management?",
+        "a": "<p>Yes. Materials, purchase activity, stock movements and locally sourced or imported material records can be managed according to the configured workflow.</p>"
+      },
+      {
+        "q": "Why choose COMPACCT for manufacturing?",
+        "a": "<p>Its modular approach connects manufacturing, inventory, purchasing and sales processes while allowing configuration around operational requirements.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "manufacturing-industry",
+    "pageTitle": "Manufacturing Industry",
+    "seoTitle": "Cloud Manufacturing ERP Software in India | COMPACCT",
+    "metaDescription": "Connect procurement, material planning, production, job work, inventory and sales. Explore COMPACCT cloud business software and book a demo."
   },
-  "faq": [
-   {
-    "q": "What are the main benefits of cloud-based Compacct ERP for medical store?",
-    "a": "<p>Please check the section above that states the industry-specific features of the Compacct ERP software in detail. That section will give you a fair idea of what benefits you can gain if you are willing to use our cloud based ERP for medical stores. Or you can also check out the \"Solutions\" section of our website to know more about the software in general.</p>"
-   },
-   {
-    "q": "Can I access the Compacct ERP system from various medical stores, outlets, shops or even franchises and store-houses?",
-    "a": "<p>Yes, definitely. The best part of using a cloud based system is that it can be accessed from any location, including your business location. But you don't need to sit in front of your desktop system for the whole day to access it. If you have the login credentials and permission to access the software, then you also have the chance to access it from anywhere you want.</p>"
-   },
-   {
-    "q": "Which operating systems support the Compacct ERP software?",
-    "a": "<p>Another key benefit of using the Compacct ERP software is that it is supported by every popular operating system, which essentially includes Windows OS, Windows Phone, iOS, Android, Linux, and others.</p>"
-   },
-   {
-    "q": "If we visit a distant warehouse or storage house, can we access the Compacct ERP system from that place?",
-    "a": "<p>Yes, most certainly! On-premise ERP software required physical servers to be accessed. Therefore, such systems can be accessed only from the locations that come under the coverage of the server. But in the case of Compacct ERP system, the whole process takes place on a cloud based server which can be accessed from any place. So, no matter how far you travel, you will be able to access the Compacct ERP system.</p>"
-   },
-   {
-    "q": "What are the things that I basically need to access the Compacct ERP software?",
-    "a": "<p>As we have mentioned more than once, the Compacct ERP software is very easily accessible. You basically need only three things to access it. They are as follows -</p><ol><li>You need to have any responsive device, like a laptop, mobile, tablet, etc.</li><li>You need an internet connection which is stable (if not very fast).</li><li>You need to have a working web-browser like Google Chrome, Internet Explorer, Mozilla Firefox, etc.</li></ol>"
-   },
-   {
-    "q": "Will the Compacct ERP software help in expiry date maintenance and management of the medicines that are stocked?",
-    "a": "<p>Yes, of course! One of the special features of the cloud based ERP software is that it can help you to sell the medicines in a first-in/first-out basis. Proper information of all the newly-added and existing medicines will be accumulated and you will be guided to sell those medicines first, which are stocked earlier, with a faster expiry date.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "medicine-retail-and-wholesale",
-  "pageTitle": "Medicine Retail And Wholesale"
- },
- "retail-industry": {
-  "title": "Hey, do you know about modern ERP systems?",
-  "subtitle": "Or are you still stuck with on-premise ERP systems to manage your retail business?",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>In an age when modernization reigns supreme at every sphere of life, do you still have enough time to sit on one fixed chair for the whole day so that you can access your ERP software for MIS reports or other purposes?</p><p>Obviously not! What happens when your business is spread across various locations? How are you going to approve or disapprove a certain task that is going on in a distant branch? Cloud based ERP systems saves your time and gives you the opportunity to do your work from any location or device. Do you know enough about them?</p><p>Traditional ERP systems implementation was a revolution back in their time. But with the advancement of time and technology, desktop-based ERP systems are no longer the realistic solution for your retail business. What if we tell you that we have a magnificent cloud ERP system that can be accessed from multiple locations and through multiple devices, will you still keep using the age-old ERP systems that are stagnant, accessible only by desktops and can be operated only in a particular location? Why not take advantage of the latest technology that is available right now?</p><p>When we are speaking of modern technology, then what can be more specifically modern than cloud based ERP systems? This is one such unconventional ERP system that has a wide range of significant features and yet you don't need a physical server anywhere to access this system. This makes cloud based ERP system management and functionality ten times better than what it used to be. You just need a responsive device, a browser, and a good internet connection. If you have these three things, then you have enough resources to access your organization's cloud ERP system. You can easily access cloud based ERP systems from any device, which includes laptops, desktops, mobile phones, tablets, or any other similar devices.</p><p>After years of experience and hard work, we have developed notable cloud ERP solutions that can make all the work of your retail business almost effortless. This cloud ERP software can help you manage all your official operations so that ultimately your work becomes easier than ever before and you can handle more than one aspect of your business at a go, even when you are on a vacation. Are you interested to know more?</p>"
-   },
-   {
-    "t": "h",
-    "text": "Why do you need a cloud-based Compacct ERP system?"
-   },
-   {
-    "t": "html",
-    "html": "<p>If you have read this far, then this definitely means that you want to know more about our revolutionary cloud-based ERP system. The system that we have toiled and developed for years is better known as Compacct ERP. This is a unique ERP system that is supported by cloud platforms like Microsoft Azure. This cloud ERP for retail business is specially crafted so that you can run and manage your retail business, with multiple outlets, with much ease and effortlessness. So, let us give you a brief idea about the key features that you can enjoy if you opt to use Compacct ERP for your growing retail business.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Work with the fastest-evolving cloud ERP software development company in Kolkata"
-   },
-   {
-    "t": "html",
-    "html": "<p>Let us take this chance to introduce you to our company which is now a common name in the field of ERP Software companies in India - Iconwizard Technologies Pvt. Ltd. We are based out of Kolkata and we are in this field for more than a decade now. We have a team of dedicated developers who work day-in and day-out to make your work easier.</p><p>Iconwizard is a leader in the business of cloud ERP & CRM software products for numerous established companies in the industry-specific market. Our cloud-based ERP system, Compacct ERP, is created in such a way that effectively deploys modern cloud technology and focuses on giving an exclusively impressive experience to all its users.</p><p>Now, let us tell you about some remarkable benefits of the Compacct ERP System.</p>"
-   }
-  ],
-  "features": {
-   "title": "Key features of Compacct ERP system in retail industry",
-   "intro": "<p>Here is a list of extraordinary features of the Compacct ERP system that are widely applicable in case of all kinds of big or medium-sized business related to the retail industry.</p><p>Just have a look!</p>",
-   "items": [
-    "Real-time Monitoring & Information Management",
-    "Effective Customer Relationship Management & Retention of Old Customers",
-    "Employee Management on a Broad Scale",
-    "Outstanding Outlet/Showroom Management (in case of more than one, multi-location Outlets/Showrooms)",
-    "Effective Inventory Tracking & Management",
-    "Integrated Point-Of-Sale System Implementation",
-    "Integration of E-Commerce System",
-    "Analytics on Sales & Customer Trends",
-    "Sales & Distribution Management",
-    "Finance & Accounts Management"
-   ]
+  "project-management": {
+    "title": "Plan, Track and Manage Projects with COMPACCT",
+    "subtitle": "Bring tasks, resources, timelines, costs and reporting together.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Project management software helps organisations coordinate work with defined objectives, deadlines and deliverables. Teams can organise tasks, assign responsibilities, review schedules and track progress against planned milestones.</p><p>A project management platform should help teams understand what needs to be completed, who is responsible and how work is progressing. Connected reporting supports better visibility into resource allocation, pending activities and dependencies.</p><p>COMPACCT provides a configurable approach to task and project tracking, with business management capabilities that connect relevant procurement, inventory and finance activities. Managers can review project information, coordinate teams and identify issues that may need attention.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for project management?"
+      },
+      {
+        "t": "html",
+        "html": "<p>A shared project environment enables managers to review task status, assign responsibilities and monitor timelines. Where configured, project reporting can connect costs, material requirements and procurement activities to support better planning and coordination across departments.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Our team works with your organisation to assess project workflows and identify the modules that best fit your requirements. COMPACCT can support a structured approach to project tracking and connected business operations without requiring teams to work across unnecessary systems.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for project management",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Project planning and tracking",
+        "Resource allocation",
+        "Production workflow management",
+        "Material requirement planning",
+        "Production and logistics coordination",
+        "Cost and budget monitoring",
+        "Scheduling and task assignment",
+        "Vendor and procurement management",
+        "Quality tracking",
+        "Reporting and analytics",
+        "Inventory, accounts and HR integration"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Project visibility",
+        "Timeline monitoring",
+        "Department coordination",
+        "Resource visibility",
+        "Cost control",
+        "Procurement coordination",
+        "Data-driven reporting",
+        "Process accountability",
+        "Configurable workflow",
+        "Scalable organisation structure",
+        "Structured implementation"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Can we manage multiple projects?",
+        "a": "<p>Yes. Project records and dashboards help authorised managers review progress and resources across projects.</p>"
+      },
+      {
+        "q": "Can production and logistics be connected?",
+        "a": "<p>Relevant production, inventory, purchasing and logistics modules can be configured to support connected workflows.</p>"
+      },
+      {
+        "q": "How does it support cost control?",
+        "a": "<p>Track planned and actual activities, costs and resources through configured project and financial reporting.</p>"
+      },
+      {
+        "q": "Can it be customised?",
+        "a": "<p>Yes. Discuss your project structure, workflow and reporting requirements with our implementation team.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "project-management",
+    "pageTitle": "Project Management",
+    "seoTitle": "Cloud Project Management & ERP Software | COMPACCT",
+    "metaDescription": "Bring tasks, resources, timelines, costs and reporting together. Explore COMPACCT cloud business software and book a demo."
   },
-  "benefits": {
-   "title": "Benefits of using Compacct ERP system in retail industry",
-   "items": [
-    "Easily accessible from any location",
-    "Can be operated through any responsive device",
-    "Ensures a faster flow of internal communication",
-    "Ensures hassle-free external communication",
-    "Easy-to-use modules and sub-modules",
-    "Effective for information management",
-    "Effective for report formation and reporting related activity",
-    "Effective for financial management",
-    "Control over customer and supplier management",
-    "Customization as per the needs of the company",
-    "Takes shape according to the size and structure of any organization",
-    "Ready-made structure and fast implementation"
-   ]
+  "warehousing-logistics": {
+    "title": "Connect Warehousing, Freight and Logistics Operations",
+    "subtitle": "Manage stock movement, dispatch, procurement, freight and financial records across locations.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Warehousing and logistics businesses manage frequent movement of goods, orders, customer requirements and delivery information. When records are maintained separately at each location, teams may lose visibility into stock availability, dispatch status and related costs. A connected ERP platform provides a common environment for coordinating activities and reviewing information across warehouses.</p><p>COMPACCT cloud ERP supports inventory, materials, purchase management, freight and dispatch processes. Teams can record movements, coordinate customer orders and review transaction information through configurable modules. Managers can monitor daily activities across branches and use reports to support operational planning.</p><p>Cloud delivery allows authorised users to work with relevant data through supported browsers and devices. A shared platform helps reduce repetitive record keeping and provides greater consistency between warehouses, offices and field operations.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for warehousing & logistics?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT connects operational and financial workflows, helping logistics organisations coordinate freight records, purchasing, stock, dispatch and related reporting. It is designed to reduce dependence on disconnected systems and adapt to the requirements of distributed operations. Access permissions help separate responsibilities while supporting collaboration across departments and locations.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies works with businesses to understand their warehouse structure, freight processes, inventory rules and reporting needs. Our team supports the configuration and rollout of relevant COMPACCT modules and helps users adopt connected workflows that fit their operational requirements.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for warehousing & logistics",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Freight management",
+        "Customer relationship management",
+        "Material management",
+        "Material requirement planning",
+        "Purchase management",
+        "Production management",
+        "Production scheduling",
+        "Quality management",
+        "Job-work management",
+        "Finance and accounting",
+        "Human resource management",
+        "Mobile tracking access"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Multi-location access",
+        "Multi-device access",
+        "Connected modules",
+        "Cloud hosting",
+        "Reduced on-premises infrastructure",
+        "Flexible access",
+        "Configurable processes",
+        "Centralised information",
+        "Daily operational visibility",
+        "Internal coordination",
+        "Online reporting",
+        "Role-based access"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Why choose ERP for warehousing and logistics?",
+        "a": "<p>It connects stock, dispatch, freight, purchases and finance to improve coordination and reporting across facilities.</p>"
+      },
+      {
+        "q": "Which operating systems are supported?",
+        "a": "<p>COMPACCT is browser based; confirm currently supported browsers and devices during implementation.</p>"
+      },
+      {
+        "q": "Does it support freight management?",
+        "a": "<p>Configured freight workflows can support quotations, bookings, pickup, dispatch and shipment-related records.</p>"
+      },
+      {
+        "q": "Do we need a physical application server?",
+        "a": "<p>No dedicated on-premises application server is normally required for the cloud solution; connectivity and compatible devices are needed.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "warehousing-logistics",
+    "pageTitle": "Warehousing & Logistics",
+    "seoTitle": "Cloud ERP for Warehousing & Logistics | COMPACCT",
+    "metaDescription": "Manage stock movement, dispatch, procurement, freight and financial records across locations. Explore COMPACCT cloud business software and book a demo."
   },
-  "faq": [
-   {
-    "q": "What are the key benefits of cloud-based ERP software in retail industry?",
-    "a": "<p>We have already mentioned the major benefits of our cloud-based Compacct ERP system above. Please go through it to know more about our software. Or visit the 'Solutions' section of our website and click on 'Compacct ERP' and you will get a detailed idea about the remarkable ERP software that we have developed.</p>"
-   },
-   {
-    "q": "Can we access the Compacct ERP Software from multiple locations simultaneously or from multiple stores/outlets/showrooms?",
-    "a": "<p>Yes, absolutely. The biggest advantage of a cloud-based ERP system is that it can be accessed from any location by anyone who has permission to access the system. The person can be the admin or any other end-user. Therefore, one such system like Compacct ERP is highly relevant and effective for multi-location companies or retail businesses with multiple branches, stores, outlets or showrooms. Unlike traditional ERP systems, presence of a physical server is not necessary here.</p>"
-   },
-   {
-    "q": "Can we access the Compacct ERP software from a remote location?",
-    "a": "<p>Unlike traditional ERP systems that required the presence of physical servers, Compacct ERP, being a cloud rooted platform, needs no such physical servers to be implemented or accessed. Therefore, this ERP system can be accessed from any remote location but you will need three specific things for that. Those three things are -</p><ol><li>One responsive device (laptop, mobile, tablet, etc)</li><li>Stable internet connection</li><li>Accessible web-browser (Google Chrome, Mozilla Firefox, etc).</li></ol>"
-   },
-   {
-    "q": "What are the operating systems that support Compacct ERP system?",
-    "a": "<p>The best part of using Compacct ERP is that it is supported by almost all popular operating systems, including Windows 7, Windows 8, Windows 10, Windows Phone, Android, iOS, macOS, Raspberry Pi, and Linux.</p>"
-   },
-   {
-    "q": "In the case of retail businesses, will the Compacct ERP system help in stock management and valuation?",
-    "a": "<p>Yes, obviously. In the case of traditional ERP systems, there are certain limitations when it comes to stock management. But a cloud-based ERP system, like Compacct ERP, will help you track the serial numbers or batch numbers of your available and sold products. Also, you will get to know the exact stock valuation with the help of such noteworthy cloud ERP software.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "retail-industry",
-  "pageTitle": "Retail Industry"
- },
- "manufacturing-industry": {
-  "title": "Have you heard about the most modern cloud manufacturing ERP system?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>The cloud-based manufacturing ERP system can actually help you to take care of your hefty manufacturing business in a neat and clean manner. The whole concept of a manufacturing business depends mostly on three essential factors — the manufacturing process, the demand for the product, and the supply of the product in the market. These three factors then combine manifold processes that are critical and crucial at the same time. Managing all the daily activities is tough if handled manually. Then why not take the help of one such advanced software that can decrease your work to a great extent? Processes to keep track of all records are countless. This includes conventional techniques like using excel sheets, desktop manufacturing ERP software or even on-premises ERP system. But what happens when the business is spread across many locations? Will the on-premise versions of the ERP software be helpful in this case? The simple answer is no. Then what is the solution? Cloud-based manufacturing ERP system is actually the answer for you!</p>"
-   },
-   {
-    "t": "h",
-    "text": "Why is it important to choose an appropriate manufacturing ERP software for your manufacturing business?"
-   },
-   {
-    "t": "html",
-    "html": "<p>Let us now try to decode why cloud manufacturing ERP software can prove to be a turning point in your business. A manufacturing ERP software, which is cloud-based, brings in a lot of appreciable advantages in every department of your venture. Crucial segments of your business, including material management, manufacturing process, planning and development of products, a sales record, customer trend analysis, and the likes can be easily managed with a few clicks if you are willing to confide in a cloud-based manufacturing ERP system. Such manufacturing ERP is actually crafted in such a way that it can properly assimilate and handle all the key operations of your manufacturing business, however big or widespread it may be. Minute advantages of cloud-based manufacturing ERP software are that you can actually access this software from any possible location and through any device that has a stable internet connection.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Consult with one of the top-rated ERP software development company"
-   },
-   {
-    "t": "html",
-    "html": "<p>It is often hard to choose the right software development company in India to confide in. But we have solutions to all your problems. Iconwizard Technologies has been involved in the creation of manufacturing ERP software since 2002. We have worked with several reputed clients all over India. With true dedication and hard work, we have developed a cloud ERP system, Compacct ERP, which is highly modern and affordable at the same time. It follows the principles of Microsoft Dynamics but still it is very different in approach and matter. Compacct ERP is filled with more features than what you generally expect from any ERP software and yet, it is so reasonably priced that one and all can get it installed for their manufacturing businesses in India.</p>"
-   }
-  ],
-  "features": {
-   "title": "Outstanding features of the Compacct manufacturing ERP software",
-   "intro": "<p>The version of Compacct ERP that is meant for manufacturing businesses is developed with such a sensibility that makes it ideal for manufacturing houses based out of India.</p><p>Our cloud based manufacturing ERP software, Compacct ERP, is replete with certain great features that can be highly beneficial for your manufacturing business. Some of the key features are noted below:</p>",
-   "items": [
-    "Material Management (Including local purchase and imported materials)",
-    "Manufacturing Process Management",
-    "Production Line Control",
-    "Machine Management",
-    "Skilled Labour Management",
-    "Job Work Process Control & Management",
-    "Order Number Tracking",
-    "Bulk Order/ Stock Order Management",
-    "Demand & Supply Management",
-    "Operations & Sales Management"
-   ]
+  "support-and-service": {
+    "title": "Deliver Better Support with Connected Service Management",
+    "subtitle": "Manage support tickets, service visits, customer records, follow-ups and finance.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Service businesses need to respond to customer requests promptly while maintaining consistent records of work performed. When tickets, appointments, customer information and service history are stored separately, employees can spend unnecessary time searching for information. A cloud ERP and CRM platform can connect service processes with customer and transaction records.</p><p>COMPACCT supports customer profiles, support tickets, appointments, repair or rental information, product loans and follow-up activities. Service teams can review relevant history when handling customer requests, while managers can monitor assigned activities and operational reporting. This helps establish a more consistent service process across locations.</p><p>Field-based staff may need information while visiting customers or working away from the main office. Authorised cloud access through supported devices helps them work with relevant records and coordinate with office teams. A shared platform also helps connect service delivery with financial activities.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for support & services?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT provides configurable service management modules that connect helpdesk, customer records, appointments, vendor information, repair details and finance. Organisations can establish processes that suit their service model and use online reporting to improve visibility into day-to-day activity. Access controls help ensure users work with information appropriate to their responsibilities.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies works with service-oriented organisations to understand their customer interactions, ticket workflow, scheduling and reporting requirements. Our team can configure relevant modules and provide user guidance through implementation. The aim is to help service teams deliver consistent processes while maintaining clearer management visibility.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for support & services",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Support ticket management",
+        "Product loan management",
+        "Vendor management",
+        "Spare-parts rental and repairs",
+        "Digital customer records",
+        "Customer database management",
+        "Appointment scheduling",
+        "Visit information",
+        "Follow-up management",
+        "Customer relationship management",
+        "Finance management",
+        "Centralised information management"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Multi-location access",
+        "Multi-device access",
+        "Configurable modules",
+        "Customer record access",
+        "Online reporting",
+        "Internal coordination",
+        "Mobile-friendly access",
+        "Cloud hosting",
+        "Reduced local infrastructure",
+        "Role-based access",
+        "Customisable workflows",
+        "Structured implementation"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Why choose ERP for services?",
+        "a": "<p>It connects ticket history, customer records, appointments and financial information in one platform.</p>"
+      },
+      {
+        "q": "Can field staff access records while visiting customers?",
+        "a": "<p>Yes, authorised staff can access relevant information through supported devices and internet connectivity.</p>"
+      },
+      {
+        "q": "Does COMPACCT support tickets?",
+        "a": "<p>Yes. Support ticket management helps teams record requests, review customer history and monitor service progress.</p>"
+      },
+      {
+        "q": "How do we access COMPACCT?",
+        "a": "<p>Use a compatible device, supported browser, internet connection and authorised login.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "support-and-service",
+    "pageTitle": "Support & Service",
+    "seoTitle": "Service Management ERP & CRM Software | COMPACCT",
+    "metaDescription": "Manage support tickets, service visits, customer records, follow-ups and finance. Explore COMPACCT cloud business software and book a demo."
   },
-  "benefits": {
-   "title": "Advantages of the using Compacct ERP software for manufacturing business",
-   "items": [
-    "No physical server required",
-    "Easily accessible from any location",
-    "Easily accessible through any responsive device (mobile phones, laptops, tablets)",
-    "Ready-made structures and quick implementation process",
-    "Accessible through any web-browser (Chrome, Firefox, and others)",
-    "Supported by all popular operating systems (Windows, Android, MacOS, iOS, and others)",
-    "Many modules and sub-modules to help automate your business",
-    "Customizable according to business requirements",
-    "Saves time and adds values to operational aspects of the business"
-   ]
+  "financial-service": {
+    "title": "Connect Client Management and Financial Operations",
+    "subtitle": "Manage customer relationships, sales activities, follow-ups, accounting and reporting.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Financial services organisations rely on consistent customer records, timely communication and clear transaction information. As client bases and branch networks expand, maintaining disconnected records can make it difficult for teams to coordinate enquiries, follow-ups and service activities. A connected cloud platform can help teams establish a more structured approach to these business processes.</p><p>COMPACCT ERP and CRM support centralised customer information, appointments, sales activities, follow-ups, financial records and management reporting. Authorised relationship managers can review relevant customer history, while management can monitor activity across locations. This provides a common view of operational information and supports coordinated communication.</p><p>For financial services teams, appropriate access to business information is particularly important. Configurable permissions and workflows help organisations define who can view and update relevant records. A cloud-hosted platform enables authorised users to work from different locations through supported devices and internet connectivity.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for financial services?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT is designed to support the operational needs of financial services businesses, including customer management, sales support, finance and reporting. The solution can be configured around existing business processes, helping reduce duplicate record keeping and improve coordination. It is not a replacement for regulated core banking, trading or investment systems unless specifically agreed and verified.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies works with organisations to map customer and operational workflows, configure appropriate modules and support implementation. We focus on practical business requirements and reporting, helping teams organise records and improve process visibility without making unsupported promises about returns or regulatory compliance.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for financial services",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Digital customer records",
+        "Customer database management",
+        "Customer visit information",
+        "Appointment scheduling",
+        "Follow-up management",
+        "Pre-sales and post-sales support",
+        "Customer relationship management",
+        "Human resource management",
+        "Finance and accounting",
+        "Online reporting",
+        "Internal coordination",
+        "Centralised information management"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Cloud-hosted application",
+        "Reduced on-premises infrastructure",
+        "Multi-location access",
+        "Multi-device access",
+        "Modern browser access",
+        "Mobile-friendly access",
+        "Compatible operating systems",
+        "Connected modules",
+        "Role-based access",
+        "Configurable workflows",
+        "Structured implementation",
+        "Manager reporting"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Why use COMPACCT for financial services?",
+        "a": "<p>Connect client records, follow-ups, sales support and finance workflows to improve information visibility across authorised teams.</p>"
+      },
+      {
+        "q": "Can several branches use one ERP?",
+        "a": "<p>Yes. Authorised users across branches can access relevant information from the cloud platform.</p>"
+      },
+      {
+        "q": "Can I access it from mobile devices?",
+        "a": "<p>Use supported responsive devices and browsers with reliable internet access.</p>"
+      },
+      {
+        "q": "What is required to access ERP?",
+        "a": "<p>A compatible device, supported browser, internet connectivity and authorised credentials.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "financial-service",
+    "pageTitle": "Financial Service",
+    "seoTitle": "Cloud ERP & CRM Software for Financial Services | COMPACCT",
+    "metaDescription": "Manage customer relationships, sales activities, follow-ups, accounting and reporting. Explore COMPACCT cloud business software and book a demo."
   },
-  "faq": [
-   {
-    "q": "What are the benefits of cloud based Compacct ERP software in the manufacturing industry?",
-    "a": "<p>We have elaborated the benefits of Compacct ERP software in manufacturing industry in the few above written paragraphs. Please have a look and you will get a fair idea. You can also visit the 'Solutions' section of our website to know more about the features of the software.</p>"
-   },
-   {
-    "q": "If there the more than one branches of my business, can the Compacct ERP software be implemented for all of them?",
-    "a": "<p>Compacct ERP is a cloud based system. You don't need to have a physical server for the implementation or access of Compacct ERP. Therefore, it can be implemented and accessed from multiple locations, factories or branches.</p>"
-   },
-   {
-    "q": "What do we need to access of the Compacct ERP system?",
-    "a": "<p>You simply need three things to access the Compacct ERP software. The three things are - i) one responsive device (desktop, laptop, mobile phone), ii) good internet network, and iii) a web-browser installed on your device (Google Chrome, Mozilla Firefox, Internet Explorer).</p>"
-   },
-   {
-    "q": "Does Compacct ERP software provide support in the matters of Material Management?",
-    "a": "<p>Of course, the Compacct ERP software for manufacturing industry is developed in such a way that it handles all levels of raw material management effortlessly, including the locally purchased material as well as the imported materials. It keeps a track of all the necessary records of the purchased materials and also alerts you when stocks are about to come to an end.</p>"
-   },
-   {
-    "q": "Why should we choose Compacct ERP for our manufacturing business?",
-    "a": "<p>We have already discussed the benefits that you can gain if you are willing to use Compacct ERP software. But still, if you need a short and crisp answer, then here it is. Compacct ERP is ideal for manufacturing businesses, because - i) It reduces manual effort, ii) It saves a lot of time, iii) It takes shape according to the requirements of your enterprise, and iv) It reduces the overall operational cost of your manufacturing business.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "manufacturing-industry",
-  "pageTitle": "Manufacturing Industry"
- },
- "project-management": {
-  "title": "How to choose the project management software",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Project Management software specifically created to manage projects, rather than ongoing work. A project is a set of work with a start date, an end date, and a deliverable.</p><p>The software must offer Gantt charts view, which is a type of timeline view that's commonly used in project management. All the features that included here also have other standard tools for tracking, organizing, and scheduling project-based work. The project management software that function as a team collaboration platform as well as a task management system.</p>"
-   },
-   {
-    "t": "h",
-    "text": "What can be done with a project management software?"
-   },
-   {
-    "t": "html",
-    "html": "<p>Project management software let you track and manage nearly any kind of project, such as the creation of a new product, constructing any civil work, or launching a marketing campaign. Teams that use project management apps typically track more than one project at a time. The software helps them figure out when to schedule work based on when things need to get done and the human resources available to do them.</p><p>The best project management software detects problems before they happen. By tracking the progress of work and individual tasks, project management software can notify when a deadline is in danger of slipping, but before it actually happens. The most powerful project management software also offers to automatically reflow the project schedule when tasks do fall off course. They generate reports that give managers insight into which team members have too much or too little work assigned to them. It should let you track project budgets, estimate and progress comparison.</p>"
-   },
-   {
-    "t": "h",
-    "text": "The best project management software"
-   },
-   {
-    "t": "html",
-    "html": "<p>COMPACCT is one of those hybrid project management software, based in Kolkata that function as a team collaboration platform as well as a task management system. You can create a task from a message, assign it to a team member, set a due date and task priority. Task discussion takes you to a task-related conversation.</p><p>If your team needs to manage and track a couple of projects, but you're less concerned with employee scheduling, collecting time sheets to bill clients, and comparing the progress of dozens of projects in development, our cloud-based Project Management software, Compacct ERP, is provided with certain great features that can be highly beneficial for your business.</p>"
-   }
-  ],
-  "features": {
-   "title": "Key features of Compacct ERP system in project management (production & logistics)",
-   "intro": "<p>Here is a list of extraordinary features of the Compacct ERP system that are widely applicable in case of all kinds of big or medium-sized business related to production and logistics management.</p><p>Just have a look!</p>",
-   "items": [
-    "Real-time Project Planning & Tracking",
-    "Effective Resource Allocation & Utilization",
-    "Centralized Production Workflow Management",
-    "Efficient Material Requirement Planning (MRP)",
-    "Seamless Coordination Between Production & Logistics Teams",
-    "Cost & Budget Control with Real-time Monitoring",
-    "Automated Scheduling & Task Assignment",
-    "Vendor & Procurement Management",
-    "Quality Control & Compliance Tracking",
-    "Comprehensive Reporting & Analytics Dashboard",
-    "Integration with Inventory, Accounts & HR Modules"
-   ]
+  "education": {
+    "title": "Simplify Education Administration with Cloud ERP",
+    "subtitle": "Connect applications, admissions, examinations, student records and payments.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Educational institutions manage a wide range of administrative activities, including student applications, registrations, examination schedules, counselling and financial records. Manual or disconnected processes can create additional work for staff, particularly when large numbers of students submit applications or need information within defined timelines.</p><p>Cloud ERP software helps organise these workflows within a common environment. COMPACCT supports education-related processes such as online forms, admissions, examinations, counselling, admit cards, payments and student information. A connected platform helps authorised administrators coordinate work and review relevant records instead of relying on multiple separate files.</p><p>Organisations need to handle student information responsibly. A structured system with configured access rights helps teams manage records according to their responsibilities. Centralised data and reporting support better administrative oversight across departments, examination centres and campuses.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for education sector?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT ERP can be configured to suit the needs of educational institutions, examination bodies, coaching centres and professional associations. Modules support structured digital application and examination workflows, student information and financial management. Authorised staff can access relevant information using compatible devices and supported browsers with internet connectivity.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies has experience developing business and administrative software since 2002. Our team works with institutions to understand their application, examination, records and reporting processes. We configure the relevant modules and support implementation and training based on agreed requirements.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for education sector",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Online application forms",
+        "Admission management",
+        "Online registration",
+        "Online examinations",
+        "Offline examination management",
+        "Online counselling",
+        "Post-counselling support",
+        "Admit card generation",
+        "Online payments",
+        "Student performance and grades",
+        "Financial management",
+        "Student information management"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Cloud-hosted application",
+        "Reduced local infrastructure",
+        "Multi-device access",
+        "Multi-location access",
+        "Mobile-friendly access",
+        "Connected modules",
+        "Student record access",
+        "Internal coordination",
+        "Role-based access",
+        "Human resource management",
+        "Structured implementation",
+        "Configurable software"
+      ]
+    },
+    "faq": [
+      {
+        "q": "How does ERP benefit institutions?",
+        "a": "<p>Connect admissions, examinations, student records and finance to help staff coordinate administrative activities and reporting.</p>"
+      },
+      {
+        "q": "Can it support examination management?",
+        "a": "<p>Configured workflows can support online and offline examination administration, including relevant registration and records.</p>"
+      },
+      {
+        "q": "Can students submit forms online?",
+        "a": "<p>Yes, supported online application and registration workflows can capture student information and maintain records.</p>"
+      },
+      {
+        "q": "What is needed to access ERP?",
+        "a": "<p>A compatible device, supported browser, internet connection and authorised access.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "education",
+    "pageTitle": "Education",
+    "seoTitle": "Cloud ERP Software for Educational Institutions | COMPACCT",
+    "metaDescription": "Connect applications, admissions, examinations, student records and payments. Explore COMPACCT cloud business software and book a demo."
   },
-  "benefits": {
-   "title": "Benefits of using Compacct ERP system in project management",
-   "items": [
-    "Ensures complete visibility of ongoing projects and production cycles",
-    "Helps in maintaining timelines and reducing project delays",
-    "Enables efficient coordination between departments and teams",
-    "Enhances utilization of manpower and material resources",
-    "Reduces wastage and unnecessary operational costs",
-    "Streamlines procurement and logistics operations",
-    "Supports data-driven decision-making through reports and analytics",
-    "Ensures transparency and accountability in every stage of production",
-    "Facilitates customization as per the business workflow",
-    "Adapts easily to the size and structure of any manufacturing or logistics organization",
-    "Offers a ready-to-use framework with quick implementation"
-   ]
+  "clinic-management": {
+    "title": "Connect Clinic Administration and Patient Service",
+    "subtitle": "Manage patient registration, appointments, follow-ups, packages and payments across branches.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Clinic chains need to manage a wide range of daily administrative processes, from patient registration and appointments to follow-ups, service packages and payments. When these records are maintained separately across branches, it can become difficult for teams to coordinate activities and for management to review operations consistently.</p><p>COMPACCT cloud ERP and CRM provide a connected approach to clinic administration. Authorised staff can maintain patient or client information, schedule and reschedule appointments, record relevant consent forms and monitor service follow-ups. Configurable package and payment workflows help administrative teams manage service utilisation and outstanding balances.</p><p>For multi-location clinics, a shared platform helps management review branch information and coordinate operational activities across locations. Cloud access through supported devices allows authorised users to work with relevant records without needing a dedicated application server at each branch. Appropriate permissions and responsible data handling remain important for patient-related information.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for clinic management?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT is designed to support clinic management workflows, including appointments, registration, follow-ups, packages, renewals, payments and product sales where applicable. Centralised reporting helps managers monitor administrative performance across branches. The system is a business administration solution; clinical functionality and applicable privacy requirements should be confirmed for each implementation.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies works with clinic and healthcare-service organisations to understand their administrative workflows and reporting requirements. Our team configures relevant modules and assists with implementation and training, helping clinics establish consistent processes while retaining the flexibility to accommodate their operational needs.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for clinic management",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Patient information and digital KYC",
+        "Appointment scheduling and rescheduling",
+        "Follow-up management",
+        "Patient registration",
+        "Consent form management",
+        "Pre-sales and post-sales support",
+        "Single and multi-session packages",
+        "Payment management",
+        "Package renewal",
+        "Discount and coupon management",
+        "Special pricing",
+        "Product sales where applicable"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Cloud-hosted application",
+        "Reduced local infrastructure",
+        "Centralised records",
+        "Authorised access to clinic data",
+        "Department coordination",
+        "Internal communication",
+        "Patient communication",
+        "Multi-location access",
+        "Multi-device access",
+        "Financial visibility",
+        "Online reporting",
+        "Role-based access"
+      ]
+    },
+    "faq": [
+      {
+        "q": "What are the benefits of clinic ERP?",
+        "a": "<p>Connect appointments, patient administration, packages, payments and reports to improve coordination.</p>"
+      },
+      {
+        "q": "Can branches across India use the same system?",
+        "a": "<p>Yes. Authorised users across locations can access relevant records from a shared cloud environment.</p>"
+      },
+      {
+        "q": "Can we schedule patient appointments?",
+        "a": "<p>Yes. Configured appointment workflows support booking, rescheduling and monitoring missed visits or follow-ups.</p>"
+      },
+      {
+        "q": "Can it record partial payments?",
+        "a": "<p>Yes. Configured payment workflows can maintain payment records, package details and outstanding balances.</p>"
+      },
+      {
+        "q": "Does it support coupon codes?",
+        "a": "<p>Configured coupon and discount rules can support authorised promotional pricing and related transaction records.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "clinic-management",
+    "pageTitle": "Clinic Management",
+    "seoTitle": "Cloud Clinic Management ERP & CRM Software | COMPACCT",
+    "metaDescription": "Manage patient registration, appointments, follow-ups, packages and payments across branches. Explore COMPACCT cloud business software and book a demo."
   },
-  "faq": [
-   {
-    "q": "How does Compacct ERP help in managing multiple projects simultaneously?",
-    "a": "<p>Compacct ERP provides a centralized dashboard that allows you to plan, monitor, and control multiple projects at once. You can track progress, allocate resources, and analyze performance across all projects in real time.</p>"
-   },
-   {
-    "q": "Can Compacct ERP handle both production and logistics operations under one system?",
-    "a": "<p>Yes, Compacct ERP integrates production, logistics, inventory, and procurement modules, ensuring seamless coordination between manufacturing units and supply chain activities under a single platform.</p>"
-   },
-   {
-    "q": "How does the system improve project efficiency and cost control?",
-    "a": "<p>Through automated scheduling, real-time tracking, and budget monitoring, Compacct ERP minimizes delays, optimizes resource usage, and helps prevent cost overruns, ensuring timely and efficient project completion.</p>"
-   },
-   {
-    "q": " Is Compacct ERP customizable for different types of production and logistics projects?",
-    "a": "<p>Absolutely. Compacct ERP can be fully customized according to the size, structure, and workflow of your organization, making it suitable for a wide range of industries and project complexities.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "project-management",
-  "pageTitle": "Project Management"
- },
- "warehousing-logistics": {
-  "title": "Do you know that investing in advanced cloud based ERP software can improve the efficiency of warehousing and logistics operations?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>With the passing of time and advancement of technology, more and more companies are showing their interested in investing in highly modern, cloud ERP software for warehousing and logistics so that they can ultimately gain a professional advantage over their competitors. The need for an ERP system, loaded with advanced features, does not end here.</p><p>One such cloud based software can help in saving up time and decreasing the manual effort that goes into keeping a track of all the procedures throughout the day. It can help in managing all the information that gets accumulation from various sectors and sub-sectors of a successful logistics chain business. Also, technologically sound ERP software can create a tech-savvy workspace and give you an environment where you can have the liberty to explore greater opportunities for your enterprise. Therefore, cloud ERP software for logistics and warehousing can actually help you in maintaining standardized customer service. Also, it can take your business to a higher level.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Cloud based ERP software solutions can maximise the potentiality of your business"
-   },
-   {
-    "t": "html",
-    "html": "<p>Now, let us talk about the prospects of a cloud ERP software in details. ERP systems are not a new thing at all. There has been a great evolution in the use of ERP systems in the last decade. Excel sheets were pretty fast replaced by Tally ERP software, which eventually got replaced by on-premise ERP systems. After the successful tenure of on-premise ERP systems, modern technology has paved way for cloud ERP software solutions that can be the ultimate guiding light to improve the efficiency of your warehousing or logistics business and help you discover the hidden potentiality.</p><p>Unlike traditional ERP software, the cloud ERP software does not need any physical server to be implemented or accessed, which means that there will be zero maintenance cost. It has a multi-location access system that helps you to use the software from any city or country you are in. This cloud based ERP system also gives you a chance to access all the information of your business through any available device with a stable internet connection.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Here's your chance to work with the one of the most reliable software development companies in Kolkata"
-   },
-   {
-    "t": "html",
-    "html": "<p>One of the most reliable names in the field of cloud ERP software development in Kolkata is definitely Iconwizard Technologies. Previously known as 'Icon Wizard', our company came into existence in the year 2002. Since then, we have successfully catered to the needs and demands of various prestigious brands and businesses throughout India. The cloud ERP system developed by Iconwizard Technologies is known as Compacct ERP. We have two other software solutions with the similar prefix named Compacct CRM and Compacct POS respectively. Compacct ERP has a pre-defined structure and yet it is developed in such a way that it can be customized according to the requirements of any business, including the warehousing and logistics businesses. Also, there are some glaring features of the Compacct ERP software that sets it apart from traditional ERP systems. Keep reading to find out.</p>"
-   }
-  ],
-  "features": {
-   "title": "Prominent features of Compacct ERP that you should know",
-   "intro": "<p>With globalization and the expansion of new horizons in business, there is always a demand of innovation in the sectors of warehousing and logistics at a fast speed and a low cost. Compacct ERP software does all the tasks of an appreciable warehouse management system quite effortlessly. Its flexible and easy to use. The prominent features of Compacct ERP which are especially applicable for warehousing and logistics are as follows:</p>",
-   "items": [
-    "Freight Management",
-    "Customer Relationship Management (CRM)",
-    "Material Management",
-    "Material Requirement Management",
-    "Purchase Management",
-    "Production Management",
-    "Production Scheduling",
-    "Quality Control & Management",
-    "Jobwork Process Management",
-    "Accounting & Finance Management",
-    "Human Resource Management",
-    "Online Tracking Through Mobile Application"
-   ]
-  },
-  "benefits": {
-   "title": "Key benefits of using Compacct ERP for warehousing & logistics",
-   "items": [
-    "Accessible from Multiple Location",
-    "Accessible through Multiple Responsive Devices",
-    "Various Relevant Modules & Sub-Modules",
-    "No Physical Server Required",
-    "No Extra Maintenance Cost Required",
-    "Flexible & Easy Accessibility",
-    "Customizable As Per Requirements",
-    "One-Stop Information Management",
-    "Easy Access to Data Generated on a Daily Basis",
-    "Easy & Smooth Internal Communication Flow",
-    "Easy Online Reporting System",
-    "Efficient Admin & User Management"
-   ]
-  },
-  "faq": [
-   {
-    "q": "Why should I choose Compacct ERP for Warehousing & Logistics?",
-    "a": "<p>We have elaborately discussed all the features and benefits of the Compacct ERP system above. All of these unavoidable traits come together to make Compacct ERP one of the most useful cloud based software for any logistics or warehousing business. In case you want to know more about the Compacct ERP software, please have a look at the 'Solutions' section of our website or feel free to get in touch with us directly.</p>"
-   },
-   {
-    "q": "What are the operating systems that support the cloud based Compacct ERP software?",
-    "a": "<p>Compacct ERP is supported by all popular operating systems (OS) that are generally used across various platforms, which includes Windows, Android, Linux, iOS, MacOS, Raspberry Pi, and so forth.</p>"
-   },
-   {
-    "q": "Can Compacct ERP help in the case of effective freight management?",
-    "a": "<p>Yes, obviously. Compacct ERP is a smart cloud based ERP software solutions that can help immensely in the matters of drop shipping control, booking and pick-up order management, quotation support, cargo tracking, warehousing dispatch management, equipment management and several other activities that are a part of freight management in general.</p>"
-   },
-   {
-    "q": "Do I need a physical server for the implementation of Compacct ERP software?",
-    "a": "<p>Compacct ERP is advanced cloud based software which does not need any physical server for the process implementation. It is implemented directly on the cloud server and it can be accessed through any responsive device, including laptops, desktops, mobile phones, tablets, etc.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "warehousing-logistics",
-  "pageTitle": "Warehousing & Logistics"
- },
- "support-and-service": {
-  "title": "Do you want to change the way your support & services business work?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Have you considered investing in modern cloud based ERP software?</p><p>The Enterprise Resource Planning (ERP) software is a powerful tool that can help you immensely in the process of data management and gives an edge to the already existing stream of work. Needless to say, the businesses that deal with support and services, in particular, have a lot of clients and data to manage in a single day. Also, the services sector in our country is growing with a rapid pace and it is now, more than ever, that your business related to services can see the face of never-ending profitability. But, in such a scenario, where growth can be measured in the units of how much time you are willing to provide to your customers and how great your services are, it is not a deed of great intellect to handle all the functional and operational aspects of your business manually. Then, what should you do? You should obviously think about investing smartly in any ERP software that can support the motives of your business and can give you enough scope of business expansion.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Why should you opt for advanced cloud ERP software for your support & services business?"
-   },
-   {
-    "t": "html",
-    "html": "<p>Talking about ERP software solutions, the most modern and significant ERP software that you can get in the market right now are cloud based ERP software for the services sector. These are highly advanced software that comes with innumerable advanced features. The basic difference between any on-premise ERP software and cloud ERP software is that the second kind does not need any physical server. Cloud ERP systems run with the help of a cloud based server that stores all the data and operates the functions of business smoothly.</p><p>This software can help you automate the process of your work to a greater extent. Especially in the case of the services sector, cloud ERP software is apt because it can be operated from multiple locations. This particular feature gives you the chance to operate and manage all the data of your business, even when you are in a meeting with a client, on a business tour or when you are working from the comforts of your home.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Hire the most reliable cloud software development company in Kolkata to do your work"
-   },
-   {
-    "t": "html",
-    "html": "<p>Now that you know about the advantages of the cloud ERP software, choosing the right cloud ERP for your business becomes the next most important decision for your organization. It is always wise to work with a company that has already provided appreciable services to several other organizations in the support and services industry.</p><p>One such software development company in Kolkata of high repute is Iconwizard Technologies. We have a highly impressive portfolio and currently, we are dealing with a long list of respectable clients who are more than just happy with our software and our services. We have developed advanced cloud ERP software, known as COMPACCT ERP, that can automate your business process and help you gain full control over the data that are generated daily through various branches of your business. Keep reading to know more about the features of the remarkable Compacct ERP software.</p>"
-   }
-  ],
-  "features": {
-   "title": "Noteworthy features of the Compacct ERP software for the support & services sector",
-   "intro": "<p>Compacct ERP has been introduced for the support and services sector with specific features that can help these businesses manage their work seamlessly. This ERP solutions software has the capability to serve various organizations with all sizes, shapes and dealing with all kinds of services. Also, there is a scope of customization as per the requirements of the organization. Here are the noteworthy features of the Compacct ERP software for the businesses that fall under the support and services sector:</p>",
-   "items": [
-    "Support Ticket Management",
-    "Product Loan Management",
-    "Vendor Management",
-    "Spare-Parts Rent/Repair Information Management",
-    "Complete Paperless Customer Information Record",
-    "Customer Database Management",
-    "Appointment Scheduling & Rescheduling",
-    "Customer Appointment/Visit Information Management",
-    "Thorough Follow-up Management",
-    "Customer Relationship Management (CRM)",
-    "Effective Finance Management",
-    "Complete Information Management System"
-   ]
-  },
-  "benefits": {
-   "title": "Benefits of the Compacct ERP software for the support & services sector",
-   "items": [
-    "Accessible from Multiple Locations",
-    "Accessible through Multiple Devices",
-    "Easy and Flexible Modules & Sub-Modules",
-    "Fast and Easy Access to Client Information",
-    "Online Reporting System",
-    "Effective Internal Communication",
-    "Mobile-Device Enabled Software",
-    "No Physical Server Necessary",
-    "Zero Maintenance Cost",
-    "Simple Admin & User Login System",
-    "Customizable Software",
-    "Easy & Fast Implementation"
-   ]
-  },
-  "faq": [
-   {
-    "q": "Why should we choose Compacct ERP for Support & Services Business?",
-    "a": "<p>All the remarkable features and benefits of the Compacct ERP software for the support and services sector are discussed above. Please have a look at them to know the advantages that you can avail if you are willing to invest in the Compacct ERP software. In case you need to know more, visit our 'Solutions' section to find out the details or get in touch with us to avail a demo session of the software.</p>"
-   },
-   {
-    "q": "The employees of a service providing organization often need to visit different places to cater to the needs of the clients. In such a circumstance if any employee needs to access the database of the Compacct ERP software, will he/she be able to do so?",
-    "a": "<p>Compacct ERP runs on cloud technology. The benefit of using cloud based software is that you can access the software from any preferred location.</p><p>Therefore, if any employee needs to access the software while providing a particular service to a client, he/she can definitely do so with the help of a mobile phone, tablet or laptop.</p>"
-   },
-   {
-    "q": "Does Compacct ERP help in the process of Support Ticket Management?",
-    "a": "<p>Yes, Compacct ERP can help you in the entire process of support ticket management and store the necessary data so that you can gain access to any client's profile if you enter the support ticket number.</p>"
-   },
-   {
-    "q": "How can we access the Compacct ERP software?",
-    "a": "<p>You only need three things to access the Compacct ERP software successfully. Those 3 things are as follows: i) Any responsive device, including mobile phones, laptops, etc. ii) Any web-browser, including Mozilla Firefox, Google Chrome, etc. iii) Stable internet network.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "support-and-service",
-  "pageTitle": "Support & Service"
- },
- "financial-service": {
-  "title": "Have you ever thought about exploring the features of smart cloud based ERP software for financial services?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Financial sector is no doubt one of the most dynamic areas of business in the modern age. With the increasing demands related to finance management among consumers and the fast changing structure of all financial organizations, every business which is related to financial services need to get their hands on a trustworthy ERP for financial services so that they can stay up to date with the on-going trends in the market.</p><p>Every financial services venture, including private sectors banks, insurance companies, or small-finance businesses, need financial services ERP software that gives the power to track all the data and information in just a matter of few clicks, maintain a smooth as well as undisruptive work environment, and give them a chance to prosper in their own field. The smartest of all ERP for financial services has to be cloud based ERP software that can access all the data from several branches. Such ERP software solutions can help you to automate your financial business and pave way for your growth in more ways than one.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Discover newer horizons of modern business with cloud ERP for financial services!"
-   },
-   {
-    "t": "html",
-    "html": "<p>Imagine a situation where you are supposed to track the data of innumerable clients coming from various backgrounds and regions in a single day. Is it possible to handle all this data manually without committing any mistakes? A cloud ERP system for finance sector will help you automate this entire process and minimize the errors. This will ultimately take your business to greater heights in the long run.</p><p>There are certain predefined advantages of using a cloud ERP system for your financial services business. One of them is that no matter how many branches you have all over the country, one single cloud ERP system can seamlessly manage all your functional and operational activities across all the branches or regional offices. Another great advantage is that you can access this ERP system from anywhere you desire, even when you are not in your office. So, being on a business tour will no longer come in your way of accessing the information of all your branches. You will have total control over everything that is happening in several branches of your business, even when you are not physically present there.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Collaborate with one of the most trustworthy software development companies in India"
-   },
-   {
-    "t": "html",
-    "html": "<p>Now that you know about cloud ERP software in general, it is necessary for you to know where to invest your hard earned money so that you can gain maximum ROI after the implementation of the cloud ERP for financial services for your business. One of the popular and reliable names in the field of ERP software development in India is Iconwizard Technologies.</p><p>After years of hard work, Iconwizard Technologies has been able to create outstanding cloud ERP software solutions, named COMPACCT, which can add cutting-edge modern technology to your enterprise to automate its processes and make everything easier to be controlled. Compacct ERP has successfully helped several well-known names in the market of Kolkata and other cities of India to give a new dimension to their existing business ventures. It has created a legacy and a loyal customer base for itself through its outstanding service and strikingly advanced features.</p>"
-   }
-  ],
-  "features": {
-   "title": "Remarkable features of Compacct ERP applicable for finance related businesses",
-   "intro": "<p>Compacct ERP is cloud based ERP software that can make all your tasks simpler and more convenient to be operated. Also, it is essentially cost-effective and comes with an assurance of maximizing your ROI. Here's a brief list of the noteworthy features of the Compacct ERP software that are widely applicable for all the business that are involved in financial services:</p>",
-   "items": [
-    "Paperless Recording System of Customer Information",
-    "Customer Database Management",
-    "Customer Visit Information Management",
-    "Appointment Scheduling & Rescheduling",
-    "Follow-up Management",
-    "Pre-Sales & Post-Sales Support",
-    "Customer Relationship Management (CRM)",
-    "Human Resource Management",
-    "Accounting & Finance Management",
-    "Online Reporting System",
-    "Effective Establishment of Internal Communication",
-    "All-in-One Information Management System"
-   ]
-  },
-  "benefits": {
-   "title": "Striking benefits of using Compacct ERP software for financial services",
-   "items": [
-    "No Physical Server Needed",
-    "No Extra Maintenance Cost Needed",
-    "Multiple Location Accessibility",
-    "Multiple Device Accessibility",
-    "Accessible Through Web-Browser",
-    "Mobile-Device Enabled",
-    "Supported by All Operating Systems",
-    "Numerous Modules & Sub-Modules",
-    "Easy Admin & User Login System",
-    "Customizable Software",
-    "Easy & Fast Implementation",
-    "Best for Managers"
-   ]
-  },
-  "faq": [
-   {
-    "q": "Why should we choose Compacct ERP for Financial Services?",
-    "a": "<p>Compacct ERP can be highly beneficial for your financial service related business in more ways than one. We have elaborated the benefits of using the Compacct ERP software already in the above sections. Yet, if you are in search of an answer that justifies your query, to sum it all up we can say that Compacct ERP is ideal for financial service related business organizations, because - i) It helps reduce all sorts of manual effort, ii) It can saves a lot of time overall, iii) it is customizable, and iv) It easily changes its shape as per the needs of your organization.</p>"
-   },
-   {
-    "q": "In case there are several branches of a financial services business spread across various parts of the country, can we use the same Compacct ERP software for all the branches?",
-    "a": "<p>Compacct ERP is one such software that runs on the cloud technology. It is based on a cloud server and needs no physical server to be implemented or operated. Therefore, this software can be implemented in all the branches of the business using one single cloud based server. All the branches can use the same Compacct ERP software for information management across the whole country.</p>"
-   },
-   {
-    "q": "Can we access Compacct ERP for financial services through mobile phones or tablets?",
-    "a": "<p>Yes, obviously. Compacct ERP can be accessed through any responsive device, including laptops, tablets and mobile phones. You don't need to sit in front of your desktop the whole day to access this advanced ERP software.</p>"
-   },
-   {
-    "q": "What are the things that are required to access the Compacct ERP system?",
-    "a": "<p>Three basic things are required to access the Compacct ERP software. They are - i) Any available responsive device (laptop, desktop, mobile phone), ii) High speed internet connection, and iii) Any available web-browser (Google Chrome, Mozilla Firefox, Internet Explorer).</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "financial-service",
-  "pageTitle": "Financial Service"
- },
- "education": {
-  "title": "Hey, do you want to control and manage the administrative procedures of an educational institution effortlessly?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Have you considered investing in technologically advanced cloud based ERP software?</p><p>With numerous scientific developments and limitless advancements in the fields of information technology, we are now relying on computers and other smart systems for various tasks that were done manually even a few years back. This process has helped several industries to streamline their work procedures, reduce the chaos and clutter present in a workplace, and focus more on the real issues that need immediate attention, rather than wasting time, energy and effort on several daily tasks that can be easily managed with the help of any software.</p><p>One such software that can help in managing the functional and operational aspects of any organization is known as Enterprise Resource Planning (ERP) system. On-premise ERP systems were a rage even a decade back but now the focus is shifted towards more modern, highly promising cloud based ERP software solutions. These cloud ERP software can turn out to be a great investment for any major, small or medium-sized business. In the case of educational organizations, cloud based ERP systems can help in automating the administrative work, manage the huge amount of data effortlessly, and reduce the time and efforts that were previously needed. What else can you actually ask for?</p>"
-   },
-   {
-    "t": "h",
-    "text": "Manage the operations of any educational institution seamlessly with cloud ERP software"
-   },
-   {
-    "t": "html",
-    "html": "<p>One single cloud ERP software can act as a source of an efficient education management system in general. The basic aspect, however, lies in the cost-effectiveness of the software. Cloud based ERP software can manage almost all administrative and operational matters of any educational institute seamlessly, paving the way to the decrease of manpower and decreased manual labour. Therefore, the investment that goes into the cloud ERP software will come back to you manifold in form of ceaseless work procedures throughout the entire process of education management, which includes the processes of online form fill-up system, online examination system, online result formation and announcement, data-management, and so forth.</p><p>The aspect of data security also comes into play in this case. The process of student's documentation and saving those documents for future use has been an important aspect of all institutes in the education sector. A cloud ERP system stores all the data in the cloud server where there are no chances of loss or damage. Therefore, the huge amount of paperwork that takes place daily in any education institute can be handled in just a matter of a few clicks with the help of a smart cloud ERP system.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Consult with a well-known cloud ERP software development company in Kolkata"
-   },
-   {
-    "t": "html",
-    "html": "<p>Iconwizard Technologies is now a well-known name in the field of ERP software development companies in Kolkata and also other cities of India. Previously known as 'Icon Wizard', this company has a proven track-record of providing high-quality, satisfactory services to various organizations across different industries, including various educational institutes.</p><p>The cloud ERP software solution brought to you by Iconwizard Technologies is better known as COMPACCT ERP. They have other cloud based software with the same prefix named COMPACCT CRM and COMPACCT POS. The Compacct ERP software is developed in such a way that it can help any educational institute to automate their work process and bring balance in the procedures that go on daily inside the institution.</p>"
-   }
-  ],
-  "features": {
-   "title": "Exceptional features of Compacct ERP for the educational institutions",
-   "intro": "<p>Compacct ERP comes packed up with a wide range of features that can be highly beneficial to all educational organizations, including schools, colleges, examination centers, study centers, coaching institutes, and the likes. The distinctive features of the Compacct ERP software that are highly applicable for the educational institutions are as follows:</p>",
-   "items": [
-    "Online Form Fill-up System",
-    "Admission Management Protocol",
-    "Online Registration System",
-    "Online Examination System",
-    "Offline Examination Management",
-    "Online Counselling System",
-    "Post Counselling Support",
-    "Admit Card Generation",
-    "Online Payment System",
-    "Students' Performance Management or Grade Management System",
-    "Financial Management Module",
-    "Student's Data Management"
-   ]
-  },
-  "benefits": {
-   "title": "Striking benefits of using the Compacct ERP software for education sector",
-   "items": [
-    "No Physical Server Required",
-    "No Extra Maintenance Cost Required",
-    "Multiple Device Access",
-    "Multiple Location Access",
-    "Mobile Device Enabled Software",
-    "Various Relevant Modules & Sub-Modules",
-    "Easy Access to All Students' Information",
-    "Smooth Flow of Internal Communication",
-    "Easy Admin & User Login System",
-    "Human Resource Management",
-    "Quick Implementation",
-    "Customizable Software"
-   ]
-  },
-  "faq": [
-   {
-    "q": "What are the advantages of the Compacct ERP software for Education Sector?",
-    "a": "<p>All the striking benefits of using the Compacct ERP software are described above. Please read through the above paragraphs to know the advantages of the Compacct ERP software for Education Sector. In case you are interested to know more about the Compacct ERP software, then visit the \"Solutions\" section of the website or you can directly get in touch with the team to get a free demo session.</p>"
-   },
-   {
-    "q": "Does Compacct ERP software help in the process of Examination Management?",
-    "a": "<p>Yes, definitely. The Compacct ERP software gives full support in the matters of examination management, including online and offline examinations. This cloud ERP software can be used to conduct any mass entrance examination or competitive examination successfully and generate online results at the end of the process.</p>"
-   },
-   {
-    "q": "Does Compacct ERP software help in the online filling up of form by the students?",
-    "a": "<p>Yes, of course. The Compacct ERP software is responsible for the online form fill up sessions of the existing students or the potential students of any educational institution. It successfully stores all the data while the process is conducted and provides full security when it comes to information management.</p>"
-   },
-   {
-    "q": "In case we want to access the Compacct ERP software after implementation, what are the things that we need?",
-    "a": "<p>The best part of using the cloud based Compacct ERP software is that only three simple things are needed to access the Compacct ERP software. The three necessary things are - i) Any responsive device that is available (laptop, desktop, mobile phone, or others), ii) Stable internet connection, and iii) Any web-browser that is present in the device (Google Chrome, Mozilla Firefox, Internet Explorer, or others).</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "education",
-  "pageTitle": "Education"
- },
- "clinic-management": {
-  "title": "Don't you think clinics can be managed more efficiently through cloud based clinic management system?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>Clinic management software is built to reduce human efforts and manage operational aspects of any business effortlessly. The most modern scientific developments have given shape to one such clinic software that is completely based out of the cloud. This basically means that they don't need any physical server to be implemented or operated. Such a clinic management system can be accessed from any location and through any device. The cloud-based clinic management software is generally required for businesses to make their work faster and more efficient. In the case of clinic management, there is no alternative to this amazing discovery of science and technology. From maintaining patient records to scheduling and rescheduling appointments, from verifying old patient records to checking which doctor is treating which patient, every single operation can be automated with the help of this revolutionary cloud-based ERP for clinic management .</p>"
-   },
-   {
-    "t": "h",
-    "text": "Here's why you should rely on advanced cloud-based ERP for clinic management for your clinic!"
-   },
-   {
-    "t": "html",
-    "html": "<p>Taking this discussion further, we would now like to put some light on the specific areas in which a cloud-based clinic management system can help in managing clinics easily.</p><p>Let's assume that there is a chain of health or skincare clinic which is spread in different geographical locations. They have several branches and sub-branches as well as regional offices. In such a scenario, if one goes on to invest in any on-premise ERP for the clinic management system, then how can all the data from all regional centres and branches be tracked at once? The simple and smart solution here is to invest in the cloud-based clinic management system. This can track all the data from all branches and give you a single snapshot of different locations in a central dashboard. Not only that, but one such clinic software will also help you in managing all your business operations, even when you are in motion. Basically, the cloud-based clinic management system are the future of clinic management in general.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Hear it from the experts of cloud-based ERP in Kolkata"
-   },
-   {
-    "t": "html",
-    "html": "<p>Now, the next part that needs your attention is choosing a brand that can do justice to all your demands and needs, one such cloud-based clinic management software that can take care of all your daily necessities with ease. So, do you know which clinic software development company you can put your trust into? Well, we are definitely here to help you decide what is the best clinic management system for you.</p><p>We are Iconwizard Technologies and we are involved in the development of ERP software in India from the year 2002. We have created a loyal customer base for ourselves through our outstanding service. Now, we have adapted the most advanced technologies and developed an ERP for clinic management that is based out of the cloud - Compacct ERP. This software has all the required features of any clinic software and has few extra ones as well. This cloud-based clinic management software is being successfully used by many renowned clinics in India, including Dr. Paul's Multispecialty Clinic, Hearing Plus (Bengal Speech and Hearing Pvt. Ltd.), and many others. The best part is that Compacct ERP system can be customized according to your needs. Want to know more? Keep reading</p>"
-   }
-  ],
-  "features": {
-   "title": "Custom features of Compacct ERP software for clinic management",
-   "intro": "<p>There are certain features of the Compacct ERP software that sets it apart from other traditional ERP for clinic management. It can effortlessly take care of all your multi-location clinics and provide you the scope to earn maximum return on investment by saving your time, effort and energy. Compacct ERP can help you in automating your business transactions to a greater extent that ever possible before. Some other remarkable features of the Compacct ERP system are as follows:</p>",
-   "items": [
-    "Paperless Recording System of Patient's Information (Online KYC)",
-    "Easy Appointment Scheduling & Rescheduling",
-    "Effective Follow-up Management",
-    "Online Patient/Client Registration Procedure",
-    "Online Consent Form Management",
-    "Pre-Sales & Post-Sales Support",
-    "Package System Management (for Single-Session & Multi-Session Packages)",
-    "Payment System Management",
-    "Package Renewal System Management",
-    "Discount or Coupon Code Verification & Management",
-    "Special Pricing (for Special Events) Management",
-    "Product Sales Management (if applicable)"
-   ]
-  },
-  "benefits": {
-   "title": "Benefits of choosing Compacct ERP for clinic management",
-   "items": [
-    "No Physical Server Required",
-    "No Maintenance Cost Required",
-    "All-in-One Information Management System",
-    "Easy Access to All Clinical Data",
-    "Easy Coordination of All Departments",
-    "Smooth Flow of Internal Communication",
-    "Faster & More Successful External Communication",
-    "Effortless Multi-Location Access",
-    "Easy Multi-Device Access",
-    "Effective Financial Management",
-    "Easily Operated Online Reporting System",
-    "Efficient Admin & User Management Procedures"
-   ]
-  },
-  "faq": [
-   {
-    "q": "What are the advantages of Compacct ERP software?",
-    "a": "<p>The main benefits of the Compacct ERP software are already discussed above. If you need more details, you can visit the 'Solutions' section of our website and click on 'COMPACCT ERP' to know more. Or you can directly contact our team to get further details.</p>"
-   },
-   {
-    "q": "If the branches of my clinic are spread all over India, can Compacct ERP help me in the matters of clinic management?",
-    "a": "<p>Yes, definitely. You don't need a physical server for the implementation of Compacct ERP software. Therefore, multiple branches can gain the access to Compacct ERP various locations simultaneously. It can be accessed from several branches of your clinic all over India without any sort of disruptions.</p>"
-   },
-   {
-    "q": "Will Compacct ERP system help in scheduling appointments for our patients?",
-    "a": "<p>Yes, for sure. Compacct ERP will give you full support in the matters of appointment scheduling, rescheduling and as well as taking follow-ups in case of missed appointments. This system will be responsible for booking appointments for customers online or offline, including multi-session appointments.</p>"
-   },
-   {
-    "q": "If there is a partial payment made by the client, how will the Compacct ERP system manage this case?",
-    "a": "<p>Compacct ERP system provides ultimate support in the matters of payment management. Generally, partial payments are made when a client has purchased a multi-session package. In the case of partial payments, the software will record the data for future use and will automatically show you the due amount when the said client visits the clinic again for the next session.</p>"
-   },
-   {
-    "q": "How will Compacct ERP help in Coupon Code Management?",
-    "a": "<p>If the clinic is providing a special discount code or coupon code on a special occasion, then the code has to be manually seeded with the Compacct ERP software. After this, whenever a client provides the given coupon code, the software will recognize it at once. Likewise, Compacct ERP can help in the matters of monitoring the coupon code system, tracking the customers who are providing the codes, and billing them accordingly.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "clinic-management",
-  "pageTitle": "Clinic Management"
- },
- "medical-equipment-industry": {
-  "title": "Have you thought of implementing cloud ERP software for your medical device manufacturing business?",
-  "subtitle": "",
-  "article": [
-   {
-    "t": "html",
-    "html": "<p>The medical device manufacturing industry is considered to be one of the most critical industries as far as the manifold procedures are concerned. Such a critical and crucial business cannot successfully survive only through manual management systems. The challenges that are faced daily by most medical equipment manufacturing businesses are best handled by reliable and advanced cloud ERP software that can prove to be beneficial to your business in more ways than one.</p><p>Talking about advanced ERP solutions, there can be nothing more modern and efficient than cloud ERP software. Such cloud based software solutions can help a business automate its process to a great extent, forms a convenient connection between the various departments, and allows the free flow of information exchange and sharing throughout the enterprise. Cloud ERP for medical equipment can prove to be a great saviour when it comes to managing functional and operational aspects of the business seamlessly.</p>"
-   },
-   {
-    "t": "h",
-    "text": "Reasons why cloud ERP software is necessary for businesses related to medical equipment"
-   },
-   {
-    "t": "html",
-    "html": "<p>Cloud ERP software solutions are basically the next generation of the on-premise ERP systems. There has been a rapid growth in the technologies as far as the ERP software is concerned. Tally ERP software paved way for on-premise ERP systems that used a physical server to manage the operations of a business. After the successful rule of traditional ERP systems, the exponential scientific advancements have given birth to cloud based ERP systems that need no physical server to be accessed or implemented. Such advanced ERP software can run entirely on a cloud server. It can be accessed from any given location around the globe and through any kind of responsive device that is available to you at that moment. You only need to have internet access and a working web browser to surf through the numerous data that are generated throughout the day in your medical equipment manufacturing business. Isn't that interesting?</p>"
-   },
-   {
-    "t": "h",
-    "text": "Invest in one of the most relevant & trusted cloud ERP software in Kolkata - Compacct ERP"
-   },
-   {
-    "t": "html",
-    "html": "<p>Choosing and investing in the right cloud ERP software for medical device manufacturing business is not really an easy thing to do. Yet, it is always recommended to put your trust into a name that has already worked with several others brands in the same business. One such well-known name in the field of cloud ERP software development in Kolkata is Iconwizard Technologies.</p><p>Iconwizard Technologies has developed unique cloud ERP software solutions with attractive features, known as Compacct ERP. This ERP system is doing the rounds in the markets of Kolkata as well as several other cities of India since 2002. Compacct ERP has successfully looked after the needs of numerous popular names in the medical device manufacturing industry. Therefore, it can be a wise decision to invest in cloud based Compacct ERP software to automate your work proceedings, reduce manual efforts, and increase the efficiency of your medical equipment business.</p>"
-   }
-  ],
-  "features": {
-   "title": "Salient features of the Compacct ERP software",
-   "intro": "<p>Medical device manufacturing businesses basically need one such cloud ERP software that can reduce the risks of mistakes and simplify the work procedure. Compacct ERP is perfect for all businesses that want to automate their process, reduce stress, and ensure a faster and safer working environment. Some salient features of the Compacct ERP software are mentioned below:</p>",
-   "items": [
-    "Product Identification & Serialization Management",
-    "Product Lifecycle Management",
-    "Sales & Distribution Management",
-    "Material Management",
-    "Production Process Management",
-    "Internal Communication Support & Management",
-    "Stock & Serial Number Control & Management",
-    "Order Management",
-    "Customer Relationship Management (CRM)",
-    "Warranty Tracking & Management",
-    "Quality Analysis",
-    "Stock Valuation System"
-   ]
-  },
-  "benefits": {
-   "title": "Striking advantages of using Compacct ERP for medical equipment industry",
-   "items": [
-    "No Physical Server Needed",
-    "Zero Maintenance Cost Involved",
-    "Easy-to-Access Modules & Sub-Modules",
-    "Multiple Location Access",
-    "Multiple Device Access",
-    "Mobile-Device Enabled Software",
-    "Accessible through all Popular Web Browsers",
-    "Supported by all well-known Operating Systems",
-    "Ready-Made Structure & Quick Implementation Process",
-    "Customization Available As Per Requirement",
-    "Flexible Admin & User Login System",
-    "Complete Information Management through One Software"
-   ]
-  },
-  "faq": [
-   {
-    "q": "What are the benefits of cloud based Compacct ERP software in medical equipment industry?",
-    "a": "<p>We have already chalked out various benefits of using Compacct ERP software in medical software industry in the above given sections. Please go through the above sections to get a fair idea. In case you are willing to know more, check out our 'Solutions' section or contact us directly to get a demo session.</p>"
-   },
-   {
-    "q": "What are the things that are needed to access the Compacct ERP software?",
-    "a": "<p>Basically, only three things are required to access the Compacct ERP software. Those three necessary things are - i) Any responsive device (laptop, desktop, mobile phone, tablet, etc.), ii) Access to the internet, and iii) Any web-browser which is installed on your device (Google Chrome, Mozilla Firefox, Internet Explorer, etc.)</p>"
-   },
-   {
-    "q": "Is cloud based Compacct ERP software supported by all operating systems?",
-    "a": "<p>One of the prominent advantages of using Compacct ERP is that it is supported by all renowned operating systems (OS) that are mostly used for professional purposes, which includes Windows, Linux, Android, MacOS, iOS, Raspberry Pi, and other similar operating systems.</p>"
-   },
-   {
-    "q": "Can the Compacct ERP system handle the operations of multiple branches of the medical device manufacturing business?",
-    "a": "<p>Compacct ERP is basically a cloud based ERP system. Therefore, presence of physical servers is not required for the implementation or access of this software. In this case, one single cloud based server can easily handle and manage the operations of multiple branches of the same business simultaneously. Also, Compacct ERP is customizable according to the number of branches that are present.</p>"
-   },
-   {
-    "q": "Does Compacct ERP software support the process of Material Management?",
-    "a": "<p>Yes, definitely. The Compacct ERP software for medical equipment manufacturing is developed in a smart way and it can manage all levels of material management seamlessly, which includes the locally purchased material as well as the imported materials that are needed for the manufacturing of medical equipment.</p><p>It records all the necessary data related to the purchased materials and makes you alert when the stocks of these materials are about to end.</p>"
-   }
-  ],
-  "brochure": true,
-  "image": "2025/09/Retail-Erp.png",
-  "slug": "medical-equipment-industry",
-  "pageTitle": "Medical Equipment Industry"
- }
+  "medical-equipment-industry": {
+    "title": "Cloud ERP for Medical Equipment Businesses",
+    "subtitle": "Connect material management, manufacturing, serial tracking, stock, distribution and warranty records.",
+    "article": [
+      {
+        "t": "html",
+        "html": "<p>Medical equipment manufacturers and distributors manage complex product, material and transaction records. A connected view of stock, serial numbers, production and customer orders can help teams coordinate activities and maintain greater visibility across supply and sales processes. Manual records or disconnected systems may make it more difficult to trace information between departments.</p><p>COMPACCT ERP for medical equipment businesses supports material management, production, inventory, sales and customer relationship workflows. Configured product identification and serial tracking can help teams maintain records as equipment moves through purchasing, production and distribution. Warranty and service-related information can also help support customer-facing operations.</p><p>A cloud-hosted ERP enables authorised users across factories, warehouses and offices to access relevant information through supported devices. Centralised reporting helps management review stock levels, order status and operational activities. The system can be configured around the organisation’s product and process requirements.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Why choose cloud ERP for medical equipment industry?"
+      },
+      {
+        "t": "html",
+        "html": "<p>COMPACCT connects relevant modules for product identification, stock and serial management, material purchasing, production, orders, sales, warranty records and quality information. This supports more consistent business records and improved coordination between operational teams. Industry-specific regulatory or quality requirements must be evaluated separately during implementation.</p>"
+      },
+      {
+        "t": "h",
+        "text": "Work with the COMPACCT team"
+      },
+      {
+        "t": "html",
+        "html": "<p>Iconwizard Technologies works with manufacturers and distributors to understand their product, inventory and transaction processes. Our implementation team configures relevant modules, assesses reporting needs and supports user training. The focus is on practical business management capabilities tailored to your organisation’s requirements.</p>"
+      }
+    ],
+    "features": {
+      "title": "Key features of COMPACCT for medical equipment industry",
+      "intro": "<p>Explore the relevant modules and capabilities that can be configured around your business processes and reporting requirements.</p>",
+      "items": [
+        "Product identification and serial tracking",
+        "Product lifecycle information",
+        "Sales and distribution",
+        "Material management",
+        "Production process management",
+        "Internal coordination",
+        "Stock and serial number control",
+        "Order management",
+        "Customer relationship management",
+        "Warranty tracking",
+        "Quality information",
+        "Stock valuation"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of COMPACCT",
+      "items": [
+        "Cloud-hosted application",
+        "Reduced local infrastructure",
+        "Configurable modules",
+        "Multi-location access",
+        "Multi-device access",
+        "Mobile-friendly access",
+        "Modern browser access",
+        "Compatible operating systems",
+        "Structured implementation",
+        "Customisable workflows",
+        "Role-based access",
+        "Centralised records"
+      ]
+    },
+    "faq": [
+      {
+        "q": "What are the benefits for equipment businesses?",
+        "a": "<p>Connect materials, production, serial tracking, inventory and distribution to support operational reporting and coordination.</p>"
+      },
+      {
+        "q": "What is required to access ERP?",
+        "a": "<p>A compatible device, supported browser, internet connection and authorised credentials.</p>"
+      },
+      {
+        "q": "Which operating systems are supported?",
+        "a": "<p>Confirm current browser and device compatibility during implementation.</p>"
+      },
+      {
+        "q": "Can multiple manufacturing branches use the system?",
+        "a": "<p>Yes. Authorised users across branches, factories and warehouses can access relevant data from one cloud environment.</p>"
+      },
+      {
+        "q": "Does it support material management?",
+        "a": "<p>Yes. Configured material management tracks purchasing, stock and relevant local or imported material records; reports help identify replenishment needs.</p>"
+      }
+    ],
+    "brochure": true,
+    "image": "2025/09/Retail-Erp.png",
+    "slug": "medical-equipment-industry",
+    "pageTitle": "Medical Equipment Industry",
+    "seoTitle": "Medical Equipment Manufacturing & Distribution ERP | COMPACCT",
+    "metaDescription": "Connect material management, manufacturing, serial tracking, stock, distribution and warranty records. Explore COMPACCT cloud business software and book a demo."
+  }
 }

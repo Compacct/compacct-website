@@ -5,7 +5,7 @@ import StoryTabs from '../components/StoryTabs.astro';
 import Cta from '../components/Cta.astro';
 import Art from '../components/art/Art.astro';
 import ClientLogo from '../components/art/ClientLogo.astro';
-import { caseStudies, excerpt } from '../lib/content';
+import { caseStudies } from '../lib/content';
 
 const all = Object.values(caseStudies);
 const featured = all.find((c) => c.slug === 'hearing-plus')!;
@@ -13,8 +13,8 @@ const rest = all.filter((c) => c.slug !== 'hearing-plus');
 // Newest customers first in the original; keep that order.
 ---
 
-<Base title="Case Studies" description="See how Compacct ERP, CRM and POS help businesses in hearing care, retail, manufacturing, bakery and more.">
-  <PageHero title="Case Studies" crumbs={[{ label: 'Our Story' }, { label: 'Case Studies' }]} />
+<Base title="Case Studies" seoTitle="Customer Success Stories & ERP Case Studies | COMPACCT" description="Explore customer success stories showing how businesses use COMPACCT cloud ERP, CRM and POS across hearing care, retail, manufacturing, bakery and more.">
+  <PageHero title="Customer Success Stories" crumbs={[{ label: 'Our Story' }, { label: 'Case Studies' }]} />
   <StoryTabs />
 
   <section class="section wrap" style="padding-bottom:40px">
@@ -22,8 +22,8 @@ const rest = all.filter((c) => c.slug !== 'hearing-plus');
       <Art kind="medical" tint="#dcebff" style="flex:1 1 420px;min-height:360px;border-radius:0" />
       <div class="stack-lg" style="flex:1 1 480px;padding:44px;gap:16px;justify-content:center">
         <span class="label">Featured story</span>
-        <h2 style="font-size:clamp(26px,2.8vw,36px);line-height:1.2">{featured.title}</h2>
-        <p style="color:#33496b">{excerpt(featured.article, 220)}</p>
+        <h2 style="font-size:clamp(26px,2.8vw,36px);line-height:1.2">Hearing Plus: Connecting Clinic Operations with COMPACCT ERP</h2>
+        <p style="color:#33496b">Hearing Plus uses COMPACCT ERP to support its network of hearing care clinics. Discover how a connected cloud platform helps coordinate clinic management, materials, accounts and after-sales processes.</p>
         <span class="link">Read the story <i>→</i></span>
       </div>
     </a>
@@ -34,7 +34,7 @@ const rest = all.filter((c) => c.slug !== 'hearing-plus');
       {rest.map((c) => (
         <a class="card bcard rv" href={`/works/${c.slug}/`}>
           <ClientLogo slug={c.slug} name={c.name} style="height:150px;border-radius:0;border-bottom:1px solid var(--line)" />
-          <div><h3>{c.name}</h3><p style="font-size:14px;color:#42587a">{c.title}</p><span class="link" style="font-size:14px">Read the story <i>→</i></span></div>
+          <div><h3>{c.name}</h3><p style="font-size:14px;color:#42587a">{c.card ?? c.title}</p><span class="link" style="font-size:14px">Read the story <i>→</i></span></div>
         </a>
       ))}
     </div>

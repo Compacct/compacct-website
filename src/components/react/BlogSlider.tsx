@@ -25,7 +25,7 @@ export default function BlogSlider(props: { posts: Post[] } & Partial<Record<'c0
   return (
     <div>
       <div className="slider-head">
-        <h2 className="h2">Blogs</h2>
+        <h2 className="h2">Insights &amp; Resources</h2>
         <button type="button" className="round" aria-label="Previous blogs" onClick={() => go(-1)}>←</button>
         <button type="button" className="round round--solid" aria-label="Next blogs" onClick={() => go(1)}>→</button>
       </div>
