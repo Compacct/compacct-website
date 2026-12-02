@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import StoryTabs from '../components/StoryTabs.astro';
 import Cta from '../components/Cta.astro';
-import Mark from '../components/art/Mark.astro';
 import { reasons } from '../data/site';
 
 const facts = [
@@ -71,7 +70,7 @@ const timeline = [
   </section>
 
   <section class="section wrap two" style="align-items:center">
-    <Mark name="Microsoft Cloud Solution Provider" style="min-height:200px;border-radius:18px;font-size:18px" />
+    <div class="csp-logo"><img src={`${import.meta.env.BASE_URL}partners/microsoft.svg`} alt="Microsoft logo" loading="lazy" /><span>Cloud Solution Provider</span></div>
     <div class="stack-lg" style="flex:2 1 560px;gap:16px"><h2 class="h2" style="font-size:clamp(26px,2.8vw,34px)">Microsoft Cloud Solution Provider (CSP)</h2><p class="lead-text" style="font-size:17px">Iconwizard Technologies is the Microsoft Cloud Solution Provider (CSP), that enables us to directly manage the entire Microsoft cloud customer lifecycle. We can utilize dedicated in-product tools to directly provision, manage and support to our customers. Cloud Solution Provider (CSP) is more than a licensing platform, it provides the customer Microsoft public cloud subscriptions, such as Office 365, Azure and lot more.</p></div>
   </section>
 

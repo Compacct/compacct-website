@@ -9,8 +9,17 @@ import Art from '../components/art/Art.astro';
 import ClientLogo from '../components/art/ClientLogo.astro';
 import { caseStudies } from '../lib/content';
 
+const partnerLogos = [
+  { name: 'AWS Public Sector', file: 'aws.svg' },
+  { name: 'Microsoft Azure', file: 'azure.svg' },
+  { name: 'Route Mobile', file: 'routemobile.svg' },
+  { name: 'Masters India', file: 'mastersindia.png' },
+  { name: 'Razorpay', file: 'razorpay.svg' },
+  { name: 'Matrix Telecom', file: 'matrix.png' },
+  { name: 'Pine Labs', file: 'pinelabs.svg' },
+];
 const clients = Object.values(caseStudies).map((c) => ({ slug: c.slug, name: c.name }));
-import { site, products, industryGroups, reasons, facts, stories, partners, blogs } from '../data/site';
+import { site, products, industryGroups, reasons, facts, stories, blogs } from '../data/site';
 
 const org = {
   '@context': 'https://schema.org',
@@ -153,8 +162,11 @@ const overviewImg: Record<string, string> = {
   <!-- Partners -->
   <section class="strip" aria-label="Technology partners">
     <div class="strip__track">
-      <span>{partners.join(' ◆ ')} ◆</span>
-      <span aria-hidden="true">{partners.join(' ◆ ')} ◆</span>
+      {[0, 1].map((n) => (
+        <div class="strip__set" aria-hidden={n === 1 ? 'true' : undefined}>
+          {partnerLogos.map((l) => <img src={`/partners/${l.file}`} alt={n === 0 ? `${l.name} logo` : ''} loading="lazy" decoding="async" />)}
+        </div>
+      ))}
     </div>
   </section>
 

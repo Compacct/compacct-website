@@ -3,10 +3,18 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import StoryTabs from '../components/StoryTabs.astro';
 import Cta from '../components/Cta.astro';
-import Mark from '../components/art/Mark.astro';
 import { infoPages } from '../lib/content';
 
 const blocks = infoPages['our-partner'].blocks;
+const logos: Record<string, string> = {
+  'AWS Public Sector': 'aws.svg',
+  'Microsoft Azure': 'azure.svg',
+  'Route Mobile': 'routemobile.svg',
+  'Masters India': 'mastersindia.png',
+  'Razorpay': 'razorpay.svg',
+  'Matrix Telecom': 'matrix.png',
+  'Pine Labs': 'pinelabs.svg',
+};
 const partners: { name: string; file: string; html: string }[] = [];
 const advantages: { title: string; html: string }[] = [];
 let mode: 'partners' | 'adv' = 'partners';
@@ -34,7 +42,7 @@ for (const b of blocks) {
   <section class="section wrap pcols">
     {partners.map((p) => (
       <article class="card partner rv">
-        <Mark name={p.name} />
+        <div class="partner-logo"><img src={`${import.meta.env.BASE_URL}partners/${logos[p.name]}`} alt={`${p.name} logo`} loading="lazy" /></div>
         <div><h2>{p.name}</h2><div class="prose" set:html={p.html} /></div>
       </article>
     ))}
