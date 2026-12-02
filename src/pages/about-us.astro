@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import StoryTabs from '../components/StoryTabs.astro';
+import Cta from '../components/Cta.astro';
+import Mark from '../components/art/Mark.astro';
+import { reasons } from '../data/site';
+
+const facts = [
+  { v: '2002', l: 'Founded as Icon Wizard' },
+  { v: '2018', l: 'Became Iconwizard Technologies Pvt. Ltd.' },
+  { v: '3', l: 'Cloud software systems' },
+  { v: '24X7', l: 'Customer service & support' },
+];
+const values = ['Honesty, integrity, and trustworthiness', 'Respect for people and their requirements', 'Implementation of the latest technology', 'High-quality, Result-driven services', 'Effective team work and enthusiasm', 'Passion for the work we do'];
+const timeline = [
+  { year: '2010', text: 'Converted Desktop Application to Web based' },
+  { year: '2015', text: 'Shifted to Azure. Converted the application to MVC Architecture' },
+  { year: '2020', text: 'Started converting our application From Server Based to Server Less' },
+  { year: '2022', text: 'Fully Serverless PAS system Based on Azure' },
+  { year: '2023', text: 'Our system available On Azure Market Place' },
+  { year: '2025', text: 'Introduction of OpenAI with our system' },
+];
+---
+
+<Base title="About Us" description="Iconwizard Technologies is one of the most dynamic and rapidly growing software development companies in Kolkata, known for cloud ERP, CRM and POS software.">
+  <PageHero title="Company Overview" crumbs={[{ label: 'Our Story' }, { label: 'About Us' }]} lead="Iconwizard Technologies is one of the most dynamic and rapidly growing software development companies in Kolkata." media="Iconwizard team" art="team">
+    <a class="btn btn--navy btn--lg" href="/contact-us/">Get a Quote</a>
+    <a class="btn btn--ghost btn--lg" href="#mission">Our Mission</a>
+  </PageHero>
+  <StoryTabs />
+
+  <section class="section wrap two" style="gap:60px">
+    <div class="prose">
+      <p>Our organization is well-known for its contribution to the field of latest ERP and CRM software development. The same organization was formerly known as "Icon Wizard" and it was founded in the year 2002 by the two talented directors of the company, Mr. Santanu Das and Mr. Sankha Chatterjee. The name of the company officially became "Iconwizard Technologies Pvt. Ltd." in the year 2018. We have a team of skilled developers working with us and we are slowly gaining the position of being experts in the sector of custom software development in Kolkata. Through all these years of hard work and commitment, we have gathered a dedicated clientele for ourselves. Some of our renowned clients include Dr. Paul's Multispecialty Clinic, Hearing Plus, Kookie Jar, Kathleen Confectioners, and so forth.</p>
+    </div>
+    <div class="stack-lg">
+      <div class="prose"><p>We deal with the development of customizable cloud based ERP, CRM and POS software. Our brain-child is known as 'COMPACCT' and there are three available versions of this software. 'COMPACCT ERP', 'COMPACCT CRM' and 'COMPACCT POS' are all developed with the latest available cloud technology. The sole motive behind the development of such highly advanced software is to provide modern solutions for modern problems that most small and medium-sized businesses face daily.</p></div>
+      <div class="metrics" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr))">{facts.map((f) => <div><b>{f.v}</b><span>{f.l}</span></div>)}</div>
+    </div>
+  </section>
+
+  <section id="mission" class="section section--tint">
+    <div class="wrap two" style="gap:60px">
+      <div class="prose">
+        <h2 class="h2 rv" style="margin-top:0">Our Mission - Helping Businesses Grow with Modern Technology</h2>
+        <p>We always had a mission in mind while setting up this software development company in Kolkata. We wanted to help small and medium businesses to excel in their respective fields. This can only be done through the incorporation of modern technologies into varied business scenarios. We have tried our best to stay at par with the latest inventions in the field of technology so that we can stay true to our mission.</p>
+        <p>This is the reason behind the introduction of cloud technology while developing our software. We truly believe that 'COMPACCT' has the potential to become one of the most reliable cloud based software solutions available in India. Also, in the next few years we would try to incorporate artificial intelligence into our software to make them more advanced and contemporary.</p>
+      </div>
+      <div class="stack-lg" style="gap:12px">
+        <p style="font-weight:600">We always try to achieve our mission and excel in the field of software development through:</p>
+        {values.map((v, i) => <div class="card check"><b>{String(i + 1).padStart(2, '0')}</b><span style="font-weight:500">{v}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <h2 class="h2 rv" style="margin-bottom:44px">Our journey</h2>
+    <div class="tline">
+      {timeline.map((t) => (
+        <div class="tline__item rv"><span class="tline__dot" aria-hidden="true"><i></i></span><strong>{t.year}</strong><p>{t.text}</p></div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section section--navy">
+    <div class="wrap">
+      <h2 class="h2 rv" style="margin-bottom:40px">Why Should You Choose Us?</h2>
+      <div class="why-grid">{reasons.map((r) => <article class="why rv"><h3>{r.title}</h3><p>{r.text}</p></article>)}</div>
+    </div>
+  </section>
+
+  <section class="section wrap two" style="align-items:center">
+    <Mark name="Microsoft Cloud Solution Provider" style="min-height:200px;border-radius:18px;font-size:18px" />
+    <div class="stack-lg" style="flex:2 1 560px;gap:16px"><h2 class="h2" style="font-size:clamp(26px,2.8vw,34px)">Microsoft Cloud Solution Provider (CSP)</h2><p class="lead-text" style="font-size:17px">Iconwizard Technologies is the Microsoft Cloud Solution Provider (CSP), that enables us to directly manage the entire Microsoft cloud customer lifecycle. We can utilize dedicated in-product tools to directly provision, manage and support to our customers. Cloud Solution Provider (CSP) is more than a licensing platform, it provides the customer Microsoft public cloud subscriptions, such as Office 365, Azure and lot more.</p></div>
+  </section>
+
+  <Cta title="Want to know more about Cloud-Based Compacct ERP? Feel Free to Get In Touch With Our Talented Team!" button="Get a Quote" />
+</Base>

@@ -1,0 +1,140 @@
+---
+import { site, mainNav, products, industryGroups, storyLinks } from '../data/site';
+
+const path = Astro.url.pathname;
+const isCurrent = (item: (typeof mainNav)[number]) => {
+  if (item.href === '/') return path === '/';
+  if (item.menu === 'solutions') return products.some((p) => path.startsWith(`/${p.slug}/`));
+  if (item.menu === 'industries') return industryGroups.some((g) => g.items.some((i) => path.startsWith(`/${i.slug}/`)));
+  if (item.menu === 'story') return storyLinks.some((s) => path.startsWith(s.href)) || path.startsWith('/works/');
+  return path.startsWith(item.href);
+};
+const productTags: Record<string, string> = {
+  'compacct-erp': 'Modern cloud ERP for every kind of business',
+  'compacct-crm': 'Faster, easier communication with your clients',
+  'compacct-pos': 'Cloud POS you can use on any device',
+};
+const productIcons: Record<string, string> = {
+  'compacct-erp': 'M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v5H4zM13 14h7v5h-7z',
+  'compacct-crm': 'M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20a6 6 0 0 1 12 0M14 15a6 6 0 0 1 8 5',
+  'compacct-pos': 'M4 4h16v6H4zM6 10v10h12V10M9 14h6',
+};
+const chevron ='<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+---
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Talk to our team: {site.phones.join(' / ')}</span>
+    <a href={site.demoUrl}>Book A Demo →</a>
+  </div>
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Compacct Cloud, home">
+      <svg width="44" height="30" viewBox="0 0 42 28" aria-hidden="true"><path d="M11 27a10 10 0 0 1-1-20A13 13 0 0 1 34 10a8.5 8.5 0 0 1-1 17Z" fill="#55c3f5"/></svg>
+      COMPACCT
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      {mainNav.map((item) => (
+        <div class:list={['nav__item', { 'nav__item--mega': item.menu && item.menu !== 'story' }]}>
+          <a class="nl" href={item.href} aria-current={isCurrent(item) ? 'page' : undefined}>
+            {item.label}
+            {item.menu && <Fragment set:html={chevron} />}
+          </a>
+
+          {item.menu === 'solutions' && (
+            <div class="mega mega--3">
+              <div class="wrap">
+                <div class="mega__intro">
+                  <h3>Solutions</h3>
+                  <p>Three cloud systems that work on their own or together, from any device.</p>
+                  <a class="btn btn--primary" href={site.demoUrl}>Book A Demo</a>
+                </div>
+                <div class="mega__cards">
+                  {products.map((p) => (
+                    <a class="mega__product" href={`/${p.slug}/`}>
+                      <span class="dd-ico dd-ico--lg" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={productIcons[p.slug]} /></svg></span>
+                      <strong>{p.name}</strong>
+                      <span class="mega__tag">{productTags[p.slug]}</span>
+                      <span class="mega__meta">{p.modules.length} modules</span>
+                      <span class="link">Know More <i>→</i></span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {item.menu === 'industries' && (
+            <div class="mega mega--4">
+              <div class="wrap">
+                <div class="mega__intro">
+                  <h3>Industries</h3>
+                  <p>Compacct fits the way your business works, whatever you sell, make or serve.</p>
+                  <a class="btn btn--primary" href={site.demoUrl}>Book A Demo</a>
+                </div>
+                <div class="mega__cols">
+                  {industryGroups.map((g) => (
+                    <div class="mega__col" style={`--gbg:${g.bg}`}>
+                      <h3>{g.title}</h3>
+                      {g.items.map((i) => <a href={`/${i.slug}/`}><span>{i.navName}</span><i aria-hidden="true">→</i></a>)}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {item.menu === 'story' && (
+            <div class="mega mega--story">
+              {storyLinks.map((s) => (
+                <a class="dd-link" href={s.href}>
+                  <span class="dd-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={s.icon} /></svg></span>
+                  <span class="dd-txt"><strong>{s.label}</strong><small>{s.desc}</small></span>
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      ))}
+    </nav>
+
+    <a class="btn btn--primary header-cta" href={site.demoUrl}>Book A Demo</a>
+
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" id="menu-btn">
+      <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true" stroke="#0b1f3a" stroke-width="2" stroke-linecap="round"><path d="M1 2h20M1 8h20M1 14h20"></path></svg>
+    </button>
+  </div>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <a href="/">Home</a>
+    <details>
+      <summary>Solutions</summary>
+      {products.map((p) => <a href={`/${p.slug}/`}>{p.name}</a>)}
+    </details>
+    <details>
+      <summary>Industries</summary>
+      {industryGroups.flatMap((g) => g.items).map((i) => <a href={`/${i.slug}/`}>{i.navName}</a>)}
+    </details>
+    <details>
+      <summary>Our Story</summary>
+      {storyLinks.map((s) => <a href={s.href}>{s.label}</a>)}
+    </details>
+    <a href="/blogs/">Blogs</a>
+    <a href="/career/">Career</a>
+    <a href="/contact-us/">Contact Us</a>
+    <a class="btn btn--primary btn--lg" href={site.demoUrl}>Book A Demo</a>
+  </nav>
+</header>
+
+<script>
+  const header = document.getElementById('site-header');
+  const btn = document.getElementById('menu-btn');
+  btn?.addEventListener('click', () => {
+    const open = header?.classList.toggle('is-open') ?? false;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+</script>

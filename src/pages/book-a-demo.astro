@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Calendly from '../components/Calendly.astro';
+import PageHero from '../components/PageHero.astro';
+import ModulesWheel from '../components/art/ModulesWheel.astro';
+import ClientLogo from '../components/art/ClientLogo.astro';
+import { stories, products as allProducts } from '../data/site';
+import { caseStudies } from '../lib/content';
+
+const erp = allProducts.find((p) => p.slug === 'compacct-erp')!;
+const clients = Object.values(caseStudies).map((c) => ({ slug: c.slug, name: c.name }));
+
+const products = [
+  { name: 'Compacct ERP', href: '/compacct-erp/', text: 'A modern-age, technologically advanced ERP system, Compacct ERP, is entirely based on the cloud. This software is ideal for businesses looking for customizable software solutions. It can add a splash of technology in the business environment.' },
+  { name: 'Compacct CRM', href: '/compacct-crm/', text: 'Customer Relationship Management (CRM) system is one of the main forces of great business in the age of technology. Our cloud based CRM software, Compacct CRM, makes client communication faster, more efficient, and entirely effortless.' },
+  { name: 'Compacct POS', href: '/compacct-pos/', text: 'The cloud-based POS software, known as Compacct POS, is different in approach than most traditional on-site versions. It can change its shape, size and design according to the organizations. It can be accessed through any device.' },
+];
+const benefits = ['Effective Customer & Supplier Management', 'Extremely Useful & Best for Managers', 'Ensures Faster Communication', 'Access From Any Possible Location', 'Customizable As Per Requirements', 'Fast & Quick Implementation Procedure', 'Ensures Proper Control Over Entire Enterprise', 'Beneficial for Multi-Location Businesses'];
+---
+
+<Base title="Book A Demo" description="Book a demo of Compacct, the cloud ERP, CRM and POS software from Iconwizard Technologies.">
+  <PageHero title="The Ultimate Cloud ERP/CRM Solution: COMPACCT" crumbs={[{ label: 'Book A Demo' }]} lead="Compacct, a group of cloud based software solutions, strives to make work easier, faster and more convenient. The most gripping advantage of Compacct is that you can actually operate it from anywhere and through any available device." media="Compacct" art="erp">
+    <a class="btn btn--navy btn--lg" href="#schedule">Pick a time</a>
+    <a class="btn btn--ghost btn--lg" href="tel:9830083322">Call 9830083322</a>
+  </PageHero>
+
+  <section id="schedule" class="section wrap" style="padding-bottom:20px;scroll-margin-top:90px">
+    <div class="schedule">
+      <div class="schedule__intro">
+        <h2 class="h2" style="font-size:clamp(26px,2.8vw,34px)">Book your free demo</h2>
+        <p>Choose a 30 minute slot that suits you and our team will walk you through Compacct ERP, CRM and POS.</p>
+        <ul class="schedule__pts"><li>30 minute online session</li><li>See the modules that fit your business</li><li>No obligation</li></ul>
+      </div>
+      <div class="schedule__cal"><Calendly /></div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="grid-3">{products.map((p) => <a class="card rv" href={p.href} style="padding:30px;display:flex;flex-direction:column;gap:12px"><h2 style="font-size:22px">{p.name}</h2><p style="font-size:15px;color:#33496b">{p.text}</p><span class="link">Know More <i>→</i></span></a>)}</div>
+  </section>
+
+  <section class="section wrap two" style="padding-top:0;align-items:center">
+    <div class="stack-lg" style="gap:16px"><h2 class="h2 rv">Modules in Compacct ERP</h2><ModulesWheel name={erp.name} modules={erp.modules} /></div>
+    <div class="stack-lg" style="gap:16px"><h2 class="h2">Benefits of Using Compacct</h2><p style="color:#33496b">Some other advantages of Compacct include:</p><ul class="stack-lg" style="gap:10px;list-style:none;padding:0;margin:0">{benefits.map((b) => <li class="card check" style="padding:14px 20px"><b>✓</b>{b}</li>)}</ul></div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap stack-lg" style="max-width:900px;gap:18px">
+      <h2 class="h2">Advantage of Cloud ERP</h2>
+      <p class="lead-text" style="font-size:17px">While there are a variety of ERP (Enterprise Resource Planning) software currently on the market, it is not always easy for a company to decide which ERP is right for them, the one that will help with their unique needs. Before diving into the specific features and functionality of a particular software package, it is important to decide between an on-premise, cloud ERP strategies. Undoubtedly, there are advantages and disadvantages to each approach, but overall, the advantages of using a cloud-based ERP outweigh the disadvantages. One thing is very much noticeable that a cloud-based ERP provides an extra level of data security. It is not just your in-house IT team watching, but also your cloud provider that is watching out for the security of the system. It is not a guarantee against attack, but it is a nice extra safety net.</p>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <h2 class="h2" style="margin-bottom:30px">Testimonials</h2>
+    <div class="grid-3">{stories.slice().reverse().map((s) => <figure class="card rv" style="margin:0;padding:28px;display:flex;flex-direction:column;gap:18px"><blockquote style="margin:0;font-size:15px;color:#2f4465;flex:1">“{s.quote}”</blockquote><figcaption><strong style="display:block">{s.name}</strong><span style="color:var(--muted);font-size:14px">{s.since}</span></figcaption></figure>)}</div>
+  </section>
+
+  <section class="section wrap" style="padding-top:0">
+    <h2 class="h2" style="margin-bottom:26px">Our Clients</h2>
+    <div class="logos">{clients.map((c) => <ClientLogo slug={c.slug} name={c.name} />)}</div>
+  </section>
+</Base>

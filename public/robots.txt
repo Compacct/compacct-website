@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://compacct.cloud/sitemap-index.xml

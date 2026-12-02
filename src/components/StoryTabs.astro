@@ -1,0 +1,16 @@
+---
+const links = [
+  { label: 'About Us', href: '/about-us/' },
+  { label: 'Our Partner', href: '/our-partner/' },
+  { label: 'Our Methodology', href: '/methodology/' },
+  { label: 'Tech We Use', href: '/tech-we-use/' },
+  { label: 'Case Studies', href: '/case-studies/' },
+];
+const path = Astro.url.pathname;
+---
+
+<nav class="subnav" aria-label="Our Story">
+  <div class="wrap">
+    {links.map((l) => <a href={l.href} aria-current={path === l.href || (l.href === '/case-studies/' && path.startsWith('/works/')) ? 'page' : undefined}>{l.label}</a>)}
+  </div>
+</nav>

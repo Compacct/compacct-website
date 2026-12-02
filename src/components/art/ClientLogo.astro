@@ -1,0 +1,6 @@
+---
+// A client's own logo (from the old compacct.cloud site), shown on a clean white tile.
+interface Props { slug: string; name: string; class?: string; style?: string }
+const { slug, name, class: cls = '', style = '' } = Astro.props;
+---
+<div class:list={['clogo', cls]} style={style}><img src={`/clients/${slug}.webp`} alt={`${name} logo`} loading="lazy" decoding="async" /></div>

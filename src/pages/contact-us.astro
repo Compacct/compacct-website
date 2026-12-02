@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Form from '../components/Form.astro';
+import { site } from '../data/site';
+
+const offices = [
+  { id: 'kolkata', name: 'Kolkata', company: 'Iconwizard Technologies Pvt. Ltd.', address: site.address, phone: '9830083322 / 9007716803', email: 'info@compacct.cloud',
+    map: 'https://maps.google.com/maps?q=Iconwizard%20Technologies%20Pvt.%20Ltd.%20Dongfang%20(DEC)%20Building%2C%20New%20Town%2C%20West%20Bengal%20700156&t=m&z=14&output=embed',
+    people: [{ name: 'Santanu Das', phone: '9007716803', email: 'santanu@iconwizard.in' }, { name: 'Sankha Chatterjee', phone: '9830083322', email: 'sankha@iconwizard.in' }] },
+  { id: 'north-east', name: 'North East', company: 'Megasol System', address: '1A Ground Floor, Kristy Vally Apartment, Chiriyamore Kaikhali, Kolkata 700052', phone: '9864094416 / 8582815950', email: 'megasolsystem@gmail.com',
+    map: 'https://maps.google.com/maps?q=Megasol%20System%201A%20Ground%20Floor%20Kristy%20Vally%20Apartment%20Chiriyamore%20Kaikhali%20Kolkata%20700052&t=m&z=14&output=embed',
+    people: [{ name: 'Sandeep Roy', phone: '9864094416 / 8582815950', email: 'megasolsystem@gmail.com' }] },
+];
+---
+
+<Base title="Contact Us" description="Contact Iconwizard Technologies, the team behind Compacct cloud ERP, CRM and POS. Offices in Kolkata and North East.">
+  <PageHero title="Contact Us" crumbs={[{ label: 'Contact Us' }]} lead="Feel Free to Get In Touch With Our Talented Team!" />
+
+  <section class="section wrap stack-lg" style="gap:30px;padding-top:60px">
+    <div class="pills" role="tablist" aria-label="Office">
+      {offices.map((o, i) => <button type="button" class="pill" role="tab" id={`tab-${o.id}`} aria-controls={`office-${o.id}`} aria-selected={i === 0} data-office={o.id}>{o.name}</button>)}
+    </div>
+    <div class="two" style="gap:34px">
+      <div style="flex:1 1 520px"><Form kind="contact" title="Send us a message" submit="Submit" /></div>
+      <div class="stack-lg" style="flex:1 1 440px">
+        {offices.map((o, i) => (
+          <div class="office stack-lg" id={`office-${o.id}`} role="tabpanel" aria-labelledby={`tab-${o.id}`} hidden={i !== 0}>
+            <div class="card aside-card" style="padding:32px">
+              <h3>{o.company}</h3>
+              <address style="font-style:normal;color:#33496b">{o.address}</address>
+              <p><strong>Phone:</strong> {o.phone}</p>
+              <p><strong>Email:</strong> <a href={`mailto:${o.email}`}>{o.email}</a></p>
+            </div>
+            <div class="people">{o.people.map((p) => <div class="card person"><strong>{p.name}</strong><span>{p.phone}</span><a href={`mailto:${p.email}`}>{p.email}</a></div>)}</div>
+            <div class="mapbox" data-map={o.map}><button type="button" class="btn btn--ghost">Show map</button></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>('[data-office]');
+  tabs.forEach((tab) => tab.addEventListener('click', () => {
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+    document.querySelectorAll<HTMLElement>('.office').forEach((p) => { p.hidden = p.id !== `office-${tab.dataset.office}`; });
+  }));
+  // Maps load only when asked for (faster page, more privacy)
+  document.querySelectorAll<HTMLElement>('[data-map]').forEach((box) => {
+    box.querySelector('button')?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = box.dataset.map!;
+      f.title = 'Office location map';
+      f.loading = 'lazy';
+      box.replaceChildren(f);
+    });
+  });
+</script>

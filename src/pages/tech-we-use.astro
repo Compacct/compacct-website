@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import StoryTabs from '../components/StoryTabs.astro';
+import Cta from '../components/Cta.astro';
+import { infoPages } from '../lib/content';
+
+const blocks = infoPages['tech-we-use'].blocks;
+const intro = (blocks[0] as { html: string }).html;
+const logos: Record<string, string> = {
+  'Angular': 'angular.svg',
+  'Microsoft Azure': 'azure.svg',
+  '.NET': 'dotnet.svg',
+  'Microsoft SQL Server': 'sqlserver.svg',
+};
+const items: { name: string; file: string; html: string }[] = [];
+let file = '';
+let name = '';
+for (const b of blocks.slice(1)) {
+  if (b.t === 'img') file = b.file;
+  if (b.t === 'h') name = b.text === '.net' ? '.NET' : b.text;
+  if (b.t === 'html') items.push({ name, file, html: b.html });
+}
+---
+
+<Base title="Tech We Use" description="The technologies behind Compacct Cloud Software: Angular, Microsoft Azure, .NET and Microsoft SQL Server.">
+  <PageHero title="Tech We Use" crumbs={[{ label: 'Our Story' }, { label: 'Tech We Use' }]} />
+  <StoryTabs />
+  <section class="section wrap stack-lg" style="gap:40px">
+    <div class="prose lead-text" set:html={intro} />
+    <div class="tech">
+      {items.map((t) => (
+        <div class="card rv"><div class="tech-logo"><img src={`${import.meta.env.BASE_URL}tech/${logos[t.name]}`} alt={`${t.name} logo`} loading="lazy" /></div><h2>{t.name}</h2><div class="prose" style="font-size:15px" set:html={t.html} /></div>
+      ))}
+    </div>
+  </section>
+  <Cta />
+</Base>

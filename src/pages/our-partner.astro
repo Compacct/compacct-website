@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import StoryTabs from '../components/StoryTabs.astro';
+import Cta from '../components/Cta.astro';
+import Mark from '../components/art/Mark.astro';
+import { infoPages } from '../lib/content';
+
+const blocks = infoPages['our-partner'].blocks;
+const partners: { name: string; file: string; html: string }[] = [];
+const advantages: { title: string; html: string }[] = [];
+let mode: 'partners' | 'adv' = 'partners';
+let file = '';
+let heading = '';
+for (const b of blocks) {
+  if (b.t === 'h' && /discover the advantage/i.test(b.text)) { mode = 'adv'; continue; }
+  if (mode === 'partners') {
+    if (b.t === 'img') file = b.file;
+    if (b.t === 'html') {
+      const m = b.html.match(/<strong>(.*?)<\/strong>/);
+      partners.push({ name: (m?.[1] ?? 'Partner').replace(/\s+Partner$/i, ''), file, html: b.html });
+    }
+  } else {
+    if (b.t === 'h') heading = b.text;
+    if (b.t === 'html') advantages.push({ title: heading, html: b.html });
+  }
+}
+---
+
+<Base title="Our Partner" description="Compacct partners with AWS, Microsoft Azure, Route Mobile, Masters India, Razorpay, Matrix Telecom and Pine Labs.">
+  <PageHero title="Our Partner" crumbs={[{ label: 'Our Story' }, { label: 'Our Partner' }]} />
+  <StoryTabs />
+
+  <section class="section wrap pcols">
+    {partners.map((p) => (
+      <article class="card partner rv">
+        <Mark name={p.name} />
+        <div><h2>{p.name}</h2><div class="prose" set:html={p.html} /></div>
+      </article>
+    ))}
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap stack-lg" style="gap:30px">
+      <h2 class="h2">Discover the advantage of our solution</h2>
+      <div class="grid-3">
+        {advantages.map((a, i) => (
+          <div class="card" style="padding:30px;display:flex;flex-direction:column;gap:14px"><span class="label" style="margin:0;color:var(--blue)">{String(i + 1).padStart(2, '0')}</span><h3 style="font-size:21px">{a.title}</h3><div class="prose" style="font-size:15px" set:html={a.html} /></div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Cta />
+</Base>

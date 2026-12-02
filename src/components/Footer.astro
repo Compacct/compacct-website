@@ -1,0 +1,41 @@
+---
+import { site, products, industryGroups, storyLinks } from '../data/site';
+const industries = industryGroups.flatMap((g) => g.items);
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="col">
+      <strong style="font-size:20px">COMPACCT</strong>
+      <p>{site.description}</p>
+    </div>
+    <div class="col">
+      <strong>Solutions</strong>
+      {products.map((p) => <a href={`/${p.slug}/`}>{p.name}</a>)}
+    </div>
+    <div class="col">
+      <strong>Industries</strong>
+      {industries.map((i) => <a href={`/${i.slug}/`}>{i.name}</a>)}
+    </div>
+    <div class="col">
+      <strong>Our Story</strong>
+      {storyLinks.map((s) => <a href={s.href}>{s.label}</a>)}
+      <a href="/blogs/">Blogs</a>
+      <a href="/career/">Career</a>
+    </div>
+    <div class="col">
+      <strong>Contact</strong>
+      <address style="font-style:normal">{site.company}<br />{site.address}</address>
+      <span>{site.phones.join(' / ')}</span>
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+      <span>
+        {site.social.map((s, i) => (<><a href={s.href} rel="noopener noreferrer" target="_blank">{s.name}</a>{i < site.social.length - 1 ? ' · ' : ''}</>))}
+      </span>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 <a href="https://www.iconwizard.in/" rel="noopener">Iconwizard</a></span>
+    <a href="/terms-and-conditions/">Terms and Conditions</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+  </div>
+</footer>

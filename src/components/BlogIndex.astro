@@ -1,0 +1,47 @@
+---
+import Art from './art/Art.astro';
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import { posts, formatDate, categoriesSummary } from '../lib/content';
+
+interface Props { page: number }
+const { page } = Astro.props;
+const PER = 10;
+const pages = Math.ceil(posts.length / PER);
+const list = posts.slice((page - 1) * PER, page * PER);
+const cats = categoriesSummary();
+const tags = ['Compacct CRM', 'Compacct ERP', 'Cloud ERP system', 'Cloud-based ERP', 'Cloud CRM', 'CRM software', 'ERP integration', 'ERP software', 'Manufacturing industries', 'SAAS', 'Small business ERP software'];
+const href = (n: number) => (n === 1 ? '/blogs/' : `/blogs/page/${n}/`);
+---
+
+<Base title={page === 1 ? 'Blogs' : `Blogs – Page ${page}`} description="Articles about cloud ERP, CRM and POS software for growing businesses, from the Compacct team.">
+  <PageHero title="Blogs" crumbs={[{ label: 'Blogs' }]} />
+  <section class="section wrap">
+    <div class="split" style="gap:54px">
+      <div class="split__main">
+        <div class="bgrid">
+          {list.map((p) => (
+            <a class="card bcard rv" href={`/${p.slug}/`}>
+              <Art kind="article" seed={p.slug} />
+              <div>
+                {p.categories[0] && <span class="tag" style="align-self:flex-start;min-height:28px;font-size:12px">{p.categories.join(', ')}</span>}
+                <h3>{p.title}</h3>
+                <time datetime={p.date}>{formatDate(p.date)}</time>
+              </div>
+            </a>
+          ))}
+        </div>
+        {pages > 1 && (
+          <nav class="pager" aria-label="Pagination">
+            {Array.from({ length: pages }, (_, i) => i + 1).map((n) => n === page ? <span aria-current="page">{n}</span> : <a href={href(n)}>{n}</a>)}
+          </nav>
+        )}
+      </div>
+      <aside class="split__aside" style="flex-basis:320px">
+        <div class="card aside-card side-list"><h3>Categories</h3>{cats.map((c) => <a href="/blogs/"><span>{c.name}</span><span>{c.count}</span></a>)}</div>
+        <div class="card aside-card"><h3>Tags</h3><div class="tagcloud">{tags.map((t) => <a href="/blogs/">{t}</a>)}</div></div>
+        <div class="aside-dark"><h3>Book A Demo</h3><a class="btn btn--yellow" href="/book-a-demo/">Book A Demo</a></div>
+      </aside>
+    </div>
+  </section>
+</Base>

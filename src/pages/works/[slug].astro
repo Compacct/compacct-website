@@ -1,0 +1,47 @@
+---
+import Art from '../../components/art/Art.astro';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+import { caseStudies, excerpt } from '../../lib/content';
+import { site } from '../../data/site';
+
+export function getStaticPaths() {
+  const all = Object.values(caseStudies);
+  return all.map((c, i) => ({ params: { slug: c.slug }, props: { slug: c.slug, prev: all[(i + all.length - 1) % all.length], next: all[(i + 1) % all.length] } }));
+}
+const { slug, prev, next } = Astro.props;
+const c = caseStudies[slug];
+---
+
+<Base title={c.name} description={excerpt(c.article)}>
+  <PageHero title={c.title} crumbs={[{ label: 'Case Studies', href: '/case-studies/' }, { label: c.name }]} />
+
+  <section class="section wrap">
+    <div class="split">
+      <article class="split__main prose prose--article" style="font-size:17px">
+        <Art kind="article" seed={c.slug} tint="#dcebff" style="height:360px;border-radius:18px;margin-bottom:28px" />
+        {c.article.map((b) => b.t === 'html' && <Fragment set:html={b.html} />)}
+        {c.modules && c.modules.length > 0 && (
+          <>
+            <h2>{c.modulesTitle?.replace(/\s*(are\s+)?listed\s+below:?\.?$/i, '').replace(/\s+(are|is)$/i, '') || 'Modules used'}</h2>
+            <ul class="checks" style="list-style:none;padding:0;display:grid">{c.modules.map((m) => <li class="card check" style="padding:14px 18px"><b>✓</b><span style="font-weight:500">{m}</span></li>)}</ul>
+          </>
+        )}
+      </article>
+      <aside class="split__aside">
+        <div class="card aside-card"><h3>At a glance</h3><div class="kv"><span>Client</span><b>{c.name}</b></div>{c.modules && <div class="kv"><span>Modules used</span><b>{c.modules.length}</b></div>}</div>
+        <div class="aside-dark"><h3>Want results like this?</h3><a class="btn btn--yellow" href={site.demoUrl}>Book A Demo</a></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--tint" style="padding-block:56px">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-weight:600">
+      <a href={`/works/${prev.slug}/`}>← {prev.name}</a>
+      <a href="/case-studies/">All case studies</a>
+      <a href={`/works/${next.slug}/`}>{next.name} →</a>
+    </div>
+  </section>
+  <Cta />
+</Base>

@@ -1,0 +1,10 @@
+---
+// Text wordmark tile for partners, technologies and clients (no third-party logos are reproduced).
+interface Props { name: string; class?: string; style?: string }
+const { name, class: cls = '', style = '' } = Astro.props;
+const cols = [['#0a58c2', '#e6f1ff'], ['#0b7aa8', '#dff3fb'], ['#6a4fd0', '#ece8ff'], ['#0a8f6a', '#e3f7ec'], ['#2a4fb0', '#e8eefc']];
+let h = 0; for (const c of name) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+const [fg, bg] = cols[h % cols.length];
+const initials = name.replace(/[^A-Za-z0-9. ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+---
+<div class:list={['mark', cls]} style={`--fg:${fg};--bg:${bg};${style}`}><span class="mark__m" aria-hidden="true">{initials}</span><span class="mark__n">{name}</span></div>

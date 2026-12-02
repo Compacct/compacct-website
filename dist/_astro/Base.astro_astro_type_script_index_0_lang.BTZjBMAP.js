@@ -1,0 +1,1 @@
+import{_ as t}from"./preload-helper.BlTxHScW.js";const a=matchMedia("(prefers-reduced-motion: reduce)").matches,o=matchMedia("(pointer: coarse)").matches;if(!a&&!o){const e=()=>t(()=>import("./smooth.Cew70jMQ.js"),[]);"requestIdleCallback"in window?requestIdleCallback(e):setTimeout(e,400)}

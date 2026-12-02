@@ -1,0 +1,178 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductShowcase from '../components/react/ProductShowcase.tsx';
+import IndustryAccordion from '../components/react/IndustryAccordion.tsx';
+import CustomerStories from '../components/react/CustomerStories.tsx';
+import BlogSlider from '../components/react/BlogSlider.tsx';
+import HeroArt from '../components/art/HeroArt.astro';
+import Art from '../components/art/Art.astro';
+import ClientLogo from '../components/art/ClientLogo.astro';
+import { caseStudies } from '../lib/content';
+
+const clients = Object.values(caseStudies).map((c) => ({ slug: c.slug, name: c.name }));
+import { site, products, industryGroups, reasons, facts, stories, partners, blogs } from '../data/site';
+
+const org = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Compacct Cloud',
+  legalName: site.company,
+  url: site.url,
+  email: site.email,
+  telephone: site.phones[0],
+  address: { '@type': 'PostalAddress', streetAddress: site.address, addressLocality: 'Kolkata', addressRegion: 'West Bengal' },
+  sameAs: site.social.map((s) => s.href),
+};
+const overviewImg: Record<string, string> = {
+  'compacct-erp': 'ERP modules on a cloud dashboard',
+  'compacct-crm': 'Customer follow-up screens',
+  'compacct-pos': 'Billing counter and hand-held device',
+};
+---
+
+<Base title={site.name} jsonLd={[org]}>
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__c1" aria-hidden="true"></div>
+    <div class="hero__block" aria-hidden="true"></div>
+    <div class="hero__c2" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero__copy">
+        <span class="eyebrow up" style="animation-delay:.05s">COMPACCT CLOUD</span>
+        <h1 id="hero-title" class="up" style="animation-delay:.15s">Helping Companies Navigate Change</h1>
+        <p class="hero__lead up" style="animation-delay:.28s">through leadership</p>
+        <p class="hero__text up" style="animation-delay:.4s">With over 20+ years of experience helping businesses to find comprehensive solutions</p>
+        <div class="hero__cta up" style="animation-delay:.52s">
+          <a class="btn btn--navy btn--lg" href="/about-us/">Our Company</a>
+          <a class="btn btn--ghost btn--lg" href="/contact-us/">Contact Us</a>
+        </div>
+      </div>
+      <div class="hero__media up" style="animation-delay:.3s">
+        <div class="glass">
+          <div class="stage"><HeroArt /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="onpage" aria-label="On this page">
+    <div class="wrap">
+      <span>On this page</span>
+      <a href="#overview">Overview</a><a href="#industries">Industries</a><a href="#solutions">Solutions</a><a href="#why">Why Compacct</a><a href="#customers">Customer stories</a><a href="#blogs">Blogs</a><a href="#contact">Contact</a>
+      <a class="btn btn--primary" href={site.demoUrl}>Book A Demo</a>
+    </div>
+  </nav>
+
+  <!-- Overview -->
+  <section id="overview" class="section wrap">
+    <div class="overview-head rv">
+      <h2 class="h2" style="max-width:640px">Empower Your Business With COMPACCT</h2>
+      <p>Make Smart Decisions | Explore Endless Potentiality | Manage Work Seamlessly</p>
+    </div>
+    <div class="grid-3">
+      {products.map((p) => (
+        <a class="card pcard rv" href={`/${p.slug}/`}>
+          <Art kind={p.slug.replace("compacct-", "")} label={overviewImg[p.slug]} />
+          <div class="pcard__body">
+            <h3>{p.name}</h3>
+            <p>{p.text}</p>
+            <span class="link">Know More <i>→</i></span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section id="industries" class="section section--tint">
+    <div class="wrap">
+      <h2 class="h2 rv" style="margin-bottom:46px">Industries</h2>
+      <IndustryAccordion client:visible groups={industryGroups} />
+    </div>
+  </section>
+
+  <!-- Solutions -->
+  <section id="solutions" class="section wrap">
+    <h2 class="h2 rv" style="margin-bottom:34px">Solutions</h2>
+    <ProductShowcase client:visible products={products}>
+      <Art slot="erp" kind="erp" label="Compacct ERP modules on a cloud dashboard" />
+      <Art slot="crm" kind="crm" label="Compacct CRM contacts and sales pipeline" />
+      <Art slot="pos" kind="pos" label="Compacct POS billing screen and receipt" />
+    </ProductShowcase>
+  </section>
+
+  <!-- Why -->
+  <section id="why" class="section section--navy">
+    <div class="wrap">
+      <div class="why-head">
+        <h2 class="h2 rv" style="max-width:600px">Why Should You Choose Us?</h2>
+        <div class="facts">
+          {facts.map((f) => <div><b>{f.v}</b><span>{f.l}</span></div>)}
+        </div>
+      </div>
+      <div class="why-grid">
+        {reasons.map((r) => (
+          <article class="why rv">
+            <h3>{r.title}</h3>
+            <p>{r.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer stories -->
+  <section id="customers" class="section wrap">
+    <h2 class="h2 rv">Customer stories</h2>
+    <CustomerStories client:visible stories={stories} />
+  </section>
+
+  <!-- Clients -->
+  <section id="clients" class="section section--tint" aria-labelledby="clients-title">
+    <div class="wrap">
+      <div class="clients-head rv">
+        <div>
+          <h2 id="clients-title" class="h2">Our clients</h2>
+          <p>Businesses across India run on Compacct. Select a logo to read their story.</p>
+        </div>
+        <a class="link" href="/case-studies/">All case studies <i>→</i></a>
+      </div>
+      <ul class="clients-grid">
+        {clients.map((c) => (
+          <li>
+            <a class="client rv" href={`/works/${c.slug}/`} aria-label={`${c.name} case study`}>
+              <ClientLogo slug={c.slug} name={c.name} />
+              <span class="client__cap">{c.name}<i aria-hidden="true">→</i></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="strip" aria-label="Technology partners">
+    <div class="strip__track">
+      <span>{partners.join(' ◆ ')} ◆</span>
+      <span aria-hidden="true">{partners.join(' ◆ ')} ◆</span>
+    </div>
+  </section>
+
+  <!-- Blogs -->
+  <section id="blogs" class="section wrap">
+    <BlogSlider client:visible posts={blogs}>
+      <Art slot="c0" kind="article" seed="what-is-small-business-erp-software-2" />
+      <Art slot="c1" kind="article" seed="global-cloud-based-enterprise-resource-planning-erp" />
+      <Art slot="c2" kind="article" seed="erp-software-in-kolkata" />
+      <Art slot="c3" kind="article" seed="a-step-by-step-guide-for-selecting-the-right-erp-crm" />
+    </BlogSlider>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="wrap" style="padding-bottom:100px">
+    <div class="cta">
+      <h2>Want to know more about Cloud-Based Compacct ERP/CRM? Feel Free to Get In Touch With Our Talented Team!</h2>
+      <a class="btn btn--yellow btn--lg" href="/contact-us/">Contact Us <i>→</i></a>
+    </div>
+  </section>
+</Base>

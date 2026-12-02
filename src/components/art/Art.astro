@@ -1,0 +1,184 @@
+---
+// Original vector scenes used wherever the site needs an image. No external files, no stock art.
+// kind: erp | crm | pos | team | article | <industry glyph key>. `seed` varies article covers.
+interface Props { kind: string; seed?: string; label?: string; tint?: string; class?: string; style?: string }
+const { kind, seed = '', label = '', tint = '#e6f1ff', class: cls = '', style = '' } = Astro.props;
+
+const glyphs: Record<string, string> = {
+  retail: 'M6 8h12l-1 12H7zM9 8V6a3 3 0 0 1 6 0v2',
+  medicine: 'M8.5 15.5l7-7a3.5 3.5 0 0 0-5-5l-7 7a3.5 3.5 0 0 0 5 5zM9.5 8.5l5 5M17 15v6M14 18h6',
+  bakery: 'M6 12h12l-1.5 8h-9zM7 12a5 5 0 0 1 10 0M12 4v3',
+  manufacturing: 'M3 20V10l6 4v-4l6 4V6h4v14zM3 20h18',
+  project: 'M4 6h8M8 12h10M6 18h9M3 3v18',
+  warehouse: 'M3 10l9-6 9 6v10H3zM8 20v-6h8v6',
+  service: 'M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H4zM17 14h3v5h-3zM17 19c0 1.5-2 2-5 2',
+  finance: 'M4 20h16M6 16v-4M11 16V8M16 16v-6M5 7l5 3 4-4 5 3',
+  education: 'M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5',
+  clinic: 'M4 20V8l8-4 8 4v12zM12 9v6M9 12h6',
+  medical: 'M3 12h4l2-5 4 10 2-5h6',
+};
+const bySlug: Record<string, string> = {
+  'retail-industry': 'retail', 'medicine-retail-and-wholesale': 'medicine', 'bakery-retail': 'bakery',
+  'manufacturing-industry': 'manufacturing', 'project-management': 'project', 'warehousing-logistics': 'warehouse',
+  'support-and-service': 'service', 'financial-service': 'finance', 'education': 'education',
+  'clinic-management': 'clinic', 'medical-equipment-industry': 'medical',
+};
+const accents: Record<string, string> = {
+  retail: '#0a58c2', medicine: '#0aa0d8', bakery: '#e2a100', manufacturing: '#2a4fb0', project: '#6a4fd0', warehouse: '#0b7aa8',
+  service: '#1b70d6', finance: '#0a8f6a', education: '#7b4fd6', clinic: '#0a9a8a', medical: '#0a58c2',
+};
+const glyphKey = glyphs[kind] ? kind : bySlug[kind];
+const glyph = glyphKey ? glyphs[glyphKey] : '';
+const accent = glyphKey ? accents[glyphKey] : '#0a58c2';
+
+let h = 0; for (const ch of seed || kind) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+const pal = [['#0a58c2', '#55c3f5'], ['#2a4fb0', '#8ab4ff'], ['#0a8f9a', '#6fe0d2'], ['#6a4fd0', '#b6a2ff'], ['#0b7aa8', '#7fd4fb']][h % 5];
+const variant = (h >> 3) % 4;
+const bars = [44, 70, 56, 92, 74, 108];
+const team = ['#0a58c2', '#55c3f5', '#fde428', '#6a4fd0', '#0aa0d8', '#ff9f43'];
+---
+
+<div class:list={['art', cls]} role={label ? 'img' : undefined} aria-label={label || undefined} aria-hidden={label ? undefined : 'true'} style={`background:${tint};${style}`}>
+  <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <circle cx="560" cy="70" r="140" fill="#fff" opacity=".55" />
+    <circle cx="70" cy="370" r="110" fill={glyph ? accent : '#0a58c2'} opacity=".1" />
+
+    {kind === 'erp' && (
+      <g>
+        <g class="art-float">
+          <rect x="70" y="60" width="400" height="270" rx="18" fill="#fff" stroke="#dbe6f5" />
+          <rect x="70" y="60" width="400" height="34" rx="18" fill="#f1f6ff" /><rect x="70" y="78" width="400" height="16" fill="#f1f6ff" />
+          <circle cx="92" cy="77" r="5" fill="#ff6b6b" /><circle cx="108" cy="77" r="5" fill="#ffc81e" /><circle cx="124" cy="77" r="5" fill="#3ccf91" />
+          {Array.from({ length: 8 }, (_, i) => {
+            const x = 90 + (i % 4) * 84, y = 112 + Math.floor(i / 4) * 78;
+            const c = ['#0a58c2', '#0aa0d8', '#e2a100', '#6a4fd0', '#0a8f6a', '#2a4fb0', '#0b7aa8', '#e2573b'][i];
+            return <g><rect x={x} y={y} width="74" height="64" rx="12" fill="#f6f9ff" stroke="#dbe6f5" /><rect x={x + 12} y={y + 12} width="22" height="22" rx="7" fill={c} /><rect x={x + 12} y={y + 44} width="48" height="6" rx="3" fill="#c9d7ee" /></g>;
+          })}
+          <rect x="92" y="276" width="356" height="34" rx="10" fill="#eef4ff" />
+          {bars.map((v, i) => <rect class="art-bar" style={`--d:${i * 0.2}s`} x={108 + i * 54} y={304 - v / 5} width="26" height={v / 5} rx="4" fill="#55c3f5" />)}
+        </g>
+        <g class="art-float f2">
+          <rect x="436" y="170" width="170" height="150" rx="16" fill="#fff" stroke="#dbe6f5" />
+          <rect x="452" y="188" width="70" height="8" rx="4" fill="#c9d7ee" />
+          {bars.map((v, i) => <rect class="art-bar" style={`--d:${i * 0.15}s`} x={454 + i * 24} y={300 - v} width="16" height={v} rx="4" fill="#0a58c2" />)}
+        </g>
+        <g class="art-float f3"><rect x="470" y="60" width="130" height="44" rx="12" fill="#fff" stroke="#dbe6f5" /><circle cx="494" cy="82" r="12" fill="#e3f7ec" /><path d="M488 86l5-6 4 3 5-7" fill="none" stroke="#1f9d62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><rect x="514" y="72" width="62" height="7" rx="3" fill="#c9d7ee" /><rect x="514" y="85" width="40" height="7" rx="3" fill="#e1e9f6" /></g>
+      </g>
+    )}
+
+    {kind === 'crm' && (
+      <g>
+        <g class="art-float">
+          <rect x="60" y="56" width="300" height="290" rx="18" fill="#fff" stroke="#dbe6f5" />
+          {[0, 1, 2, 3].map((i) => (
+            <g>
+              <circle cx="96" cy={104 + i * 62} r="19" fill={['#0a58c2', '#55c3f5', '#fde428', '#6a4fd0'][i]} />
+              <rect x="128" y={92 + i * 62} width="110" height="9" rx="4" fill="#c9d7ee" />
+              <rect x="128" y={108 + i * 62} width="72" height="8" rx="4" fill="#e1e9f6" />
+              <rect x="268" y={94 + i * 62} width="68" height="22" rx="11" fill={['#e3f7ec', '#fff4bf', '#e6f1ff', '#e3f7ec'][i]} />
+            </g>
+          ))}
+        </g>
+        <g class="art-float f2">
+          {[0, 1, 2, 3].map((i) => <rect x={400 + i * 12} y={86 + i * 52} width={190 - i * 24} height="42" rx="10" fill={['#0a58c2', '#2a7fe0', '#55c3f5', '#9bdcf9'][i]} />)}
+          <text x="420" y="112" font-size="12" font-weight="700" fill="#fff">Lead</text>
+          <text x="432" y="164" font-size="12" font-weight="700" fill="#fff">Follow-up</text>
+          <text x="444" y="216" font-size="12" font-weight="700" fill="#0b1f3a">Quote</text>
+          <text x="456" y="268" font-size="12" font-weight="700" fill="#0b1f3a">Won</text>
+        </g>
+        <g class="art-float f3"><rect x="420" y="290" width="150" height="50" rx="14" fill="#fff" stroke="#dbe6f5" /><rect x="436" y="304" width="22" height="22" rx="6" fill="#fde428" /><rect x="468" y="304" width="84" height="8" rx="4" fill="#c9d7ee" /><rect x="468" y="318" width="54" height="7" rx="3" fill="#e1e9f6" /></g>
+      </g>
+    )}
+
+    {kind === 'pos' && (
+      <g>
+        <g class="art-float">
+          <rect x="60" y="70" width="330" height="230" rx="18" fill="#0b1f3a" />
+          <rect x="72" y="82" width="306" height="206" rx="10" fill="#fff" />
+          {Array.from({ length: 6 }, (_, i) => <g><rect x={88 + (i % 3) * 96} y={98 + Math.floor(i / 3) * 70} width="84" height="58" rx="10" fill={['#e6f1ff', '#fff4bf', '#d9f4ff', '#e8e4ff', '#e3f7ec', '#ffe6df'][i]} /><rect x={100 + (i % 3) * 96} y={128 + Math.floor(i / 3) * 70} width="46" height="6" rx="3" fill="#9db4d8" /></g>)}
+          <rect x="88" y="244" width="270" height="30" rx="9" fill="#fde428" /><text x="223" y="264" font-size="12" font-weight="700" fill="#0b1f3a" text-anchor="middle">Charge ₹1,860</text>
+          <rect x="190" y="300" width="26" height="30" fill="#c9d7ee" /><rect x="150" y="328" width="106" height="12" rx="6" fill="#c9d7ee" />
+        </g>
+        <g class="art-float f2">
+          <path d="M440 90h120l-8 250H448z" fill="#fff" stroke="#dbe6f5" />
+          <rect x="460" y="112" width="80" height="8" rx="4" fill="#9db4d8" />
+          {[0, 1, 2, 3, 4].map((i) => <g><rect x="460" y={142 + i * 28} width="46" height="6" rx="3" fill="#c9d7ee" /><rect x="516" y={142 + i * 28} width="26" height="6" rx="3" fill="#dbe6f5" /></g>)}
+          {Array.from({ length: 22 }, (_, i) => <rect x={462 + i * 3.6} y="300" width={i % 3 === 0 ? 2.6 : 1.4} height="28" fill="#0b1f3a" />)}
+        </g>
+        <g class="art-float f3"><rect x="400" y="230" width="100" height="62" rx="12" fill="#55c3f5" /><rect x="400" y="246" width="100" height="12" fill="#0a58c2" /><rect x="412" y="270" width="36" height="8" rx="4" fill="#fff" /></g>
+      </g>
+    )}
+
+    {glyph && (
+      <g>
+        <g class="art-float f2">
+          <rect x="300" y="64" width="290" height="190" rx="18" fill="#fff" stroke="#dbe6f5" />
+          <rect x="324" y="86" width="90" height="9" rx="4" fill="#c9d7ee" />
+          {bars.map((v, i) => <rect class="art-bar" style={`--d:${i * 0.2}s`} x={326 + i * 40} y={236 - v} width="22" height={v} rx="5" fill={accent} opacity={0.35 + i * 0.1} />)}
+          <path class="art-line" pathLength="100" d="M326 150c36-24 60 10 100-14s70-14 140-44" fill="none" stroke="#fde428" stroke-width="4" stroke-linecap="round" />
+        </g>
+        <g class="art-float">
+          <rect x="70" y="100" width="210" height="210" rx="46" fill={accent} />
+          <rect x="70" y="100" width="210" height="210" rx="46" fill="#fff" opacity=".1" />
+          <g transform="translate(105 135) scale(6)" fill="none" stroke="#fff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d={glyph} /></g>
+        </g>
+        <g class="art-float f3">
+          <rect x="330" y="268" width="170" height="52" rx="16" fill="#fff" stroke="#dbe6f5" />
+          <circle cx="360" cy="294" r="14" fill="#e3f7ec" /><path d="M353 294l5 5 9-10" fill="none" stroke="#1f9d62" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="384" y="283" width="90" height="8" rx="4" fill="#c9d7ee" /><rect x="384" y="298" width="56" height="7" rx="3" fill="#e1e9f6" />
+        </g>
+        <circle class="art-pulse" cx="296" cy="84" r="9" fill="#fde428" />
+        <circle class="art-pulse" cx="56" cy="270" r="7" fill="#55c3f5" />
+      </g>
+    )}
+
+    {kind === 'team' && (
+      <g>
+        <rect x="70" y="250" width="500" height="14" rx="7" fill="#c9d7ee" />
+        {team.map((c, i) => {
+          const x = 120 + i * 80, up = i % 2 ? 0 : 26;
+          return <g class="art-float" style={`animation-delay:${-i * 0.9}s`}>
+            <circle cx={x} cy={150 + up} r="26" fill="#ffd9b8" />
+            <path d={`M${x - 20} ${142 + up}a22 22 0 0 1 44 0z`} fill="#0b1f3a" />
+            <path d={`M${x - 40} ${250}v-26a40 34 0 0 1 80 0v26z`} fill={c} />
+          </g>;
+        })}
+        <rect x="150" y="64" width="340" height="52" rx="14" fill="#fff" stroke="#dbe6f5" />
+        <circle cx="180" cy="90" r="14" fill="#e6f1ff" /><rect x="206" y="80" width="150" height="8" rx="4" fill="#c9d7ee" /><rect x="206" y="94" width="96" height="7" rx="3" fill="#e1e9f6" />
+        <rect x="400" y="78" width="70" height="24" rx="12" fill="#fde428" />
+      </g>
+    )}
+
+    {kind === 'article' && (
+      <g>
+        <rect x="0" y="0" width="640" height="400" fill={pal[0]} opacity=".1" />
+        {variant === 0 && (
+          <g class="art-float">
+            <rect x="130" y="70" width="380" height="260" rx="20" fill="#fff" />
+            {bars.map((v, i) => <rect class="art-bar" style={`--d:${i * 0.2}s`} x={170 + i * 54} y={300 - v * 1.4} width="30" height={v * 1.4} rx="6" fill={pal[i % 2]} />)}
+            <path class="art-line" pathLength="100" d="M170 190c60-50 100 10 160-30s110-30 150-70" fill="none" stroke="#fde428" stroke-width="5" stroke-linecap="round" />
+          </g>
+        )}
+        {variant === 1 && (
+          <g>
+            <g class="art-float"><rect x="90" y="80" width="260" height="240" rx="20" fill="#fff" />{[0, 1, 2, 3].map((i) => <g><circle cx="130" cy={130 + i * 52} r="16" fill={pal[i % 2]} /><rect x="160" y={120 + i * 52} width="130" height="9" rx="4" fill="#c9d7ee" /><rect x="160" y={136 + i * 52} width="84" height="8" rx="4" fill="#e1e9f6" /></g>)}</g>
+            <g class="art-float f2"><circle cx="470" cy="190" r="86" fill="#fff" /><circle class="art-spin" cx="470" cy="190" r="56" fill="none" stroke={pal[0]} stroke-width="26" stroke-dasharray="190 400" /><circle cx="470" cy="190" r="56" fill="none" stroke={pal[1]} stroke-width="26" stroke-dasharray="90 400" stroke-dashoffset="-200" /></g>
+          </g>
+        )}
+        {variant === 2 && (
+          <g>
+            {[0, 1, 2].map((i) => <g class={`art-float${i ? ` f${i + 1}` : ''}`}><rect x={90 + i * 70} y={70 + i * 56} width="320" height="120" rx="18" fill="#fff" stroke="#dbe6f5" /><circle cx={130 + i * 70} cy={130 + i * 56} r="22" fill={pal[i % 2]} /><rect x={170 + i * 70} y={110 + i * 56} width="170" height="10" rx="5" fill="#c9d7ee" /><rect x={170 + i * 70} y={130 + i * 56} width="110" height="9" rx="4" fill="#e1e9f6" /></g>)}
+          </g>
+        )}
+        {variant === 3 && (
+          <g>
+            <g fill="none" stroke={pal[0]} stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 8"><path class="art-flow" d="M320 200L170 110M320 200L470 110M320 200L170 300M320 200L470 300" /></g>
+            <circle class="art-pulse" cx="320" cy="200" r="52" fill={pal[0]} />
+            <path d="M296 204a14 14 0 0 1 2-28 20 20 0 0 1 38-4 16 16 0 0 1 6 32z" fill="#fff" />
+            {[[170, 110], [470, 110], [170, 300], [470, 300]].map(([x, y], i) => <g class="art-float" style={`animation-delay:${-i * 1.3}s`}><rect x={x - 42} y={y - 30} width="84" height="60" rx="14" fill="#fff" stroke="#dbe6f5" /><rect x={x - 26} y={y - 12} width="52" height="8" rx="4" fill={pal[i % 2]} /><rect x={x - 26} y={y + 4} width="34" height="7" rx="3" fill="#e1e9f6" /></g>)}
+          </g>
+        )}
+      </g>
+    )}
+  </svg>
+</div>

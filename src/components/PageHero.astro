@@ -1,0 +1,34 @@
+---
+interface Props {
+  title: string;
+  crumbs: { label: string; href?: string }[];
+  lead?: string;
+  /** Placeholder label for the framed image on the right (omit for a simple hero) */
+  media?: string;
+  /** Illustration scene (see Art.astro kinds). Defaults to the ERP dashboard. */
+  art?: string;
+}
+import Art from './art/Art.astro';
+const { title, crumbs, lead, media, art = 'erp' } = Astro.props;
+---
+
+<section class="page-hero hero" aria-labelledby="page-title" style="overflow:hidden">
+  <div class="page-hero__shapes" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+  <div class="wrap page-hero__grid">
+    <div class="page-hero__copy up">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        {crumbs.map((c, i) => (<> / {c.href && i < crumbs.length - 1 ? <a href={c.href}>{c.label}</a> : <strong>{c.label}</strong>}</>))}
+      </nav>
+      <slot name="before" />
+      <h1 id="page-title">{title}</h1>
+      {lead && <p class="page-hero__lead">{lead}</p>}
+      <div class="page-hero__actions"><slot /></div>
+    </div>
+    {media && (
+      <div class="page-hero__media up" style="animation-delay:.2s">
+        <div class="glass"><Art kind={art} /></div>
+      </div>
+    )}
+  </div>
+</section>

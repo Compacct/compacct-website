@@ -1,0 +1,27 @@
+---
+// Compacct modules arranged around the product name. Labels come from the product data.
+interface Props { name: string; modules: string[] }
+const { name, modules } = Astro.props;
+const n = modules.length;
+const pts = modules.map((m, i) => {
+  const a = (-90 + (360 / n) * i) * (Math.PI / 180);
+  return { m, x: 320 + Math.cos(a) * 230, y: 200 + Math.sin(a) * 150 };
+});
+---
+<div class="art art--diagram" role="img" aria-label={`Modules in ${name}: ${modules.join(', ')}`}>
+  <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid meet" focusable="false">
+    <g fill="none" stroke="#0a58c2" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round">
+      {pts.map((p) => <path class="art-flow" d={`M320 200L${p.x} ${p.y}`} />)}
+    </g>
+    <circle class="art-pulse" cx="320" cy="200" r="58" fill="#0a58c2" />
+    <path d="M298 210a15 15 0 0 1 2-30 21 21 0 0 1 40-4 17 17 0 0 1 6 34z" fill="#fff" />
+    <text x="320" y="238" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">{name.replace('Compacct ', '')}</text>
+    {pts.map((p, i) => (
+      <g class="art-float" style={`animation-delay:${-i * 0.6}s`}>
+        <rect x={p.x - 66} y={p.y - 19} width="132" height="38" rx="12" fill="#fff" stroke="#dbe6f5" />
+        <circle cx={p.x - 48} cy={p.y} r="6" fill={['#0a58c2', '#0aa0d8', '#e2a100', '#6a4fd0'][i % 4]} />
+        <text x={p.x - 36} y={p.y + 4} font-size="10.5" font-weight="600" fill="#0b1f3a">{p.m.replace(' Management', '').slice(0, 21)}</text>
+      </g>
+    ))}
+  </svg>
+</div>

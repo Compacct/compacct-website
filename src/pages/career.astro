@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Form from '../components/Form.astro';
+import { infoPages } from '../lib/content';
+
+const page = infoPages['career'];
+const htmls = page.blocks.filter((b) => b.t === 'html') as { t: 'html'; html: string }[];
+const strip = (h: string) => h.replace(/<h3>.*?<\/h3>/, '');
+const intro = strip(htmls[0].html);
+const why = htmls[1].html;
+const listMatch = why.match(/<ul>(.*?)<\/ul>/s);
+const benefits = listMatch ? [...listMatch[1].matchAll(/<li>(.*?)<\/li>/g)].map((m) => m[1]) : [];
+const whyText = why.replace(/<p>[^<]*benefits of working[^<]*<\/p>/i, '').replace(/<ul>.*?<\/ul>/s, '');
+---
+
+<Base title="Career" description="Join Iconwizard Technologies, a young organization committed to achieving excellence in software development in Kolkata.">
+  <PageHero title="Iconwizard Technologies - a second home for our team members" crumbs={[{ label: 'Career' }]} media="Iconwizard team" art="team">
+    <a class="btn btn--navy btn--lg" href="#apply">Apply Now</a>
+  </PageHero>
+
+  <section class="section wrap two" style="gap:60px">
+    <div class="prose" set:html={intro} />
+    <div class="prose"><h2 style="margin-top:0">Why should you choose to join us?</h2><Fragment set:html={whyText} /></div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap stack-lg" style="gap:34px">
+      <h2 class="h2 rv" style="max-width:700px">Some of the benefits of working with Iconwizard Technologies</h2>
+      <div class="fgrid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">{benefits.map((b, i) => <div class="card fcard rv" style="flex-direction:column"><b>{String(i + 1).padStart(2, '0')}</b><span style="padding-top:0">{b}</span></div>)}</div>
+    </div>
+  </section>
+
+  <section id="apply" class="section wrap two" style="gap:60px">
+    <div class="stack-lg" style="flex:1 1 320px;gap:16px"><h2 class="h2">Apply</h2><p class="lead-text" style="font-size:17px">If you have the potential and if you are willing to give your best, we shall be more than pleased to welcome you to our team.</p></div>
+    <div style="flex:1 1 560px"><Form kind="career" title="Job application" submit="Apply Now" /></div>
+  </section>
+</Base>

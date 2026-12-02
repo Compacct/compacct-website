@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import { infoPages, withHeadings } from '../lib/content';
+
+interface Props { slug: 'terms-and-conditions' | 'privacy-policy'; description: string }
+const { slug, description } = Astro.props;
+const page = infoPages[slug];
+const { html, toc } = withHeadings((page.blocks[0] as { html: string }).html);
+---
+
+<Base title={page.title} description={description}>
+  <PageHero title={page.title} crumbs={[{ label: page.title }]}>
+    <div slot="before" class="seg" role="navigation" aria-label="Legal">
+      <a href="/terms-and-conditions/" aria-current={slug === 'terms-and-conditions' ? 'page' : undefined}>Terms and Conditions</a>
+      <a href="/privacy-policy/" aria-current={slug === 'privacy-policy' ? 'page' : undefined}>Privacy Policy</a>
+    </div>
+  </PageHero>
+  <section class="section wrap">
+    <div class="split">
+      <nav class="split__aside toc" aria-label="On this page" style="flex-basis:300px"><strong>ON THIS PAGE</strong>{toc.map((t) => <a href={`#${t.id}`}>{t.text}</a>)}</nav>
+      <article class="split__main prose" style="flex-basis:560px;max-width:820px" set:html={html} />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import StoryTabs from '../components/StoryTabs.astro';
+import Cta from '../components/Cta.astro';
+import Waterfall from '../components/art/Waterfall.astro';
+import { infoPages } from '../lib/content';
+
+const html = (infoPages['methodology'].blocks.find((b) => b.t === 'html') as { html: string }).html;
+---
+
+<Base title="Our Methodology" description="How the Compacct ERP / CRM team builds reliable software with a structured software development life cycle.">
+  <PageHero title="Our Methodology" crumbs={[{ label: 'Our Story' }, { label: 'Our Methodology' }]} />
+  <StoryTabs />
+  <section class="section wrap two" style="gap:60px">
+    <div class="prose" style="flex:1 1 520px" set:html={html} />
+    <div class="stack-lg" style="flex:1 1 440px;gap:14px"><h2 style="font-size:26px">Our Methodology</h2><Waterfall /></div>
+  </section>
+  <Cta />
+</Base>

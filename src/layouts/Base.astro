@@ -1,0 +1,57 @@
+---
+import '@fontsource-variable/inter';
+import '../styles/global.css';
+import '../styles/inner.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../data/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Extra JSON-LD objects for this page */
+  jsonLd?: Record<string, unknown>[];
+  noindex?: boolean;
+}
+const { title, description = site.description, jsonLd = [], noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).toString();
+const fullTitle = title === site.name ? `${site.name} – ${site.tagline}` : `${title} – ${site.name}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#0b1f3a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      // Lenis smooth scroll: loaded after the page is idle, desktop only, off for reduced motion.
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const touch = matchMedia('(pointer: coarse)').matches;
+      if (!calm && !touch) {
+        const start = () => import('../scripts/smooth');
+        'requestIdleCallback' in window ? requestIdleCallback(start) : setTimeout(start, 400);
+      }
+    </script>
+  </body>
+</html>
