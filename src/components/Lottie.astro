@@ -1,0 +1,63 @@
+---
+// Lottie animation (public/lottie/<name>.json), rendered with the light SVG player.
+// The player is only downloaded once the animation scrolls near the viewport, and it plays only while visible.
+// With prefers-reduced-motion the animation is not played; a single finished frame is shown instead.
+interface Props {
+  name: string;
+  label: string;
+  /** Frame shown when motion is reduced (should be a "finished" looking frame). */
+  still?: number;
+  tint?: string;
+  class?: string;
+  style?: string;
+}
+const { name, label, still = 0, tint = '#e6f1ff', class: cls = '', style = '' } = Astro.props;
+const src = `${import.meta.env.BASE_URL}lottie/${name}.json`;
+---
+
+<div class:list={['lottie', cls]} data-lottie={src} data-still={still} role="img" aria-label={label} style={`background:${tint};${style}`}></div>
+
+<style>
+  .lottie { position: relative; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 18px; }
+  .lottie :global(svg) { display: block; width: 100%; height: 100%; }
+</style>
+
+<script>
+  const nodes = document.querySelectorAll<HTMLElement>('[data-lottie]');
+  if (nodes.length) {
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const players = new Map<Element, any>();
+    const starting = new Set<Element>();
+
+    const start = async (el: HTMLElement) => {
+      if (players.has(el) || starting.has(el)) return;
+      starting.add(el);
+      try {
+        const [{ default: lottie }, data] = await Promise.all([
+          import('lottie-web/build/player/lottie_light'),
+          fetch(el.dataset.lottie!).then((r) => r.json()),
+        ]);
+        const anim = lottie.loadAnimation({
+          container: el, renderer: 'svg', loop: true, autoplay: false, animationData: data,
+          rendererSettings: { preserveAspectRatio: 'xMidYMid slice', progressiveLoad: false },
+        });
+        players.set(el, anim);
+        if (calm) anim.goToAndStop(Number(el.dataset.still) || 0, true);
+        else if (visible.has(el)) anim.play();
+      } catch {
+        /* the framed background stays; nothing else depends on the animation */
+      } finally {
+        starting.delete(el);
+      }
+    };
+
+    const visible = new Set<Element>();
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { visible.add(e.target); start(e.target as HTMLElement); if (!calm) players.get(e.target)?.play(); }
+        else { visible.delete(e.target); players.get(e.target)?.pause(); }
+      }
+    }, { rootMargin: '200px' });
+    nodes.forEach((n) => io.observe(n));
+  }
+</script>

@@ -3,7 +3,7 @@
 // for the contact form it falls back to the visitor's e-mail app when no endpoint is configured yet.
 interface Props { kind: 'contact' | 'career'; title: string; submit: string }
 const { kind, title, submit } = Astro.props;
-const positions = ['Full Stack Developer', 'Front End Developer', 'Back End Developer', 'Cloud Engineer', 'Network Administrator', 'Cyber Security', 'Other'];
+const positions = ['Full Stack Developer', 'Front End Developer', 'Back End Developer', 'Cloud Engineer', 'Network Administrator', 'Cyber Security', 'Business Development Associates', 'ERP Implementation', 'Other'];
 ---
 
 <form class="card form" data-form={kind} aria-label={title} novalidate enctype="multipart/form-data">
