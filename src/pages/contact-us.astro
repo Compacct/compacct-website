@@ -8,8 +8,9 @@ const offices = [
   { id: 'kolkata', name: 'Kolkata', company: 'Iconwizard Technologies Pvt. Ltd.', address: site.address, phone: '9830083322 / 9007716803', email: 'info@compacct.cloud',
     map: 'https://maps.google.com/maps?q=Iconwizard%20Technologies%20Pvt.%20Ltd.%20Dongfang%20(DEC)%20Building%2C%20New%20Town%2C%20West%20Bengal%20700156&t=m&z=14&output=embed',
     people: [{ name: 'Santanu Das', phone: '9007716803', email: 'santanu@iconwizard.in' }, { name: 'Sankha Chatterjee', phone: '9830083322', email: 'sankha@iconwizard.in' }] },
-  { id: 'north-east', name: 'North East', company: 'Megasol System', address: '1A Ground Floor, Kristy Vally Apartment, Chiriyamore Kaikhali, Kolkata 700052', phone: '9864094416 / 8582815950', email: 'megasolsystem@gmail.com',
-    map: 'https://maps.google.com/maps?q=Megasol%20System%201A%20Ground%20Floor%20Kristy%20Vally%20Apartment%20Chiriyamore%20Kaikhali%20Kolkata%20700052&t=m&z=14&output=embed',
+  { id: 'north-east', name: 'North East', company: 'Megasol System', address: 'Bye lane no 6, 28 Srikanta Dutta Path, Odalbakra, Guwahati, Assam 781034', phone: '9864094416 / 8582815950', email: 'megasolsystem@gmail.com',
+    registered: '1A, Ground Floor, Kristy Vally Apartment, Chiriyamore Kaikhali, Kolkata 700052',
+    map: 'https://maps.google.com/maps?q=Megasol%20System%20Bye%20lane%20no%206%2C%2028%20Srikanta%20Dutta%20Path%2C%20Odalbakra%2C%20Guwahati%2C%20Assam%20781034&t=m&z=14&output=embed',
     people: [{ name: 'Sandeep Roy', phone: '9864094416 / 8582815950', email: 'megasolsystem@gmail.com' }] },
 ];
 ---
@@ -29,6 +30,7 @@ const offices = [
             <div class="card aside-card" style="padding:32px">
               <h3>{o.company}</h3>
               <address style="font-style:normal;color:#33496b">{o.address}</address>
+              {o.registered && <p style="font-size:.8rem;color:#5b6f8f;margin:6px 0 0"><strong>Registered Address:</strong> {o.registered}</p>}
               <p><strong>Phone:</strong> {o.phone}</p>
               <p><strong>Email:</strong> <a href={`mailto:${o.email}`}>{o.email}</a></p>
             </div>
