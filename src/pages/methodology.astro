@@ -3,9 +3,11 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import StoryTabs from '../components/StoryTabs.astro';
 import Cta from '../components/Cta.astro';
-import Waterfall from '../components/art/Waterfall.astro';
+import Lottie from '../components/Lottie.astro';
 import { infoPages } from '../lib/content';
 
+const steps = ['Requirements & Analysis', 'Design', 'Development & Configuration', 'Testing & Validation', 'Deployment & Training', 'Maintenance & Support'];
+const shades = ['#0a58c2', '#1c6ad0', '#2f84de', '#46a0ea', '#55c3f5', '#7dd3f8'];
 const html = (infoPages['methodology'].blocks.find((b) => b.t === 'html') as { html: string }).html;
 ---
 
@@ -14,7 +16,10 @@ const html = (infoPages['methodology'].blocks.find((b) => b.t === 'html') as { h
   <StoryTabs />
   <section class="section wrap two" style="gap:60px">
     <div class="prose" style="flex:1 1 520px" set:html={html} />
-    <div class="stack-lg" style="flex:1 1 440px;gap:14px"><h2 style="font-size:26px">Our Methodology</h2><Waterfall /></div>
+    <div class="stack-lg" style="flex:1 1 440px;gap:14px"><h2 style="font-size:26px">Our Methodology</h2>
+      <Lottie name="methodology" label="Animation: six delivery stages completed one after another, from requirements to ongoing support" still={312} tint="#f4f8ff" />
+      <ol class="mstages">{steps.map((s, i) => <li style={`--c:${shades[i]}`}><b>{i + 1}</b>{s}</li>)}</ol>
+    </div>
   </section>
   <Cta />
 </Base>

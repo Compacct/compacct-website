@@ -77,7 +77,28 @@
         "text": "Maintain asset records, monitor allocation and track asset-related information."
       }
     ],
-    "faqs": [],
+    "faqs": [
+      {
+        "q": "What is COMPACCT Cloud ERP?",
+        "a": "COMPACCT ERP is a cloud-based enterprise resource planning solution that connects functions such as finance, materials, purchase, production, sales and distribution in one platform, so teams work with connected information instead of separate records."
+      },
+      {
+        "q": "Can COMPACCT ERP manage multiple branches or locations?",
+        "a": "Yes. Because the software is cloud based, authorised users across offices, factories, warehouses and outlets can access relevant information from a common platform, subject to configured access permissions."
+      },
+      {
+        "q": "Do I need to buy all the modules?",
+        "a": "No. Our cloud delivery model lets you subscribe to the modules you need and add others as your business grows. We help you select the relevant modules during the requirements stage."
+      },
+      {
+        "q": "Can the ERP be customised for our business?",
+        "a": "Yes. We assess your processes and configure applicable modules, workflows and reports. Any additional custom development can be discussed and agreed during implementation."
+      },
+      {
+        "q": "Will my team receive training and support?",
+        "a": "Yes. Our implementation team plans configuration, training and rollout around your business needs, and our support team assists with software questions in accordance with the agreed service arrangements."
+      }
+    ],
     "seoTitle": "Cloud ERP Software for Businesses in India | COMPACCT",
     "metaDescription": "Connect finance, inventory, production, purchasing and sales across locations with configurable cloud ERP software from COMPACCT. Explore modules."
   },

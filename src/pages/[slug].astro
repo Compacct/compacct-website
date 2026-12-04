@@ -3,6 +3,7 @@ import Art from '../components/art/Art.astro';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Cta from '../components/Cta.astro';
+import Lottie from '../components/Lottie.astro';
 import Faq from '../components/react/Faq.tsx';
 import ModuleExplorer from '../components/react/ModuleExplorer.tsx';
 import { industryGroups, site } from '../data/site';
@@ -72,7 +73,7 @@ const blockKinds: Record<string, string[]> = {
 <Base title={title} seoTitle={seoTitle} description={description} jsonLd={jsonLd}>
   {product && (
     <>
-      <PageHero title={product.h1} crumbs={[{ label: 'Solutions', href: '/#solutions' }, { label: product.name }]} media={product.hero} lead={product.lead} art={product.slug.replace('compacct-', '')}>
+      <PageHero title={product.h1} crumbs={[{ label: 'Solutions', href: '/#solutions' }, { label: product.name }]} media={product.hero} art={product.slug.replace('compacct-', '')}>
         <div slot="before" class="seg" role="navigation" aria-label="Choose a solution">
           {productPages.map((p) => <a href={`/${p.slug}/`} aria-current={p.slug === product.slug ? 'page' : undefined}>{p.short}</a>)}
         </div>
@@ -81,10 +82,13 @@ const blockKinds: Record<string, string[]> = {
       </PageHero>
 
       <section class="section wrap stack-lg" style="gap:90px">
+        {product.lead && <p class="lead-text rv" style="font-size:clamp(19px,2vw,24px);max-width:860px;margin-inline:auto;text-align:center;color:var(--navy)">{product.lead}</p>}
         {product.blocks.map((b, i) => (
           <div class="two rv" style={`align-items:center;flex-direction:${i % 2 ? 'row-reverse' : 'row'};gap:60px`}>
             <div class="stack-lg" style="flex:1 1 460px;gap:18px"><h2 class="h2" style="font-size:clamp(26px,2.8vw,36px)">{b.title}</h2><p class="lead-text" style="font-size:16px">{b.text}</p></div>
-            <Art kind={blockKinds[product.slug]?.[i % 4] ?? 'article'} seed={b.title} tint={b.tint} style="flex:1 1 440px;min-height:340px;border-radius:18px" />
+            {product.slug === 'compacct-crm' && i === 0
+              ? <Lottie name="crm-pipeline" label="Animation: customer enquiries moving through a CRM pipeline from lead to follow-up, quote and won" still={250} tint={b.tint} style="flex:1 1 440px" />
+              : <Art kind={blockKinds[product.slug]?.[i % 4] ?? 'article'} seed={b.title} tint={b.tint} style="flex:1 1 440px;min-height:340px;border-radius:18px" />}
           </div>
         ))}
       </section>

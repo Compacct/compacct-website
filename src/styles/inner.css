@@ -214,3 +214,9 @@
 .csp-logo { flex: 1 1 320px; min-height: 200px; border-radius: 18px; background: #fff; border: 1px solid #e3eaf5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; }
 .csp-logo img { width: min(260px, 80%); height: auto; }
 .csp-logo span { font-size: 18px; color: #5e5e5e; letter-spacing: .02em; }
+
+/* Methodology: numbered stage legend under the animation */
+.mstages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px 14px; }
+.mstages li { display: flex; align-items: center; gap: 10px; font-size: 14.5px; font-weight: 500; color: var(--navy); }
+.mstages b { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--c); color: #fff; font-size: 12.5px; font-weight: 700; }
+.mstages li:nth-child(n+5) b { color: #0b1f3a; }
